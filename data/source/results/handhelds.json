@@ -1,444 +1,7 @@
 [
   {
-    "id": "retroid-pocket-duo-lite-plus",
-    "index": 1,
-    "name": {
-      "raw": "Retroid Pocket Duo Lite Plus",
-      "sanitized": "retroid-pocket-duo-lite-plus",
-      "normalized": "Retroid Pocket Duo Lite Plus"
-    },
-    "brand": {
-      "raw": "Retroid / Moorechip",
-      "sanitized": "Retroid-Moorechip",
-      "normalized": "Retroid / Moorechip"
-    },
-    "os": {
-      "raw": "Android 16, Linux",
-      "icons": [
-        "ph-android-logo",
-        "ph-linux-logo"
-      ],
-      "list": [
-        "Android 16",
-        "Linux"
-      ],
-      "customFirmwares": []
-    },
-    "tags": [
-      {
-        "name": "Android",
-        "slug": "android",
-        "type": "os"
-      },
-      {
-        "name": "Linux",
-        "slug": "linux",
-        "type": "os"
-      },
-      {
-        "name": "Retroid / Moorechip",
-        "slug": "Retroid-Moorechip",
-        "type": "brand"
-      },
-      {
-        "name": "$$",
-        "slug": "mid",
-        "type": "price"
-      },
-      {
-        "name": "Clamshell",
-        "slug": "clamshell",
-        "type": "formFactor"
-      },
-      {
-        "name": "TFT",
-        "slug": "tft",
-        "type": "screenType"
-      },
-      {
-        "name": "Upcoming",
-        "slug": "upcoming",
-        "type": "releaseDate"
-      },
-      {
-        "name": "Handheld",
-        "slug": "handheld",
-        "type": "deviceType"
-      }
-    ],
-    "totalRating": 4.5,
-    "lowBatteryIndicator": null,
-    "hackingGuides": [],
-    "systemOnChip": "Qualcomm Dragonwing Q-7790(Snapdragon 7 Gen 4)",
-    "architecture": {
-      "type": "ARM"
-    },
-    "ram": {
-      "raw": "8 GB LPDDR4X",
-      "sizes": [
-        8
-      ],
-      "unit": "GB",
-      "type": "LPDDR4X"
-    },
-    "rumble": false,
-    "sensors": {
-      "raw": "?",
-      "hasMicrophone": false,
-      "hasAccelerometer": false,
-      "hasGyroscope": false,
-      "hasCompass": false,
-      "hasMagnetometer": false,
-      "hasBarometer": false,
-      "hasProximitySensor": false,
-      "hasAmbientLightSensor": false,
-      "hasFingerprintSensor": false,
-      "hasCamera": false,
-      "hasGravitySensor": false,
-      "hasPressureSensor": false,
-      "hasTemperatureSensor": false,
-      "hasHumiditySensor": false,
-      "hasHeartRateSensor": false,
-      "hasAntenna": false,
-      "screenClosure": false
-    },
-    "volumeControl": {
-      "type": "unknown"
-    },
-    "brightnessControl": {
-      "type": "dedicated-button"
-    },
-    "powerControl": {
-      "type": "unknown"
-    },
-    "battery": {
-      "raw": "Tempered Glass(OCA Laminated)",
-      "capacity": null,
-      "unit": null,
-      "type": "Lithium-ion",
-      "removable": false,
-      "charging": "USB-C"
-    },
-    "chargePort": {
-      "raw": "Back, Home, Power, Volume +-",
-      "type": null,
-      "numberOfPorts": null
-    },
-    "storage": "usb-cbottom facing",
-    "dimensions": {
-      "length": null,
-      "width": null,
-      "height": null
-    },
-    "weight": 158,
-    "shellMaterial": {
-      "raw": "372 grams",
-      "isPlastic": false,
-      "isMetal": false,
-      "isAluminum": false,
-      "isMagnesiumAlloy": false,
-      "isOther": true
-    },
-    "colors": [
-      "Plastic"
-    ],
-    "image": {
-      "originalUrl": "resources/cellImage_0_18.jpg",
-      "pngUrl": "/devices/retroid-pocket-duo-lite-plus.png",
-      "webpUrl": "/devices/retroid-pocket-duo-lite-plus.webp",
-      "alt": "retroid pocket duo lite plus",
-      "pocketbaseUrl": null
-    },
-    "released": {
-      "raw": "Upcoming(On sale now, ships November 20th)",
-      "mentionedDate": null
-    },
-    "formFactor": "clamshell(dual screen)",
-    "systemRatings": [
-      {
-        "system": "PlayStation 2",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "PlayStation 1",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "PlayStation Portable",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "Wii",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "GameCube",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "3DS",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "DS",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "N64",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "SNES",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "NES",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "Game Boy Advance",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "Game Boy",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "Saturn",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "Dreamcast",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "Genesis",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "Wii U",
-        "ratingMark": "C",
-        "ratingNumber": 3
-      },
-      {
-        "system": "Switch",
-        "ratingMark": "D",
-        "ratingNumber": 2
-      },
-      {
-        "system": "PlayStation 3",
-        "ratingMark": "F",
-        "ratingNumber": 1
-      }
-    ],
-    "deviceType": "handheld",
-    "connectivity": {
-      "hasWifi": false,
-      "hasBluetooth": false,
-      "hasNfc": false,
-      "hasUsb": false,
-      "hasUsbC": true
-    },
-    "cpus": [
-      {
-        "raw": "Cortex-A720 / Cortex-A5204x / 4x",
-        "names": [
-          "Cortex-A720 / Cortex-A5204x / 4x"
-        ],
-        "cores": 8,
-        "threads": 8,
-        "clockSpeed": {
-          "min": 1.8,
-          "max": 1.8,
-          "unit": "GHZ"
-        }
-      }
-    ],
-    "gpus": [
-      {
-        "name": "Qualcomm Adreno 722",
-        "cores": 1,
-        "clockSpeed": {
-          "min": 1.15,
-          "max": 1.15,
-          "unit": "GHZ"
-        }
-      }
-    ],
-    "performance": {
-      "rating": 10,
-      "normalizedRating": 6.7,
-      "tier": "💥💥💥💥💥(estimate)",
-      "maxEmulation": "GameCube/Wii all full speed, most 3DS/PS2 playable, some Wii U playable",
-      "emulationLimit": ""
-    },
-    "screen": {
-      "size": 5.5,
-      "type": {
-        "raw": "TFT Touchscreen",
-        "isTouchscreen": true,
-        "isPenCapable": false,
-        "type": "TFT"
-      },
-      "resolution": [
-        {
-          "raw": "60 hz(x2)",
-          "width": 60,
-          "height": 2
-        }
-      ],
-      "ppi": [
-        null
-      ],
-      "aspectRatio": "primary: 400.53 ppisecondary: 380.95 ppi",
-      "lens": "primary: 16:9secondary: 4:3"
-    },
-    "cooling": {
-      "raw": "6000 mAh",
-      "hasHeatsink": false,
-      "hasFan": false,
-      "hasHeatPipe": false,
-      "hasVentilationCutouts": false
-    },
-    "controls": {
-      "dPad": {
-        "raw": "HeatsinkFanVentilation cutouts",
-        "type": "d-pad"
-      },
-      "analogs": {
-        "raw": "CrossUpper placement",
-        "dual": false,
-        "single": false,
-        "L3": false,
-        "R3": false,
-        "isHallSensor": false,
-        "isThumbstick": false,
-        "isSlidepad": false
-      },
-      "numberOfFaceButtons": 3,
-      "shoulderButtons": {
-        "raw": "4 Buttons",
-        "L": false,
-        "L1": false,
-        "L2": false,
-        "L3": false,
-        "R": false,
-        "R1": false,
-        "R2": false,
-        "R3": false,
-        "M1": false,
-        "M2": false,
-        "LC": false,
-        "RC": false,
-        "ZL": false,
-        "ZRVertical": false,
-        "ZRHorizontal": false
-      },
-      "extraButtons": {
-        "raw": "L1, R1, L2, R2Horizontal",
-        "power": false,
-        "reset": false,
-        "home": false,
-        "volumeUp": false,
-        "volumeDown": false,
-        "function": false,
-        "turbo": false,
-        "touchpad": false,
-        "fingerprint": false,
-        "mute": false,
-        "screenshot": false,
-        "programmableButtons": false
-      }
-    },
-    "outputs": {
-      "videoOutput": {
-        "raw": "WiFi 6E, Bluetooth 5.4",
-        "hasUsbC": false,
-        "hasMicroHdmi": false,
-        "hasMiniHdmi": false,
-        "hasHdmi": false,
-        "hasDvi": false,
-        "hasVga": false,
-        "hasDisplayPort": false,
-        "OcuLink": false,
-        "AV": false
-      },
-      "audioOutput": {
-        "raw": "USB-C video outBottom facing",
-        "has35mmJack": false,
-        "hasHeadphoneJack": false,
-        "hasUsbC": true
-      },
-      "speaker": {
-        "type": "unknown"
-      }
-    },
-    "reviews": {
-      "count": null,
-      "average": null,
-      "videoReviews": [
-        {
-          "url": "https://www.youtube.com/watch?v=pEeqgBc8LUw",
-          "name": "1"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=9l4WZYU9Cg8",
-          "name": "2"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=tDtGGd2LcSc",
-          "name": "3"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=rnmXBJ3KFP0",
-          "name": "Retro Game Corps"
-        }
-      ],
-      "writtenReviews": []
-    },
-    "pricing": {
-      "raw": "$219",
-      "average": 219,
-      "range": {
-        "min": 219,
-        "max": 219
-      },
-      "currency": "USD",
-      "category": "mid",
-      "discontinued": null
-    },
-    "pros": [
-      "-"
-    ],
-    "cons": [],
-    "vendorLinks": [
-      {
-        "url": "https://www.goretroid.com/collections/frontpage/products/retroid-pocket-duo-lite-handheld?variant=55011240116448",
-        "name": "GoRetroid.com"
-      }
-    ],
-    "notes": [
-      ""
-    ]
-  },
-  {
     "id": "rg-dds",
-    "index": 2,
+    "index": 1,
     "name": {
       "raw": "RG DDS",
       "sanitized": "rg-dds",
@@ -573,7 +136,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_19.jpg",
+      "originalUrl": "resources/cellImage_0_18.jpg",
       "pngUrl": "/devices/rg-dds.png",
       "webpUrl": "/devices/rg-dds.webp",
       "alt": "rg dds",
@@ -876,6 +439,443 @@
       {
         "url": "https://www.aliexpress.us/item/3256813216173767.html",
         "name": "4"
+      }
+    ],
+    "notes": [
+      ""
+    ]
+  },
+  {
+    "id": "retroid-pocket-duo-lite-plus",
+    "index": 2,
+    "name": {
+      "raw": "Retroid Pocket Duo Lite Plus",
+      "sanitized": "retroid-pocket-duo-lite-plus",
+      "normalized": "Retroid Pocket Duo Lite Plus"
+    },
+    "brand": {
+      "raw": "Retroid / Moorechip",
+      "sanitized": "Retroid-Moorechip",
+      "normalized": "Retroid / Moorechip"
+    },
+    "os": {
+      "raw": "Android 16, Linux",
+      "icons": [
+        "ph-android-logo",
+        "ph-linux-logo"
+      ],
+      "list": [
+        "Android 16",
+        "Linux"
+      ],
+      "customFirmwares": []
+    },
+    "tags": [
+      {
+        "name": "Android",
+        "slug": "android",
+        "type": "os"
+      },
+      {
+        "name": "Linux",
+        "slug": "linux",
+        "type": "os"
+      },
+      {
+        "name": "Retroid / Moorechip",
+        "slug": "Retroid-Moorechip",
+        "type": "brand"
+      },
+      {
+        "name": "$$",
+        "slug": "mid",
+        "type": "price"
+      },
+      {
+        "name": "Clamshell",
+        "slug": "clamshell",
+        "type": "formFactor"
+      },
+      {
+        "name": "TFT",
+        "slug": "tft",
+        "type": "screenType"
+      },
+      {
+        "name": "2026",
+        "slug": "year-2026",
+        "type": "releaseDate"
+      },
+      {
+        "name": "Handheld",
+        "slug": "handheld",
+        "type": "deviceType"
+      }
+    ],
+    "totalRating": 4.5,
+    "lowBatteryIndicator": null,
+    "hackingGuides": [],
+    "systemOnChip": "Qualcomm Dragonwing Q-7790(Snapdragon 7 Gen 4)",
+    "architecture": {
+      "type": "ARM"
+    },
+    "ram": {
+      "raw": "8 GB LPDDR4X",
+      "sizes": [
+        8
+      ],
+      "unit": "GB",
+      "type": "LPDDR4X"
+    },
+    "rumble": false,
+    "sensors": {
+      "raw": "?",
+      "hasMicrophone": false,
+      "hasAccelerometer": false,
+      "hasGyroscope": false,
+      "hasCompass": false,
+      "hasMagnetometer": false,
+      "hasBarometer": false,
+      "hasProximitySensor": false,
+      "hasAmbientLightSensor": false,
+      "hasFingerprintSensor": false,
+      "hasCamera": false,
+      "hasGravitySensor": false,
+      "hasPressureSensor": false,
+      "hasTemperatureSensor": false,
+      "hasHumiditySensor": false,
+      "hasHeartRateSensor": false,
+      "hasAntenna": false,
+      "screenClosure": false
+    },
+    "volumeControl": {
+      "type": "unknown"
+    },
+    "brightnessControl": {
+      "type": "dedicated-button"
+    },
+    "powerControl": {
+      "type": "unknown"
+    },
+    "battery": {
+      "raw": "Tempered Glass(OCA Laminated)",
+      "capacity": null,
+      "unit": null,
+      "type": "Lithium-ion",
+      "removable": false,
+      "charging": "USB-C"
+    },
+    "chargePort": {
+      "raw": "Back, Home, Power, Volume +-",
+      "type": null,
+      "numberOfPorts": null
+    },
+    "storage": "usb-cbottom facing",
+    "dimensions": {
+      "length": null,
+      "width": null,
+      "height": null
+    },
+    "weight": 158,
+    "shellMaterial": {
+      "raw": "372 grams",
+      "isPlastic": false,
+      "isMetal": false,
+      "isAluminum": false,
+      "isMagnesiumAlloy": false,
+      "isOther": true
+    },
+    "colors": [
+      "Plastic"
+    ],
+    "image": {
+      "originalUrl": "resources/cellImage_0_19.jpg",
+      "pngUrl": "/devices/retroid-pocket-duo-lite-plus.png",
+      "webpUrl": "/devices/retroid-pocket-duo-lite-plus.webp",
+      "alt": "retroid pocket duo lite plus",
+      "pocketbaseUrl": null
+    },
+    "released": {
+      "raw": "2026 / 11",
+      "mentionedDate": "2026-11-01T00:00:00.000Z"
+    },
+    "formFactor": "clamshell(dual screen)",
+    "systemRatings": [
+      {
+        "system": "PlayStation 2",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "PlayStation 1",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "PlayStation Portable",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "Wii",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "GameCube",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "3DS",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "DS",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "N64",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "SNES",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "NES",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "Game Boy Advance",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "Game Boy",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "Saturn",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "Dreamcast",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "Genesis",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "Wii U",
+        "ratingMark": "C",
+        "ratingNumber": 3
+      },
+      {
+        "system": "Switch",
+        "ratingMark": "D",
+        "ratingNumber": 2
+      },
+      {
+        "system": "PlayStation 3",
+        "ratingMark": "F",
+        "ratingNumber": 1
+      }
+    ],
+    "deviceType": "handheld",
+    "connectivity": {
+      "hasWifi": false,
+      "hasBluetooth": false,
+      "hasNfc": false,
+      "hasUsb": false,
+      "hasUsbC": true
+    },
+    "cpus": [
+      {
+        "raw": "Cortex-A720 / Cortex-A5204x / 4x",
+        "names": [
+          "Cortex-A720 / Cortex-A5204x / 4x"
+        ],
+        "cores": 8,
+        "threads": 8,
+        "clockSpeed": {
+          "min": 1.8,
+          "max": 1.8,
+          "unit": "GHZ"
+        }
+      }
+    ],
+    "gpus": [
+      {
+        "name": "Qualcomm Adreno 722",
+        "cores": 1,
+        "clockSpeed": {
+          "min": 1.15,
+          "max": 1.15,
+          "unit": "GHZ"
+        }
+      }
+    ],
+    "performance": {
+      "rating": 10,
+      "normalizedRating": 6.7,
+      "tier": "💥💥💥💥💥(estimate)",
+      "maxEmulation": "GameCube/Wii all full speed, most 3DS/PS2 playable, some Wii U playable",
+      "emulationLimit": ""
+    },
+    "screen": {
+      "size": 5.5,
+      "type": {
+        "raw": "TFT Touchscreen",
+        "isTouchscreen": true,
+        "isPenCapable": false,
+        "type": "TFT"
+      },
+      "resolution": [
+        {
+          "raw": "60 hz(x2)",
+          "width": 60,
+          "height": 2
+        }
+      ],
+      "ppi": [
+        null
+      ],
+      "aspectRatio": "primary: 400.53 ppisecondary: 380.95 ppi",
+      "lens": "primary: 16:9secondary: 4:3"
+    },
+    "cooling": {
+      "raw": "6000 mAh",
+      "hasHeatsink": false,
+      "hasFan": false,
+      "hasHeatPipe": false,
+      "hasVentilationCutouts": false
+    },
+    "controls": {
+      "dPad": {
+        "raw": "HeatsinkFanVentilation cutouts",
+        "type": "d-pad"
+      },
+      "analogs": {
+        "raw": "CrossUpper placement",
+        "dual": false,
+        "single": false,
+        "L3": false,
+        "R3": false,
+        "isHallSensor": false,
+        "isThumbstick": false,
+        "isSlidepad": false
+      },
+      "numberOfFaceButtons": 3,
+      "shoulderButtons": {
+        "raw": "4 Buttons",
+        "L": false,
+        "L1": false,
+        "L2": false,
+        "L3": false,
+        "R": false,
+        "R1": false,
+        "R2": false,
+        "R3": false,
+        "M1": false,
+        "M2": false,
+        "LC": false,
+        "RC": false,
+        "ZL": false,
+        "ZRVertical": false,
+        "ZRHorizontal": false
+      },
+      "extraButtons": {
+        "raw": "L1, R1, L2, R2Horizontal",
+        "power": false,
+        "reset": false,
+        "home": false,
+        "volumeUp": false,
+        "volumeDown": false,
+        "function": false,
+        "turbo": false,
+        "touchpad": false,
+        "fingerprint": false,
+        "mute": false,
+        "screenshot": false,
+        "programmableButtons": false
+      }
+    },
+    "outputs": {
+      "videoOutput": {
+        "raw": "WiFi 6E, Bluetooth 5.4",
+        "hasUsbC": false,
+        "hasMicroHdmi": false,
+        "hasMiniHdmi": false,
+        "hasHdmi": false,
+        "hasDvi": false,
+        "hasVga": false,
+        "hasDisplayPort": false,
+        "OcuLink": false,
+        "AV": false
+      },
+      "audioOutput": {
+        "raw": "USB-C video outBottom facing",
+        "has35mmJack": false,
+        "hasHeadphoneJack": false,
+        "hasUsbC": true
+      },
+      "speaker": {
+        "type": "unknown"
+      }
+    },
+    "reviews": {
+      "count": null,
+      "average": null,
+      "videoReviews": [
+        {
+          "url": "https://www.youtube.com/watch?v=pEeqgBc8LUw",
+          "name": "1"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=9l4WZYU9Cg8",
+          "name": "2"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=tDtGGd2LcSc",
+          "name": "3"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=rnmXBJ3KFP0",
+          "name": "Retro Game Corps"
+        }
+      ],
+      "writtenReviews": []
+    },
+    "pricing": {
+      "raw": "$219",
+      "average": 219,
+      "range": {
+        "min": 219,
+        "max": 219
+      },
+      "currency": "USD",
+      "category": "mid",
+      "discontinued": null
+    },
+    "pros": [
+      "-"
+    ],
+    "cons": [],
+    "vendorLinks": [
+      {
+        "url": "https://www.goretroid.com/collections/frontpage/products/retroid-pocket-duo-lite-handheld?variant=55011240116448",
+        "name": "GoRetroid.com"
       }
     ],
     "notes": [
