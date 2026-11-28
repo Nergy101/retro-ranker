@@ -508,14 +508,14 @@
       "type": "ARM"
     },
     "ram": {
-      "raw": "",
+      "raw": "?",
       "sizes": null,
       "unit": null,
-      "type": null
+      "type": "other"
     },
     "rumble": false,
     "sensors": {
-      "raw": "",
+      "raw": "?",
       "hasMicrophone": false,
       "hasAccelerometer": false,
       "hasGyroscope": false,
@@ -534,7 +534,9 @@
       "hasAntenna": false,
       "screenClosure": false
     },
-    "volumeControl": null,
+    "volumeControl": {
+      "type": "unknown"
+    },
     "brightnessControl": {
       "type": "dedicated-button"
     },
@@ -562,7 +564,7 @@
     },
     "weight": null,
     "shellMaterial": {
-      "raw": "",
+      "raw": "?",
       "isPlastic": false,
       "isMetal": false,
       "isAluminum": false,
@@ -573,7 +575,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": null,
+      "originalUrl": "resources/cellImage_0_19.jpg",
       "pngUrl": "/devices/rg-47g1.png",
       "webpUrl": "/devices/rg-47g1.webp",
       "alt": "rg 47g1",
@@ -729,11 +731,11 @@
       "ppi": [
         1280
       ],
-      "aspectRatio": "",
+      "aspectRatio": "340.43 ppi",
       "lens": "4:3"
     },
     "cooling": {
-      "raw": "",
+      "raw": "?",
       "hasHeatsink": false,
       "hasFan": false,
       "hasHeatPipe": false,
@@ -741,7 +743,7 @@
     },
     "controls": {
       "dPad": {
-        "raw": "",
+        "raw": "?",
         "type": "d-pad"
       },
       "analogs": {
@@ -791,7 +793,7 @@
     },
     "outputs": {
       "videoOutput": {
-        "raw": "",
+        "raw": "?",
         "hasUsbC": false,
         "hasMicroHdmi": false,
         "hasMiniHdmi": false,
@@ -803,7 +805,7 @@
         "AV": false
       },
       "audioOutput": {
-        "raw": "",
+        "raw": "?",
         "has35mmJack": false,
         "hasHeadphoneJack": false,
         "hasUsbC": false
@@ -824,7 +826,7 @@
       "writtenReviews": []
     },
     "pricing": {
-      "raw": "",
+      "raw": "?",
       "average": 0,
       "range": {
         "min": 0,
@@ -855,20 +857,35 @@
       "normalized": "Mangmi"
     },
     "os": {
-      "raw": "",
+      "raw": "Android 13",
       "icons": [
-        "ph-empty"
+        "ph-android-logo"
       ],
       "list": [
-        ""
+        "Android 13"
       ],
       "customFirmwares": []
     },
     "tags": [
       {
+        "name": "Android",
+        "slug": "android",
+        "type": "os"
+      },
+      {
         "name": "Mangmi",
         "slug": "Mangmi",
         "type": "brand"
+      },
+      {
+        "name": "Horizontal",
+        "slug": "horizontal",
+        "type": "formFactor"
+      },
+      {
+        "name": "IPS",
+        "slug": "ips",
+        "type": "screenType"
       },
       {
         "name": "Upcoming",
@@ -881,20 +898,24 @@
         "type": "deviceType"
       }
     ],
-    "totalRating": 0,
+    "totalRating": 4.92,
     "lowBatteryIndicator": null,
     "hackingGuides": [],
-    "systemOnChip": "",
-    "architecture": null,
+    "systemOnChip": "Qualcomm Snapdragon 865",
+    "architecture": {
+      "type": "ARM"
+    },
     "ram": {
-      "raw": "",
-      "sizes": null,
-      "unit": null,
-      "type": null
+      "raw": "8 GB LPDDR4X",
+      "sizes": [
+        8
+      ],
+      "unit": "GB",
+      "type": "LPDDR4X"
     },
     "rumble": false,
     "sensors": {
-      "raw": "",
+      "raw": "✅",
       "hasMicrophone": false,
       "hasAccelerometer": false,
       "hasGyroscope": false,
@@ -913,11 +934,17 @@
       "hasAntenna": false,
       "screenClosure": false
     },
-    "volumeControl": null,
-    "brightnessControl": null,
-    "powerControl": null,
+    "volumeControl": {
+      "type": "unknown"
+    },
+    "brightnessControl": {
+      "type": "dedicated-button"
+    },
+    "powerControl": {
+      "type": "unknown"
+    },
     "battery": {
-      "raw": "",
+      "raw": "Tempered Glass(OCA Laminated)",
       "capacity": null,
       "unit": null,
       "type": "Lithium-ion",
@@ -925,19 +952,19 @@
       "charging": "USB-C"
     },
     "chargePort": {
-      "raw": "",
+      "raw": "Home, Menu, Power, Volume +-",
       "type": null,
       "numberOfPorts": null
     },
-    "storage": "",
+    "storage": "usb-cbottom facing",
     "dimensions": {
       "length": null,
       "width": null,
       "height": null
     },
-    "weight": null,
+    "weight": 203,
     "shellMaterial": {
-      "raw": "",
+      "raw": "289 grams",
       "isPlastic": false,
       "isMetal": false,
       "isAluminum": false,
@@ -945,10 +972,10 @@
       "isOther": true
     },
     "colors": [
-      ""
+      "Plastic"
     ],
     "image": {
-      "originalUrl": null,
+      "originalUrl": "resources/cellImage_0_20.jpg",
       "pngUrl": "/devices/mangmi-air-x-pro.png",
       "webpUrl": "/devices/mangmi-air-x-pro.webp",
       "alt": "mangmi air x pro",
@@ -958,97 +985,97 @@
       "raw": "Upcoming(?)",
       "mentionedDate": null
     },
-    "formFactor": "",
+    "formFactor": "horizontal",
     "systemRatings": [
       {
-        "system": "Switch",
-        "ratingMark": "N/A",
-        "ratingNumber": null
-      },
-      {
-        "system": "PlayStation 3",
-        "ratingMark": "N/A",
-        "ratingNumber": null
-      },
-      {
         "system": "PlayStation 2",
-        "ratingMark": "N/A",
-        "ratingNumber": null
+        "ratingMark": "A",
+        "ratingNumber": 5
       },
       {
         "system": "PlayStation 1",
-        "ratingMark": "N/A",
-        "ratingNumber": null
+        "ratingMark": "A",
+        "ratingNumber": 5
       },
       {
         "system": "PlayStation Portable",
-        "ratingMark": "N/A",
-        "ratingNumber": null
-      },
-      {
-        "system": "Wii U",
-        "ratingMark": "N/A",
-        "ratingNumber": null
+        "ratingMark": "A",
+        "ratingNumber": 5
       },
       {
         "system": "Wii",
-        "ratingMark": "N/A",
-        "ratingNumber": null
+        "ratingMark": "A",
+        "ratingNumber": 5
       },
       {
         "system": "GameCube",
-        "ratingMark": "N/A",
-        "ratingNumber": null
+        "ratingMark": "A",
+        "ratingNumber": 5
       },
       {
         "system": "3DS",
-        "ratingMark": "N/A",
-        "ratingNumber": null
+        "ratingMark": "A",
+        "ratingNumber": 5
       },
       {
         "system": "DS",
-        "ratingMark": "N/A",
-        "ratingNumber": null
+        "ratingMark": "A",
+        "ratingNumber": 5
       },
       {
         "system": "N64",
-        "ratingMark": "N/A",
-        "ratingNumber": null
+        "ratingMark": "A",
+        "ratingNumber": 5
       },
       {
         "system": "SNES",
-        "ratingMark": "N/A",
-        "ratingNumber": null
+        "ratingMark": "A",
+        "ratingNumber": 5
       },
       {
         "system": "NES",
-        "ratingMark": "N/A",
-        "ratingNumber": null
+        "ratingMark": "A",
+        "ratingNumber": 5
       },
       {
         "system": "Game Boy Advance",
-        "ratingMark": "N/A",
-        "ratingNumber": null
+        "ratingMark": "A",
+        "ratingNumber": 5
       },
       {
         "system": "Game Boy",
-        "ratingMark": "N/A",
-        "ratingNumber": null
+        "ratingMark": "A",
+        "ratingNumber": 5
       },
       {
         "system": "Saturn",
-        "ratingMark": "N/A",
-        "ratingNumber": null
+        "ratingMark": "A",
+        "ratingNumber": 5
       },
       {
         "system": "Dreamcast",
-        "ratingMark": "N/A",
-        "ratingNumber": null
+        "ratingMark": "A",
+        "ratingNumber": 5
       },
       {
         "system": "Genesis",
-        "ratingMark": "N/A",
-        "ratingNumber": null
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "Wii U",
+        "ratingMark": "C",
+        "ratingNumber": 3
+      },
+      {
+        "system": "Switch",
+        "ratingMark": "D",
+        "ratingNumber": 2
+      },
+      {
+        "system": "PlayStation 3",
+        "ratingMark": "D",
+        "ratingNumber": 2
       }
     ],
     "deviceType": "handheld",
@@ -1061,38 +1088,54 @@
     },
     "cpus": [
       {
-        "raw": "",
+        "raw": "Cortex-A77 / Cortex-A554x / 4x",
         "names": [
-          ""
+          "Cortex-A77 / Cortex-A554x / 4x"
         ],
-        "cores": null,
-        "threads": null,
-        "clockSpeed": null
+        "cores": 8,
+        "threads": 8,
+        "clockSpeed": {
+          "min": 1.8,
+          "max": 1.8,
+          "unit": "GHZ"
+        }
       }
     ],
     "gpus": [
       {
-        "name": "",
-        "cores": null,
-        "clockSpeed": null
+        "name": "Qualcomm Adreno 650",
+        "cores": 1,
+        "clockSpeed": {
+          "min": 587,
+          "max": 587,
+          "unit": "MHZ"
+        }
       }
     ],
     "performance": {
-      "rating": 0,
-      "normalizedRating": 0,
-      "tier": "Unknown",
-      "maxEmulation": "",
+      "rating": 9,
+      "normalizedRating": 6,
+      "tier": "💥💥💥💥½",
+      "maxEmulation": "GameCube mostly all full speed, most Wii/3DS playable, some PS2/Wii U playable",
       "emulationLimit": ""
     },
     "screen": {
-      "size": null,
-      "type": null,
+      "size": 5.5,
+      "type": {
+        "raw": "IPS Touchscreen",
+        "isTouchscreen": true,
+        "isPenCapable": false,
+        "type": "IPS"
+      },
       "resolution": [],
-      "aspectRatio": "",
-      "lens": ""
+      "ppi": [
+        1920
+      ],
+      "aspectRatio": "400.53 ppi",
+      "lens": "16:9"
     },
     "cooling": {
-      "raw": "",
+      "raw": "5000 mAh",
       "hasHeatsink": false,
       "hasFan": false,
       "hasHeatPipe": false,
@@ -1100,11 +1143,11 @@
     },
     "controls": {
       "dPad": {
-        "raw": "",
+        "raw": "HeatsinkFanVentilation cutouts",
         "type": "d-pad"
       },
       "analogs": {
-        "raw": "",
+        "raw": "CrossUpper placement",
         "dual": false,
         "single": false,
         "L3": false,
@@ -1113,9 +1156,9 @@
         "isThumbstick": false,
         "isSlidepad": false
       },
-      "numberOfFaceButtons": null,
+      "numberOfFaceButtons": 3,
       "shoulderButtons": {
-        "raw": "",
+        "raw": "4 Buttons",
         "L": false,
         "L1": false,
         "L2": false,
@@ -1133,7 +1176,7 @@
         "ZRHorizontal": false
       },
       "extraButtons": {
-        "raw": "",
+        "raw": "L1, R1, L2, R2VerticalAnalog Triggers",
         "power": false,
         "reset": false,
         "home": false,
@@ -1150,7 +1193,7 @@
     },
     "outputs": {
       "videoOutput": {
-        "raw": "",
+        "raw": "WiFi 6, Bluetooth 5.1",
         "hasUsbC": false,
         "hasMicroHdmi": false,
         "hasMiniHdmi": false,
@@ -1162,12 +1205,14 @@
         "AV": false
       },
       "audioOutput": {
-        "raw": "",
+        "raw": "?",
         "has35mmJack": false,
         "hasHeadphoneJack": false,
         "hasUsbC": false
       },
-      "speaker": null
+      "speaker": {
+        "type": "unknown"
+      }
     },
     "reviews": {
       "count": null,
@@ -1176,7 +1221,7 @@
       "writtenReviews": []
     },
     "pricing": {
-      "raw": "",
+      "raw": "?",
       "average": 0,
       "range": {
         "min": 0,
@@ -2393,7 +2438,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_19.jpg",
+      "originalUrl": "resources/cellImage_0_21.jpg",
       "pngUrl": "/devices/retroid-pocket-duo-lite-plus.png",
       "webpUrl": "/devices/retroid-pocket-duo-lite-plus.webp",
       "alt": "retroid pocket duo lite plus",
@@ -2823,7 +2868,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_20.jpg",
+      "originalUrl": "resources/cellImage_0_22.jpg",
       "pngUrl": "/devices/odin-3-portal.png",
       "webpUrl": "/devices/odin-3-portal.webp",
       "alt": "odin 3 portal",
@@ -3255,7 +3300,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_21.jpg",
+      "originalUrl": "resources/cellImage_0_23.jpg",
       "pngUrl": "/devices/konkr-pocket-block.png",
       "webpUrl": "/devices/konkr-pocket-block.webp",
       "alt": "konkr pocket block",
@@ -3499,6 +3544,10 @@
       "average": null,
       "videoReviews": [
         {
+          "url": "https://www.youtube.com/watch?v=wvK3K_3i4VE&pp=ugUHEgVlbi1VUw%3D%3D",
+          "name": "Retro Game Corps"
+        },
+        {
           "url": "https://www.youtube.com/watch?v=bQJS4JYZd18",
           "name": "Tech Dweeb"
         },
@@ -3517,16 +3566,12 @@
         {
           "url": "https://www.youtube.com/watch?v=j69wT9fiVBI&pp=ygUSS09OS1IgUG9ja2V0IEJsb2Nr",
           "name": "2"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=ih7cy_aXbAo",
-          "name": "RG Handhelds"
         }
       ],
       "writtenReviews": [
         {
-          "url": "https://www.youtube.com/watch?v=_yV3Ch3YId8&pp=ygUSS09OS1IgUG9ja2V0IEJsb2Nr",
-          "name": "Laplanet"
+          "url": "https://www.youtube.com/watch?v=ih7cy_aXbAo",
+          "name": "RG Handhelds"
         }
       ]
     },
@@ -3703,7 +3748,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_22.jpg",
+      "originalUrl": "resources/cellImage_0_24.jpg",
       "pngUrl": "/devices/retroid-pocket-duo.png",
       "webpUrl": "/devices/retroid-pocket-duo.webp",
       "alt": "retroid pocket duo",
@@ -4161,7 +4206,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_23.jpg",
+      "originalUrl": "resources/cellImage_0_25.jpg",
       "pngUrl": "/devices/rog-xbox-ally-x20.png",
       "webpUrl": "/devices/rog-xbox-ally-x20.webp",
       "alt": "rog xbox ally x20",
@@ -4602,7 +4647,7 @@
       "Metal (Magnesium Aluminum Alloy)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_24.jpg",
+      "originalUrl": "resources/cellImage_0_26.jpg",
       "pngUrl": "/devices/gpd-win-max-3.png",
       "webpUrl": "/devices/gpd-win-max-3.webp",
       "alt": "gpd win max 3",
@@ -5039,7 +5084,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_25.jpg",
+      "originalUrl": "resources/cellImage_0_27.jpg",
       "pngUrl": "/devices/retroid-pocket-duo-lite.png",
       "webpUrl": "/devices/retroid-pocket-duo-lite.webp",
       "alt": "retroid pocket duo lite",
@@ -5486,7 +5531,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_25.jpg",
+      "originalUrl": "resources/cellImage_0_27.jpg",
       "pngUrl": "/devices/rg-ds-plus.png",
       "webpUrl": "/devices/rg-ds-plus.webp",
       "alt": "rg ds plus",
@@ -5919,7 +5964,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_26.jpg",
+      "originalUrl": "resources/cellImage_0_28.jpg",
       "pngUrl": "/devices/trimui-brick-hammer-pro-u.png",
       "webpUrl": "/devices/trimui-brick-hammer-pro-u.webp",
       "alt": "trimui brick hammer pro u",
@@ -6351,7 +6396,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_27.jpg",
+      "originalUrl": "resources/cellImage_0_29.jpg",
       "pngUrl": "/devices/rg35.png",
       "webpUrl": "/devices/rg35.webp",
       "alt": "rg35",
@@ -6794,7 +6839,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_28.jpg",
+      "originalUrl": "resources/cellImage_0_30.jpg",
       "pngUrl": "/devices/rg55g1.png",
       "webpUrl": "/devices/rg55g1.webp",
       "alt": "rg55g1",
@@ -7239,7 +7284,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_29.jpg",
+      "originalUrl": "resources/cellImage_0_31.jpg",
       "pngUrl": "/devices/konkr-pocket-advance.png",
       "webpUrl": "/devices/konkr-pocket-advance.webp",
       "alt": "konkr pocket advance",
@@ -7668,7 +7713,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_30.jpg",
+      "originalUrl": "resources/cellImage_0_32.jpg",
       "pngUrl": "/devices/mangmi-air-y.png",
       "webpUrl": "/devices/mangmi-air-y.webp",
       "alt": "mangmi air y",
@@ -8097,7 +8142,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_31.jpg",
+      "originalUrl": "resources/cellImage_0_33.jpg",
       "pngUrl": "/devices/mangmi-air-y-pro.png",
       "webpUrl": "/devices/mangmi-air-y-pro.webp",
       "alt": "mangmi air y pro",
@@ -8526,7 +8571,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_32.jpg",
+      "originalUrl": "resources/cellImage_0_34.jpg",
       "pngUrl": "/devices/rg-sp.png",
       "webpUrl": "/devices/rg-sp.webp",
       "alt": "rg sp",
@@ -8955,7 +9000,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_33.jpg",
+      "originalUrl": "resources/cellImage_0_35.jpg",
       "pngUrl": "/devices/onexplayer-3.png",
       "webpUrl": "/devices/onexplayer-3.webp",
       "alt": "onexplayer 3",
@@ -9390,7 +9435,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_34.jpg",
+      "originalUrl": "resources/cellImage_0_36.jpg",
       "pngUrl": "/devices/gkd-350h-ultra.png",
       "webpUrl": "/devices/gkd-350h-ultra.webp",
       "alt": "gkd 350h ultra",
@@ -9842,7 +9887,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_35.jpg",
+      "originalUrl": "resources/cellImage_0_37.jpg",
       "pngUrl": "/devices/retroid-pocket-nova.png",
       "webpUrl": "/devices/retroid-pocket-nova.webp",
       "alt": "retroid pocket nova",
@@ -10295,7 +10340,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_36.jpg",
+      "originalUrl": "resources/cellImage_0_38.jpg",
       "pngUrl": "/devices/ayaneo-next-2.png",
       "webpUrl": "/devices/ayaneo-next-2.webp",
       "alt": "ayaneo next 2",
@@ -10711,7 +10756,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_37.jpg",
+      "originalUrl": "resources/cellImage_0_39.jpg",
       "pngUrl": "/devices/pocket-micro-2.png",
       "webpUrl": "/devices/pocket-micro-2.webp",
       "alt": "pocket micro 2",
@@ -11144,7 +11189,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_38.jpg",
+      "originalUrl": "resources/cellImage_0_40.jpg",
       "pngUrl": "/devices/trimui-brick-pro.png",
       "webpUrl": "/devices/trimui-brick-pro.webp",
       "alt": "trimui brick pro",
@@ -11593,7 +11638,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_39.jpg",
+      "originalUrl": "resources/cellImage_0_41.jpg",
       "pngUrl": "/devices/msi-claw-8-ex-ai-plus-.png",
       "webpUrl": "/devices/msi-claw-8-ex-ai-plus-.webp",
       "alt": "msi claw 8 ex ai+",
@@ -12015,7 +12060,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_40.jpg",
+      "originalUrl": "resources/cellImage_0_42.jpg",
       "pngUrl": "/devices/konkr-fit.png",
       "webpUrl": "/devices/konkr-fit.webp",
       "alt": "konkr fit",
@@ -12435,7 +12480,7 @@
       "Metal (Aluminum) or Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_41.jpg",
+      "originalUrl": "resources/cellImage_0_43.jpg",
       "pngUrl": "/devices/rg-rotate.png",
       "webpUrl": "/devices/rg-rotate.webp",
       "alt": "rg rotate",
@@ -12875,7 +12920,7 @@
       "Plastic /Metal (Magnesium)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_42.jpg",
+      "originalUrl": "resources/cellImage_0_44.jpg",
       "pngUrl": "/devices/kt-r2.png",
       "webpUrl": "/devices/kt-r2.webp",
       "alt": "kt-r2",
@@ -13315,7 +13360,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_43.jpg",
+      "originalUrl": "resources/cellImage_0_45.jpg",
       "pngUrl": "/devices/rg-vita.png",
       "webpUrl": "/devices/rg-vita.webp",
       "alt": "rg vita",
@@ -13751,7 +13796,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_44.jpg",
+      "originalUrl": "resources/cellImage_0_46.jpg",
       "pngUrl": "/devices/rg-vita-pro.png",
       "webpUrl": "/devices/rg-vita-pro.webp",
       "alt": "rg vita pro",
@@ -14188,7 +14233,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_45.jpg",
+      "originalUrl": "resources/cellImage_0_47.jpg",
       "pngUrl": "/devices/gamemt-ex8.png",
       "webpUrl": "/devices/gamemt-ex8.webp",
       "alt": "gamemt ex8",
@@ -14623,7 +14668,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_46.jpg",
+      "originalUrl": "resources/cellImage_0_48.jpg",
       "pngUrl": "/devices/gamemt-psk5000-ex5.png",
       "webpUrl": "/devices/gamemt-psk5000-ex5.webp",
       "alt": "gamemt psk5000 / ex5",
@@ -15044,7 +15089,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_47.jpg",
+      "originalUrl": "resources/cellImage_0_49.jpg",
       "pngUrl": "/devices/k59.png",
       "webpUrl": "/devices/k59.webp",
       "alt": "k59",
@@ -15488,7 +15533,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_48.jpg",
+      "originalUrl": "resources/cellImage_0_50.jpg",
       "pngUrl": "/devices/onexfly-apex.png",
       "webpUrl": "/devices/onexfly-apex.webp",
       "alt": "onexfly apex",
@@ -15925,7 +15970,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_49.jpg",
+      "originalUrl": "resources/cellImage_0_51.jpg",
       "pngUrl": "/devices/pocket-s-mini.png",
       "webpUrl": "/devices/pocket-s-mini.webp",
       "alt": "pocket s mini",
@@ -16350,7 +16395,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_50.jpg",
+      "originalUrl": "resources/cellImage_0_52.jpg",
       "pngUrl": "/devices/mangmi-pocket-max.png",
       "webpUrl": "/devices/mangmi-pocket-max.webp",
       "alt": "mangmi pocket max",
@@ -16782,7 +16827,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_51.jpg",
+      "originalUrl": "resources/cellImage_0_53.jpg",
       "pngUrl": "/devices/msi-claw-a8.png",
       "webpUrl": "/devices/msi-claw-a8.webp",
       "alt": "msi claw a8",
@@ -17223,7 +17268,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_52.jpg",
+      "originalUrl": "resources/cellImage_0_54.jpg",
       "pngUrl": "/devices/pocket-vert.png",
       "webpUrl": "/devices/pocket-vert.webp",
       "alt": "pocket vert",
@@ -17657,7 +17702,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_53.jpg",
+      "originalUrl": "resources/cellImage_0_55.jpg",
       "pngUrl": "/devices/miniloong-pocket-1.png",
       "webpUrl": "/devices/miniloong-pocket-1.webp",
       "alt": "miniloong pocket 1",
@@ -18110,7 +18155,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_54.jpg",
+      "originalUrl": "resources/cellImage_0_56.jpg",
       "pngUrl": "/devices/retroid-pocket-6.png",
       "webpUrl": "/devices/retroid-pocket-6.webp",
       "alt": "retroid pocket 6",
@@ -18555,7 +18600,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_55.jpg",
+      "originalUrl": "resources/cellImage_0_57.jpg",
       "pngUrl": "/devices/one-35.png",
       "webpUrl": "/devices/one-35.webp",
       "alt": "one 35",
@@ -18985,7 +19030,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_56.jpg",
+      "originalUrl": "resources/cellImage_0_58.jpg",
       "pngUrl": "/devices/rg477v.png",
       "webpUrl": "/devices/rg477v.webp",
       "alt": "rg477v",
@@ -19428,7 +19473,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_57.jpg",
+      "originalUrl": "resources/cellImage_0_59.jpg",
       "pngUrl": "/devices/odin-3.png",
       "webpUrl": "/devices/odin-3.webp",
       "alt": "odin 3",
@@ -19878,7 +19923,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_58.jpg",
+      "originalUrl": "resources/cellImage_0_60.jpg",
       "pngUrl": "/devices/rg-ds.png",
       "webpUrl": "/devices/rg-ds.webp",
       "alt": "rg ds",
@@ -20327,7 +20372,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_59.jpg",
+      "originalUrl": "resources/cellImage_0_61.jpg",
       "pngUrl": "/devices/trimui-smart-pro-s.png",
       "webpUrl": "/devices/trimui-smart-pro-s.webp",
       "alt": "trimui smart pro s",
@@ -20779,7 +20824,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_60.jpg",
+      "originalUrl": "resources/cellImage_0_62.jpg",
       "pngUrl": "/devices/gpd-win-5.png",
       "webpUrl": "/devices/gpd-win-5.webp",
       "alt": "gpd win 5",
@@ -21228,7 +21273,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_61.jpg",
+      "originalUrl": "resources/cellImage_0_63.jpg",
       "pngUrl": "/devices/pocket-air-mini.png",
       "webpUrl": "/devices/pocket-air-mini.webp",
       "alt": "pocket air mini",
@@ -21669,7 +21714,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_62.jpg",
+      "originalUrl": "resources/cellImage_0_64.jpg",
       "pngUrl": "/devices/konkr-pocket-fit-g3-gen-3.png",
       "webpUrl": "/devices/konkr-pocket-fit-g3-gen-3.webp",
       "alt": "konkr pocket fit g3 gen 3",
@@ -22110,7 +22155,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_63.jpg",
+      "originalUrl": "resources/cellImage_0_65.jpg",
       "pngUrl": "/devices/konkr-pocket-fit-8-elite.png",
       "webpUrl": "/devices/konkr-pocket-fit-8-elite.webp",
       "alt": "konkr pocket fit 8 elite",
@@ -22547,7 +22592,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_63.jpg",
+      "originalUrl": "resources/cellImage_0_65.jpg",
       "pngUrl": "/devices/legion-go-gen-2.png",
       "webpUrl": "/devices/legion-go-gen-2.webp",
       "alt": "legion go gen 2",
@@ -23000,7 +23045,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_64.jpg",
+      "originalUrl": "resources/cellImage_0_66.jpg",
       "pngUrl": "/devices/retroid-pocket-g2.png",
       "webpUrl": "/devices/retroid-pocket-g2.webp",
       "alt": "retroid pocket g2",
@@ -23432,7 +23477,7 @@
       "Metal (Aluminum) & Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_65.jpg",
+      "originalUrl": "resources/cellImage_0_67.jpg",
       "pngUrl": "/devices/pocket-ds.png",
       "webpUrl": "/devices/pocket-ds.webp",
       "alt": "pocket ds",
@@ -23873,7 +23918,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_66.jpg",
+      "originalUrl": "resources/cellImage_0_68.jpg",
       "pngUrl": "/devices/miyoo-mini-flip.png",
       "webpUrl": "/devices/miyoo-mini-flip.webp",
       "alt": "miyoo mini flip",
@@ -24303,7 +24348,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_67.jpg",
+      "originalUrl": "resources/cellImage_0_69.jpg",
       "pngUrl": "/devices/rog-xbox-ally.png",
       "webpUrl": "/devices/rog-xbox-ally.webp",
       "alt": "rog xbox ally",
@@ -24744,7 +24789,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_68.jpg",
+      "originalUrl": "resources/cellImage_0_70.jpg",
       "pngUrl": "/devices/rog-xbox-ally-x.png",
       "webpUrl": "/devices/rog-xbox-ally-x.webp",
       "alt": "rog xbox ally x",
@@ -25201,7 +25246,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_69.jpg",
+      "originalUrl": "resources/cellImage_0_71.jpg",
       "pngUrl": "/devices/mangmi-air-x.png",
       "webpUrl": "/devices/mangmi-air-x.webp",
       "alt": "mangmi air x",
@@ -25649,7 +25694,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_70.jpg",
+      "originalUrl": "resources/cellImage_0_72.jpg",
       "pngUrl": "/devices/thor.png",
       "webpUrl": "/devices/thor.webp",
       "alt": "thor",
@@ -26138,7 +26183,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_71.jpg",
+      "originalUrl": "resources/cellImage_0_73.jpg",
       "pngUrl": "/devices/onexsugar-sugar-1.png",
       "webpUrl": "/devices/onexsugar-sugar-1.webp",
       "alt": "onexsugar sugar 1",
@@ -26567,7 +26612,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_72.jpg",
+      "originalUrl": "resources/cellImage_0_74.jpg",
       "pngUrl": "/devices/rg476h.png",
       "webpUrl": "/devices/rg476h.webp",
       "alt": "rg476h",
@@ -27020,7 +27065,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_73.jpg",
+      "originalUrl": "resources/cellImage_0_75.jpg",
       "pngUrl": "/devices/flip-1s-ds.png",
       "webpUrl": "/devices/flip-1s-ds.webp",
       "alt": "flip 1s ds",
@@ -27449,7 +27494,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_74.jpg",
+      "originalUrl": "resources/cellImage_0_76.jpg",
       "pngUrl": "/devices/xu20-v32.png",
       "webpUrl": "/devices/xu20-v32.webp",
       "alt": "xu20 v32",
@@ -27870,7 +27915,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_75.jpg",
+      "originalUrl": "resources/cellImage_0_77.jpg",
       "pngUrl": "/devices/rg477m.png",
       "webpUrl": "/devices/rg477m.webp",
       "alt": "rg477m",
@@ -28317,7 +28362,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_76.jpg",
+      "originalUrl": "resources/cellImage_0_78.jpg",
       "pngUrl": "/devices/pocket-s2.png",
       "webpUrl": "/devices/pocket-s2.webp",
       "alt": "pocket s2",
@@ -28760,7 +28805,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_77.jpg",
+      "originalUrl": "resources/cellImage_0_79.jpg",
       "pngUrl": "/devices/action-pi-.png",
       "webpUrl": "/devices/action-pi-.webp",
       "alt": "action pi 兀",
@@ -29207,7 +29252,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_78.jpg",
+      "originalUrl": "resources/cellImage_0_80.jpg",
       "pngUrl": "/devices/zero-40.png",
       "webpUrl": "/devices/zero-40.webp",
       "alt": "zero 40",
@@ -29653,7 +29698,7 @@
       "Plastic & Metal"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_79.jpg",
+      "originalUrl": "resources/cellImage_0_81.jpg",
       "pngUrl": "/devices/rg-slide.png",
       "webpUrl": "/devices/rg-slide.webp",
       "alt": "rg slide",
@@ -30113,7 +30158,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_80.jpg",
+      "originalUrl": "resources/cellImage_0_82.jpg",
       "pngUrl": "/devices/rg35xx-pro.png",
       "webpUrl": "/devices/rg35xx-pro.webp",
       "alt": "rg35xx pro",
@@ -30553,7 +30598,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_81.jpg",
+      "originalUrl": "resources/cellImage_0_83.jpg",
       "pngUrl": "/devices/aokzoe-a1x.png",
       "webpUrl": "/devices/aokzoe-a1x.webp",
       "alt": "aokzoe a1x",
@@ -31003,7 +31048,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_82.jpg",
+      "originalUrl": "resources/cellImage_0_84.jpg",
       "pngUrl": "/devices/abxylute-one-pro.png",
       "webpUrl": "/devices/abxylute-one-pro.webp",
       "alt": "abxylute one pro",
@@ -31437,7 +31482,7 @@
       "?"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_83.jpg",
+      "originalUrl": "resources/cellImage_0_85.jpg",
       "pngUrl": "/devices/pocket-ace.png",
       "webpUrl": "/devices/pocket-ace.webp",
       "alt": "pocket ace",
@@ -31879,7 +31924,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_84.jpg",
+      "originalUrl": "resources/cellImage_0_86.jpg",
       "pngUrl": "/devices/v90s.png",
       "webpUrl": "/devices/v90s.webp",
       "alt": "v90s",
@@ -32327,7 +32372,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_85.jpg",
+      "originalUrl": "resources/cellImage_0_87.jpg",
       "pngUrl": "/devices/rg34xxsp.png",
       "webpUrl": "/devices/rg34xxsp.webp",
       "alt": "rg34xxsp",
@@ -32787,7 +32832,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_86.jpg",
+      "originalUrl": "resources/cellImage_0_88.jpg",
       "pngUrl": "/devices/retroid-pocket-mini-v2.png",
       "webpUrl": "/devices/retroid-pocket-mini-v2.webp",
       "alt": "retroid pocket mini v2",
@@ -33206,7 +33251,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_87.jpg",
+      "originalUrl": "resources/cellImage_0_89.jpg",
       "pngUrl": "/devices/ayaneo-3.png",
       "webpUrl": "/devices/ayaneo-3.webp",
       "alt": "ayaneo 3",
@@ -33648,7 +33693,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_88.jpg",
+      "originalUrl": "resources/cellImage_0_90.jpg",
       "pngUrl": "/devices/rg557.png",
       "webpUrl": "/devices/rg557.webp",
       "alt": "rg557",
@@ -34116,7 +34161,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_89.jpg",
+      "originalUrl": "resources/cellImage_0_91.jpg",
       "pngUrl": "/devices/retroid-pocket-classic.png",
       "webpUrl": "/devices/retroid-pocket-classic.webp",
       "alt": "retroid pocket classic",
@@ -34576,7 +34621,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_90.jpg",
+      "originalUrl": "resources/cellImage_0_92.jpg",
       "pngUrl": "/devices/k56.png",
       "webpUrl": "/devices/k56.webp",
       "alt": "k56",
@@ -35026,7 +35071,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_91.jpg",
+      "originalUrl": "resources/cellImage_0_93.jpg",
       "pngUrl": "/devices/retroid-pocket-flip-2.png",
       "webpUrl": "/devices/retroid-pocket-flip-2.webp",
       "alt": "retroid pocket flip 2",
@@ -35494,7 +35539,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_92.jpg",
+      "originalUrl": "resources/cellImage_0_94.jpg",
       "pngUrl": "/devices/ayaneo-pocket-micro-classic.png",
       "webpUrl": "/devices/ayaneo-pocket-micro-classic.webp",
       "alt": "ayaneo pocket micro classic",
@@ -35936,7 +35981,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_93.jpg",
+      "originalUrl": "resources/cellImage_0_95.jpg",
       "pngUrl": "/devices/onexplayer-g1.png",
       "webpUrl": "/devices/onexplayer-g1.webp",
       "alt": "onexplayer g1",
@@ -36374,7 +36419,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_94.jpg",
+      "originalUrl": "resources/cellImage_0_96.jpg",
       "pngUrl": "/devices/my-mini.png",
       "webpUrl": "/devices/my-mini.webp",
       "alt": "my mini",
@@ -36807,7 +36852,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_95.jpg",
+      "originalUrl": "resources/cellImage_0_97.jpg",
       "pngUrl": "/devices/gamemt-e6-max.png",
       "webpUrl": "/devices/gamemt-e6-max.webp",
       "alt": "gamemt e6 max",
@@ -37221,7 +37266,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_96.jpg",
+      "originalUrl": "resources/cellImage_0_98.jpg",
       "pngUrl": "/devices/u8.png",
       "webpUrl": "/devices/u8.webp",
       "alt": "u8",
@@ -37643,7 +37688,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_97.jpg",
+      "originalUrl": "resources/cellImage_0_99.jpg",
       "pngUrl": "/devices/qrd-vortex-f5.png",
       "webpUrl": "/devices/qrd-vortex-f5.webp",
       "alt": "qrd vortex f5",
@@ -38064,7 +38109,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_98.jpg",
+      "originalUrl": "resources/cellImage_0_100.jpg",
       "pngUrl": "/devices/batlexp-g350.png",
       "webpUrl": "/devices/batlexp-g350.webp",
       "alt": "batlexp g350",
@@ -38520,7 +38565,7 @@
       "Aluminum & Magnesium Alloy combination"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_98.jpg",
+      "originalUrl": "resources/cellImage_0_100.jpg",
       "pngUrl": "/devices/gpd-win-mini-2025.png",
       "webpUrl": "/devices/gpd-win-mini-2025.webp",
       "alt": "gpd win mini 2025",
@@ -38953,7 +38998,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_99.jpg",
+      "originalUrl": "resources/cellImage_0_101.jpg",
       "pngUrl": "/devices/v20.png",
       "webpUrl": "/devices/v20.webp",
       "alt": "v20",
@@ -39377,7 +39422,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_100.jpg",
+      "originalUrl": "resources/cellImage_0_102.jpg",
       "pngUrl": "/devices/rx6h.png",
       "webpUrl": "/devices/rx6h.webp",
       "alt": "rx6h",
@@ -39807,7 +39852,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_101.jpg",
+      "originalUrl": "resources/cellImage_0_103.jpg",
       "pngUrl": "/devices/legion-go-s.png",
       "webpUrl": "/devices/legion-go-s.webp",
       "alt": "legion go s",
@@ -40288,7 +40333,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_102.jpg",
+      "originalUrl": "resources/cellImage_0_104.jpg",
       "pngUrl": "/devices/gkd-pixel-2.png",
       "webpUrl": "/devices/gkd-pixel-2.webp",
       "alt": "gkd pixel 2",
@@ -40739,7 +40784,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_103.jpg",
+      "originalUrl": "resources/cellImage_0_105.jpg",
       "pngUrl": "/devices/msi-claw-8-ai-plus-.png",
       "webpUrl": "/devices/msi-claw-8-ai-plus-.webp",
       "alt": "msi claw 8 ai+",
@@ -41207,7 +41252,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_104.jpg",
+      "originalUrl": "resources/cellImage_0_106.jpg",
       "pngUrl": "/devices/msi-claw-7-ai-plus-.png",
       "webpUrl": "/devices/msi-claw-7-ai-plus-.webp",
       "alt": "msi claw 7 ai+",
@@ -41643,7 +41688,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_105.jpg",
+      "originalUrl": "resources/cellImage_0_107.jpg",
       "pngUrl": "/devices/z35s-hg3506.png",
       "webpUrl": "/devices/z35s-hg3506.webp",
       "alt": "z35s / hg3506",
@@ -42065,7 +42110,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_106.jpg",
+      "originalUrl": "resources/cellImage_0_108.jpg",
       "pngUrl": "/devices/onexplayer-x1-pro.png",
       "webpUrl": "/devices/onexplayer-x1-pro.webp",
       "alt": "onexplayer x1 pro",
@@ -42495,7 +42540,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_107.jpg",
+      "originalUrl": "resources/cellImage_0_109.jpg",
       "pngUrl": "/devices/mini-zero-28.png",
       "webpUrl": "/devices/mini-zero-28.webp",
       "alt": "mini zero 28",
@@ -42933,7 +42978,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_108.jpg",
+      "originalUrl": "resources/cellImage_0_110.jpg",
       "pngUrl": "/devices/odin-2-portal.png",
       "webpUrl": "/devices/odin-2-portal.webp",
       "alt": "odin 2 portal",
@@ -43390,7 +43435,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_109.jpg",
+      "originalUrl": "resources/cellImage_0_111.jpg",
       "pngUrl": "/devices/x35h.png",
       "webpUrl": "/devices/x35h.webp",
       "alt": "x35h",
@@ -43812,7 +43857,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_110.jpg",
+      "originalUrl": "resources/cellImage_0_112.jpg",
       "pngUrl": "/devices/r36h.png",
       "webpUrl": "/devices/r36h.webp",
       "alt": "r36h",
@@ -44244,7 +44289,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_111.jpg",
+      "originalUrl": "resources/cellImage_0_113.jpg",
       "pngUrl": "/devices/miyoo-flip.png",
       "webpUrl": "/devices/miyoo-flip.webp",
       "alt": "miyoo flip",
@@ -44702,7 +44747,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_112.jpg",
+      "originalUrl": "resources/cellImage_0_114.jpg",
       "pngUrl": "/devices/gpd-win-4-2025.png",
       "webpUrl": "/devices/gpd-win-4-2025.webp",
       "alt": "gpd win 4 2025",
@@ -45119,7 +45164,7 @@
       "Metal (Magnesium Aluminum Alloy)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_113.jpg",
+      "originalUrl": "resources/cellImage_0_115.jpg",
       "pngUrl": "/devices/gpd-win-max-2-2025.png",
       "webpUrl": "/devices/gpd-win-max-2-2025.webp",
       "alt": "gpd win max 2 2025",
@@ -45536,7 +45581,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_114.jpg",
+      "originalUrl": "resources/cellImage_0_116.jpg",
       "pngUrl": "/devices/rg34xx.png",
       "webpUrl": "/devices/rg34xx.webp",
       "alt": "rg34xx",
@@ -45992,7 +46037,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_115.jpg",
+      "originalUrl": "resources/cellImage_0_117.jpg",
       "pngUrl": "/devices/g28.png",
       "webpUrl": "/devices/g28.webp",
       "alt": "g28",
@@ -46400,7 +46445,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_116.jpg",
+      "originalUrl": "resources/cellImage_0_118.jpg",
       "pngUrl": "/devices/r36-max.png",
       "webpUrl": "/devices/r36-max.webp",
       "alt": "r36 max",
@@ -46830,7 +46875,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_117.jpg",
+      "originalUrl": "resources/cellImage_0_119.jpg",
       "pngUrl": "/devices/onexfly-f1-pro.png",
       "webpUrl": "/devices/onexfly-f1-pro.webp",
       "alt": "onexfly f1 pro",
@@ -47280,7 +47325,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_118.jpg",
+      "originalUrl": "resources/cellImage_0_120.jpg",
       "pngUrl": "/devices/ayaneo-pocket-dmg.png",
       "webpUrl": "/devices/ayaneo-pocket-dmg.webp",
       "alt": "ayaneo pocket dmg",
@@ -47722,7 +47767,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_119.jpg",
+      "originalUrl": "resources/cellImage_0_121.jpg",
       "pngUrl": "/devices/ayaneo-pocket-evo.png",
       "webpUrl": "/devices/ayaneo-pocket-evo.webp",
       "alt": "ayaneo pocket evo",
@@ -48160,7 +48205,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_120.jpg",
+      "originalUrl": "resources/cellImage_0_122.jpg",
       "pngUrl": "/devices/rg406h.png",
       "webpUrl": "/devices/rg406h.webp",
       "alt": "rg406h",
@@ -48614,7 +48659,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_121.jpg",
+      "originalUrl": "resources/cellImage_0_123.jpg",
       "pngUrl": "/devices/retroid-pocket-5.png",
       "webpUrl": "/devices/retroid-pocket-5.webp",
       "alt": "retroid pocket 5",
@@ -49087,7 +49132,7 @@
       "PlasticorMetal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_122.jpg",
+      "originalUrl": "resources/cellImage_0_124.jpg",
       "pngUrl": "/devices/trimui-smart-brick.png",
       "webpUrl": "/devices/trimui-smart-brick.webp",
       "alt": "trimui smart brick",
@@ -49566,7 +49611,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_123.jpg",
+      "originalUrl": "resources/cellImage_0_125.jpg",
       "pngUrl": "/devices/m22-pro.png",
       "webpUrl": "/devices/m22-pro.webp",
       "alt": "m22 pro",
@@ -49990,7 +50035,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_124.jpg",
+      "originalUrl": "resources/cellImage_0_126.jpg",
       "pngUrl": "/devices/sf3000.png",
       "webpUrl": "/devices/sf3000.webp",
       "alt": "sf3000",
@@ -50406,7 +50451,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_125.jpg",
+      "originalUrl": "resources/cellImage_0_127.jpg",
       "pngUrl": "/devices/r39s.png",
       "webpUrl": "/devices/r39s.webp",
       "alt": "r39s",
@@ -50828,7 +50873,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_126.jpg",
+      "originalUrl": "resources/cellImage_0_128.jpg",
       "pngUrl": "/devices/rg-cube-xx.png",
       "webpUrl": "/devices/rg-cube-xx.webp",
       "alt": "rg cube xx",
@@ -51280,7 +51325,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_127.jpg",
+      "originalUrl": "resources/cellImage_0_129.jpg",
       "pngUrl": "/devices/rgb20-pro.png",
       "webpUrl": "/devices/rgb20-pro.webp",
       "alt": "rgb20 pro",
@@ -51718,7 +51763,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_128.jpg",
+      "originalUrl": "resources/cellImage_0_130.jpg",
       "pngUrl": "/devices/zotac-zone.png",
       "webpUrl": "/devices/zotac-zone.webp",
       "alt": "zotac zone",
@@ -52184,7 +52229,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_129.jpg",
+      "originalUrl": "resources/cellImage_0_131.jpg",
       "pngUrl": "/devices/gkd-bubble.png",
       "webpUrl": "/devices/gkd-bubble.webp",
       "alt": "gkd bubble",
@@ -52630,7 +52675,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_130.jpg",
+      "originalUrl": "resources/cellImage_0_132.jpg",
       "pngUrl": "/devices/retroid-pocket-mini.png",
       "webpUrl": "/devices/retroid-pocket-mini.webp",
       "alt": "retroid pocket mini",
@@ -53090,7 +53135,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_131.jpg",
+      "originalUrl": "resources/cellImage_0_133.jpg",
       "pngUrl": "/devices/ayaneo-pocket-micro-antech-core-micro.png",
       "webpUrl": "/devices/ayaneo-pocket-micro-antech-core-micro.webp",
       "alt": "ayaneo pocket micro / antech core micro",
@@ -53534,7 +53579,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_132.jpg",
+      "originalUrl": "resources/cellImage_0_134.jpg",
       "pngUrl": "/devices/rg406v.png",
       "webpUrl": "/devices/rg406v.webp",
       "alt": "rg406v",
@@ -53984,7 +54029,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_133.jpg",
+      "originalUrl": "resources/cellImage_0_135.jpg",
       "pngUrl": "/devices/rgb10x.png",
       "webpUrl": "/devices/rgb10x.webp",
       "alt": "rgb10x",
@@ -54431,7 +54476,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_135.jpg",
+      "originalUrl": "resources/cellImage_0_137.jpg",
       "pngUrl": "/devices/r46s.png",
       "webpUrl": "/devices/r46s.webp",
       "alt": "r46s",
@@ -54844,7 +54889,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_136.jpg",
+      "originalUrl": "resources/cellImage_0_138.jpg",
       "pngUrl": "/devices/rg40xxv.png",
       "webpUrl": "/devices/rg40xxv.webp",
       "alt": "rg40xxv",
@@ -55284,7 +55329,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_137.jpg",
+      "originalUrl": "resources/cellImage_0_139.jpg",
       "pngUrl": "/devices/tjd-t80.png",
       "webpUrl": "/devices/tjd-t80.webp",
       "alt": "tjd t80",
@@ -55712,7 +55757,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_138.jpg",
+      "originalUrl": "resources/cellImage_0_140.jpg",
       "pngUrl": "/devices/zpg-a1-unicorn.png",
       "webpUrl": "/devices/zpg-a1-unicorn.webp",
       "alt": "zpg a1 unicorn",
@@ -56160,7 +56205,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_139.jpg",
+      "originalUrl": "resources/cellImage_0_141.jpg",
       "pngUrl": "/devices/k36.png",
       "webpUrl": "/devices/k36.webp",
       "alt": "k36",
@@ -56578,7 +56623,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_140.jpg",
+      "originalUrl": "resources/cellImage_0_142.jpg",
       "pngUrl": "/devices/x35s.png",
       "webpUrl": "/devices/x35s.webp",
       "alt": "x35s",
@@ -56991,7 +57036,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_141.jpg",
+      "originalUrl": "resources/cellImage_0_143.jpg",
       "pngUrl": "/devices/xu-mini-m.png",
       "webpUrl": "/devices/xu-mini-m.webp",
       "alt": "xu mini m",
@@ -57429,7 +57474,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_142.jpg",
+      "originalUrl": "resources/cellImage_0_144.jpg",
       "pngUrl": "/devices/rog-ally-x.png",
       "webpUrl": "/devices/rog-ally-x.webp",
       "alt": "rog ally x",
@@ -57913,7 +57958,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_143.jpg",
+      "originalUrl": "resources/cellImage_0_145.jpg",
       "pngUrl": "/devices/rg40xxh.png",
       "webpUrl": "/devices/rg40xxh.webp",
       "alt": "rg40xxh",
@@ -58357,7 +58402,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_144.jpg",
+      "originalUrl": "resources/cellImage_0_146.jpg",
       "pngUrl": "/devices/onexplayer-x1-mini.png",
       "webpUrl": "/devices/onexplayer-x1-mini.webp",
       "alt": "onexplayer x1 mini",
@@ -58800,7 +58845,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_145.jpg",
+      "originalUrl": "resources/cellImage_0_147.jpg",
       "pngUrl": "/devices/gamemt-e5.png",
       "webpUrl": "/devices/gamemt-e5.webp",
       "alt": "gamemt e5",
@@ -59233,7 +59278,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_146.jpg",
+      "originalUrl": "resources/cellImage_0_148.jpg",
       "pngUrl": "/devices/m21.png",
       "webpUrl": "/devices/m21.webp",
       "alt": "m21",
@@ -59644,7 +59689,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_147.jpg",
+      "originalUrl": "resources/cellImage_0_149.jpg",
       "pngUrl": "/devices/odin-2-mini.png",
       "webpUrl": "/devices/odin-2-mini.webp",
       "alt": "odin 2 mini",
@@ -60102,7 +60147,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_148.jpg",
+      "originalUrl": "resources/cellImage_0_150.jpg",
       "pngUrl": "/devices/v10.png",
       "webpUrl": "/devices/v10.webp",
       "alt": "v10",
@@ -60549,7 +60594,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_149.jpg",
+      "originalUrl": "resources/cellImage_0_151.jpg",
       "pngUrl": "/devices/gamemt-e6-plus.png",
       "webpUrl": "/devices/gamemt-e6-plus.webp",
       "alt": "gamemt e6 plus",
@@ -60983,7 +61028,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_150.jpg",
+      "originalUrl": "resources/cellImage_0_152.jpg",
       "pngUrl": "/devices/rg-cube.png",
       "webpUrl": "/devices/rg-cube.webp",
       "alt": "rg cube",
@@ -61436,7 +61481,7 @@
       "Metal (Magnesium Aluminum Alloy)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_151.jpg",
+      "originalUrl": "resources/cellImage_0_153.jpg",
       "pngUrl": "/devices/gpd-win-max-2-(2024).png",
       "webpUrl": "/devices/gpd-win-max-2-(2024).webp",
       "alt": "gpd win max 2 (2024)",
@@ -61859,7 +61904,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_151.jpg",
+      "originalUrl": "resources/cellImage_0_153.jpg",
       "pngUrl": "/devices/ayaneo-pocket-s.png",
       "webpUrl": "/devices/ayaneo-pocket-s.webp",
       "alt": "ayaneo pocket s",
@@ -62325,7 +62370,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_152.jpg",
+      "originalUrl": "resources/cellImage_0_154.jpg",
       "pngUrl": "/devices/r40s.png",
       "webpUrl": "/devices/r40s.webp",
       "alt": "r40s",
@@ -62754,7 +62799,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_153.jpg",
+      "originalUrl": "resources/cellImage_0_155.jpg",
       "pngUrl": "/devices/rg35xx-sp.png",
       "webpUrl": "/devices/rg35xx-sp.webp",
       "alt": "rg35xx sp",
@@ -63219,7 +63264,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_154.jpg",
+      "originalUrl": "resources/cellImage_0_156.jpg",
       "pngUrl": "/devices/miyoo-a30-282.png",
       "webpUrl": "/devices/miyoo-a30-282.webp",
       "alt": "miyoo a30 / 282",
@@ -63666,7 +63711,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_155.jpg",
+      "originalUrl": "resources/cellImage_0_157.jpg",
       "pngUrl": "/devices/m19.png",
       "webpUrl": "/devices/m19.webp",
       "alt": "m19",
@@ -64094,7 +64139,7 @@
       "Aluminum & Magnesium Alloy combination"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_156.jpg",
+      "originalUrl": "resources/cellImage_0_158.jpg",
       "pngUrl": "/devices/gpd-win-mini-2024.png",
       "webpUrl": "/devices/gpd-win-mini-2024.webp",
       "alt": "gpd win mini 2024",
@@ -64532,7 +64577,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_156.jpg",
+      "originalUrl": "resources/cellImage_0_158.jpg",
       "pngUrl": "/devices/rg28xx.png",
       "webpUrl": "/devices/rg28xx.webp",
       "alt": "rg28xx",
@@ -64984,7 +65029,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_157.jpg",
+      "originalUrl": "resources/cellImage_0_159.jpg",
       "pngUrl": "/devices/rgb20sx.png",
       "webpUrl": "/devices/rgb20sx.webp",
       "alt": "rgb20sx",
@@ -65423,7 +65468,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_158.jpg",
+      "originalUrl": "resources/cellImage_0_160.jpg",
       "pngUrl": "/devices/d-r35s-plus.png",
       "webpUrl": "/devices/d-r35s-plus.webp",
       "alt": "d-r35s plus",
@@ -65839,7 +65884,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_159.jpg",
+      "originalUrl": "resources/cellImage_0_161.jpg",
       "pngUrl": "/devices/ayaneo-flip-ds.png",
       "webpUrl": "/devices/ayaneo-flip-ds.webp",
       "alt": "ayaneo flip ds",
@@ -66277,7 +66322,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_160.jpg",
+      "originalUrl": "resources/cellImage_0_162.jpg",
       "pngUrl": "/devices/ayaneo-flip-kb.png",
       "webpUrl": "/devices/ayaneo-flip-kb.webp",
       "alt": "ayaneo flip kb",
@@ -66723,7 +66768,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_161.jpg",
+      "originalUrl": "resources/cellImage_0_163.jpg",
       "pngUrl": "/devices/rg35xx-2024.png",
       "webpUrl": "/devices/rg35xx-2024.webp",
       "alt": "rg35xx 2024",
@@ -67163,7 +67208,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_162.jpg",
+      "originalUrl": "resources/cellImage_0_164.jpg",
       "pngUrl": "/devices/r50s.png",
       "webpUrl": "/devices/r50s.webp",
       "alt": "r50s",
@@ -67577,7 +67622,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_163.jpg",
+      "originalUrl": "resources/cellImage_0_165.jpg",
       "pngUrl": "/devices/msi-claw-a1m.png",
       "webpUrl": "/devices/msi-claw-a1m.webp",
       "alt": "msi claw a1m",
@@ -68064,7 +68109,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_164.jpg",
+      "originalUrl": "resources/cellImage_0_166.jpg",
       "pngUrl": "/devices/rg556.png",
       "webpUrl": "/devices/rg556.webp",
       "alt": "rg556",
@@ -68527,7 +68572,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_165.jpg",
+      "originalUrl": "resources/cellImage_0_167.jpg",
       "pngUrl": "/devices/rgb10max3.png",
       "webpUrl": "/devices/rgb10max3.webp",
       "alt": "rgb10max3",
@@ -68956,7 +69001,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_166.jpg",
+      "originalUrl": "resources/cellImage_0_168.jpg",
       "pngUrl": "/devices/gameforce-ace.png",
       "webpUrl": "/devices/gameforce-ace.webp",
       "alt": "gameforce ace",
@@ -69395,7 +69440,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_167.jpg",
+      "originalUrl": "resources/cellImage_0_169.jpg",
       "pngUrl": "/devices/aokzoe-a2.png",
       "webpUrl": "/devices/aokzoe-a2.webp",
       "alt": "aokzoe a2",
@@ -69877,7 +69922,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_168.jpg",
+      "originalUrl": "resources/cellImage_0_170.jpg",
       "pngUrl": "/devices/ayaneo-next-lite.png",
       "webpUrl": "/devices/ayaneo-next-lite.webp",
       "alt": "ayaneo next lite",
@@ -70303,7 +70348,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_169.jpg",
+      "originalUrl": "resources/cellImage_0_171.jpg",
       "pngUrl": "/devices/onexplayer-x1.png",
       "webpUrl": "/devices/onexplayer-x1.webp",
       "alt": "onexplayer x1",
@@ -70746,7 +70791,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_169.jpg",
+      "originalUrl": "resources/cellImage_0_171.jpg",
       "pngUrl": "/devices/retroid-pocket-4.png",
       "webpUrl": "/devices/retroid-pocket-4.webp",
       "alt": "retroid pocket 4",
@@ -71187,7 +71232,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_170.jpg",
+      "originalUrl": "resources/cellImage_0_172.jpg",
       "pngUrl": "/devices/tjd-t101.png",
       "webpUrl": "/devices/tjd-t101.webp",
       "alt": "tjd t101",
@@ -71638,7 +71683,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_171.jpg",
+      "originalUrl": "resources/cellImage_0_173.jpg",
       "pngUrl": "/devices/gkd-pixel.png",
       "webpUrl": "/devices/gkd-pixel.webp",
       "alt": "gkd pixel",
@@ -72083,7 +72128,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_172.jpg",
+      "originalUrl": "resources/cellImage_0_174.jpg",
       "pngUrl": "/devices/retroid-pocket-4-pro.png",
       "webpUrl": "/devices/retroid-pocket-4-pro.webp",
       "alt": "retroid pocket 4 pro",
@@ -72555,7 +72600,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_172.jpg",
+      "originalUrl": "resources/cellImage_0_174.jpg",
       "pngUrl": "/devices/rg35xxh.png",
       "webpUrl": "/devices/rg35xxh.webp",
       "alt": "rg35xxh",
@@ -73015,7 +73060,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_173.jpg",
+      "originalUrl": "resources/cellImage_0_175.jpg",
       "pngUrl": "/devices/m18-r43-pro.png",
       "webpUrl": "/devices/m18-r43-pro.webp",
       "alt": "m18 / r43 pro",
@@ -73470,7 +73515,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_174.jpg",
+      "originalUrl": "resources/cellImage_0_176.jpg",
       "pngUrl": "/devices/r33s.png",
       "webpUrl": "/devices/r33s.webp",
       "alt": "r33s",
@@ -73900,7 +73945,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_175.jpg",
+      "originalUrl": "resources/cellImage_0_177.jpg",
       "pngUrl": "/devices/gb300.png",
       "webpUrl": "/devices/gb300.webp",
       "alt": "gb300",
@@ -74337,7 +74382,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_176.jpg",
+      "originalUrl": "resources/cellImage_0_178.jpg",
       "pngUrl": "/devices/ayaneo-slide-antech-core-hs.png",
       "webpUrl": "/devices/ayaneo-slide-antech-core-hs.webp",
       "alt": "ayaneo slide /antech core hs",
@@ -74785,7 +74830,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_177.jpg",
+      "originalUrl": "resources/cellImage_0_179.jpg",
       "pngUrl": "/devices/gamemt-e6.png",
       "webpUrl": "/devices/gamemt-e6.webp",
       "alt": "gamemt e6",
@@ -75228,7 +75273,7 @@
       "Aluminum & Magnesium Alloy combination"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_178.jpg",
+      "originalUrl": "resources/cellImage_0_180.jpg",
       "pngUrl": "/devices/gpd-win-mini.png",
       "webpUrl": "/devices/gpd-win-mini.webp",
       "alt": "gpd win mini",
@@ -75689,7 +75734,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_178.jpg",
+      "originalUrl": "resources/cellImage_0_180.jpg",
       "pngUrl": "/devices/rg35xx-plus.png",
       "webpUrl": "/devices/rg35xx-plus.webp",
       "alt": "rg35xx plus",
@@ -76148,7 +76193,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_179.jpg",
+      "originalUrl": "resources/cellImage_0_181.jpg",
       "pngUrl": "/devices/rg-arc-d.png",
       "webpUrl": "/devices/rg-arc-d.webp",
       "alt": "rg arc-d",
@@ -76589,7 +76634,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_180.jpg",
+      "originalUrl": "resources/cellImage_0_182.jpg",
       "pngUrl": "/devices/rg-arc-s.png",
       "webpUrl": "/devices/rg-arc-s.webp",
       "alt": "rg arc-s",
@@ -77049,7 +77094,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_181.jpg",
+      "originalUrl": "resources/cellImage_0_183.jpg",
       "pngUrl": "/devices/steam-deck-oled.png",
       "webpUrl": "/devices/steam-deck-oled.webp",
       "alt": "steam deck oled",
@@ -77548,7 +77593,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_182.jpg",
+      "originalUrl": "resources/cellImage_0_184.jpg",
       "pngUrl": "/devices/xu10.png",
       "webpUrl": "/devices/xu10.webp",
       "alt": "xu10",
@@ -78000,7 +78045,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_183.jpg",
+      "originalUrl": "resources/cellImage_0_185.jpg",
       "pngUrl": "/devices/trimui-smart-pro.png",
       "webpUrl": "/devices/trimui-smart-pro.webp",
       "alt": "trimui smart pro",
@@ -78475,7 +78520,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_184.jpg",
+      "originalUrl": "resources/cellImage_0_186.jpg",
       "pngUrl": "/devices/r36s.png",
       "webpUrl": "/devices/r36s.webp",
       "alt": "r36s",
@@ -78928,7 +78973,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_185.jpg",
+      "originalUrl": "resources/cellImage_0_187.jpg",
       "pngUrl": "/devices/lenovo-legion-go.png",
       "webpUrl": "/devices/lenovo-legion-go.webp",
       "alt": "lenovo legion go",
@@ -79416,7 +79461,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_186.jpg",
+      "originalUrl": "resources/cellImage_0_188.jpg",
       "pngUrl": "/devices/odin-2.png",
       "webpUrl": "/devices/odin-2.webp",
       "alt": "odin 2",
@@ -79925,7 +79970,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_187.jpg",
+      "originalUrl": "resources/cellImage_0_189.jpg",
       "pngUrl": "/devices/ayaneo-kun.png",
       "webpUrl": "/devices/ayaneo-kun.webp",
       "alt": "ayaneo kun",
@@ -80380,7 +80425,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_188.jpg",
+      "originalUrl": "resources/cellImage_0_190.jpg",
       "pngUrl": "/devices/m17.png",
       "webpUrl": "/devices/m17.webp",
       "alt": "m17",
@@ -80817,7 +80862,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_189.jpg",
+      "originalUrl": "resources/cellImage_0_191.jpg",
       "pngUrl": "/devices/ayaneo-pocket-air.png",
       "webpUrl": "/devices/ayaneo-pocket-air.webp",
       "alt": "ayaneo pocket air",
@@ -81269,7 +81314,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_190.jpg",
+      "originalUrl": "resources/cellImage_0_192.jpg",
       "pngUrl": "/devices/loki-mini-pro.png",
       "webpUrl": "/devices/loki-mini-pro.webp",
       "alt": "loki mini pro",
@@ -81699,7 +81744,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_191.jpg",
+      "originalUrl": "resources/cellImage_0_193.jpg",
       "pngUrl": "/devices/onexfly.png",
       "webpUrl": "/devices/onexfly.webp",
       "alt": "onexfly",
@@ -82147,7 +82192,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_191.jpg",
+      "originalUrl": "resources/cellImage_0_193.jpg",
       "pngUrl": "/devices/gpd-win-4(7640u-7840u).png",
       "webpUrl": "/devices/gpd-win-4(7640u-7840u).webp",
       "alt": "gpd win 4(7640u / 7840u)",
@@ -82573,7 +82618,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_191.jpg",
+      "originalUrl": "resources/cellImage_0_193.jpg",
       "pngUrl": "/devices/rg405v.png",
       "webpUrl": "/devices/rg405v.webp",
       "alt": "rg405v",
@@ -83021,7 +83066,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_192.jpg",
+      "originalUrl": "resources/cellImage_0_194.jpg",
       "pngUrl": "/devices/powkiddy-rgb30.png",
       "webpUrl": "/devices/powkiddy-rgb30.webp",
       "alt": "powkiddy rgb30",
@@ -83473,7 +83518,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_193.jpg",
+      "originalUrl": "resources/cellImage_0_195.jpg",
       "pngUrl": "/devices/loki-zero.png",
       "webpUrl": "/devices/loki-zero.webp",
       "alt": "loki zero",
@@ -83918,7 +83963,7 @@
       "PlasticorMetal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_194.jpg",
+      "originalUrl": "resources/cellImage_0_196.jpg",
       "pngUrl": "/devices/retroid-pocket-2s.png",
       "webpUrl": "/devices/retroid-pocket-2s.webp",
       "alt": "retroid pocket 2s",
@@ -84385,7 +84430,7 @@
       "Metal (Magnesium Aluminum Alloy)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_195.jpg",
+      "originalUrl": "resources/cellImage_0_197.jpg",
       "pngUrl": "/devices/gpd-win-max-2(7640u-7840u).png",
       "webpUrl": "/devices/gpd-win-max-2(7640u-7840u).webp",
       "alt": "gpd win max 2(7640u / 7840u)",
@@ -84852,7 +84897,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_195.jpg",
+      "originalUrl": "resources/cellImage_0_197.jpg",
       "pngUrl": "/devices/ayaneo-air-1s.png",
       "webpUrl": "/devices/ayaneo-air-1s.webp",
       "alt": "ayaneo air 1s",
@@ -85292,7 +85337,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_196.jpg",
+      "originalUrl": "resources/cellImage_0_198.jpg",
       "pngUrl": "/devices/ayaneo-geek-1s.png",
       "webpUrl": "/devices/ayaneo-geek-1s.webp",
       "alt": "ayaneo geek 1s",
@@ -85715,7 +85760,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_197.jpg",
+      "originalUrl": "resources/cellImage_0_199.jpg",
       "pngUrl": "/devices/abxylute-cloud-gaming-handheld.png",
       "webpUrl": "/devices/abxylute-cloud-gaming-handheld.webp",
       "alt": "abxylute cloud gaming handheld",
@@ -86162,7 +86207,7 @@
       "PlasticorMetal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_198.jpg",
+      "originalUrl": "resources/cellImage_0_200.jpg",
       "pngUrl": "/devices/kt-r1.png",
       "webpUrl": "/devices/kt-r1.webp",
       "alt": "kt-r1",
@@ -86611,7 +86656,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_199.jpg",
+      "originalUrl": "resources/cellImage_0_201.jpg",
       "pngUrl": "/devices/r35s.png",
       "webpUrl": "/devices/r35s.webp",
       "alt": "r35s",
@@ -87067,7 +87112,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_200.jpg",
+      "originalUrl": "resources/cellImage_0_202.jpg",
       "pngUrl": "/devices/powkiddy-rgb10-max-3-pro.png",
       "webpUrl": "/devices/powkiddy-rgb10-max-3-pro.webp",
       "alt": "powkiddy rgb10 max 3 pro",
@@ -87511,7 +87556,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_201.jpg",
+      "originalUrl": "resources/cellImage_0_203.jpg",
       "pngUrl": "/devices/x6.png",
       "webpUrl": "/devices/x6.webp",
       "alt": "x6",
@@ -87935,7 +87980,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_202.jpg",
+      "originalUrl": "resources/cellImage_0_204.jpg",
       "pngUrl": "/devices/uconsole.png",
       "webpUrl": "/devices/uconsole.webp",
       "alt": "uconsole",
@@ -88359,7 +88404,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_203.jpg",
+      "originalUrl": "resources/cellImage_0_205.jpg",
       "pngUrl": "/devices/aokzoe-a1-pro.png",
       "webpUrl": "/devices/aokzoe-a1-pro.webp",
       "alt": "aokzoe a1 pro",
@@ -88808,7 +88853,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_204.jpg",
+      "originalUrl": "resources/cellImage_0_206.jpg",
       "pngUrl": "/devices/ayaneo-2s.png",
       "webpUrl": "/devices/ayaneo-2s.webp",
       "alt": "ayaneo 2s",
@@ -89261,7 +89306,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_205.jpg",
+      "originalUrl": "resources/cellImage_0_207.jpg",
       "pngUrl": "/devices/ayaneo-air-plus.png",
       "webpUrl": "/devices/ayaneo-air-plus.webp",
       "alt": "ayaneo air plus",
@@ -89738,7 +89783,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_206.jpg",
+      "originalUrl": "resources/cellImage_0_208.jpg",
       "pngUrl": "/devices/rg-nano.png",
       "webpUrl": "/devices/rg-nano.webp",
       "alt": "rg nano",
@@ -90191,7 +90236,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_207.jpg",
+      "originalUrl": "resources/cellImage_0_209.jpg",
       "pngUrl": "/devices/rog-ally.png",
       "webpUrl": "/devices/rog-ally.webp",
       "alt": "rog ally",
@@ -90881,7 +90926,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_208.jpg",
+      "originalUrl": "resources/cellImage_0_210.jpg",
       "pngUrl": "/devices/loki.png",
       "webpUrl": "/devices/loki.webp",
       "alt": "loki",
@@ -91358,7 +91403,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_209.jpg",
+      "originalUrl": "resources/cellImage_0_211.jpg",
       "pngUrl": "/devices/loki-max.png",
       "webpUrl": "/devices/loki-max.webp",
       "alt": "loki max",
@@ -91818,7 +91863,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_210.jpg",
+      "originalUrl": "resources/cellImage_0_212.jpg",
       "pngUrl": "/devices/rk2023(wifi-model).png",
       "webpUrl": "/devices/rk2023(wifi-model).webp",
       "alt": "rk2023(wifi model)",
@@ -92256,7 +92301,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_211.jpg",
+      "originalUrl": "resources/cellImage_0_213.jpg",
       "pngUrl": "/devices/pimax-portal.png",
       "webpUrl": "/devices/pimax-portal.webp",
       "alt": "pimax portal",
@@ -92710,7 +92755,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_212.jpg",
+      "originalUrl": "resources/cellImage_0_214.jpg",
       "pngUrl": "/devices/retro-pixel-pocket.png",
       "webpUrl": "/devices/retro-pixel-pocket.webp",
       "alt": "retro pixel pocket",
@@ -93148,7 +93193,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_213.jpg",
+      "originalUrl": "resources/cellImage_0_215.jpg",
       "pngUrl": "/devices/d-007.png",
       "webpUrl": "/devices/d-007.webp",
       "alt": "d-007",
@@ -93578,7 +93623,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_214.jpg",
+      "originalUrl": "resources/cellImage_0_216.jpg",
       "pngUrl": "/devices/powkiddy-x28.png",
       "webpUrl": "/devices/powkiddy-x28.webp",
       "alt": "powkiddy x28",
@@ -94029,7 +94074,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_215.jpg",
+      "originalUrl": "resources/cellImage_0_217.jpg",
       "pngUrl": "/devices/rg353ps.png",
       "webpUrl": "/devices/rg353ps.webp",
       "alt": "rg353ps",
@@ -94484,7 +94529,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_216.jpg",
+      "originalUrl": "resources/cellImage_0_218.jpg",
       "pngUrl": "/devices/powkiddy-x55.png",
       "webpUrl": "/devices/powkiddy-x55.webp",
       "alt": "powkiddy x55",
@@ -94951,7 +94996,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_217.jpg",
+      "originalUrl": "resources/cellImage_0_219.jpg",
       "pngUrl": "/devices/ayaneo-air-plus-amd-6800u.png",
       "webpUrl": "/devices/ayaneo-air-plus-amd-6800u.webp",
       "alt": "ayaneo air plus amd 6800u",
@@ -95393,7 +95438,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_217.jpg",
+      "originalUrl": "resources/cellImage_0_219.jpg",
       "pngUrl": "/devices/retroid-pocket-flip.png",
       "webpUrl": "/devices/retroid-pocket-flip.webp",
       "alt": "retroid pocket flip",
@@ -95848,7 +95893,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_218.jpg",
+      "originalUrl": "resources/cellImage_0_220.jpg",
       "pngUrl": "/devices/data-frog-sf2000.png",
       "webpUrl": "/devices/data-frog-sf2000.webp",
       "alt": "data frog sf2000",
@@ -96298,7 +96343,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_219.jpg",
+      "originalUrl": "resources/cellImage_0_221.jpg",
       "pngUrl": "/devices/rg405m.png",
       "webpUrl": "/devices/rg405m.webp",
       "alt": "rg405m",
@@ -96761,7 +96806,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_220.jpg",
+      "originalUrl": "resources/cellImage_0_222.jpg",
       "pngUrl": "/devices/gpd-win-4.png",
       "webpUrl": "/devices/gpd-win-4.webp",
       "alt": "gpd win 4",
@@ -97309,7 +97354,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_220.jpg",
+      "originalUrl": "resources/cellImage_0_222.jpg",
       "pngUrl": "/devices/rk2023.png",
       "webpUrl": "/devices/rk2023.webp",
       "alt": "rk2023",
@@ -97764,7 +97809,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_221.jpg",
+      "originalUrl": "resources/cellImage_0_223.jpg",
       "pngUrl": "/devices/miyoo-mini-plus.png",
       "webpUrl": "/devices/miyoo-mini-plus.webp",
       "alt": "miyoo mini plus",
@@ -98217,7 +98262,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_222.jpg",
+      "originalUrl": "resources/cellImage_0_224.jpg",
       "pngUrl": "/devices/onexplayer-2.png",
       "webpUrl": "/devices/onexplayer-2.webp",
       "alt": "onexplayer 2",
@@ -98669,7 +98714,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_223.jpg",
+      "originalUrl": "resources/cellImage_0_225.jpg",
       "pngUrl": "/devices/razer-edge-5g.png",
       "webpUrl": "/devices/razer-edge-5g.webp",
       "alt": "razer edge 5g",
@@ -99116,7 +99161,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_224.jpg",
+      "originalUrl": "resources/cellImage_0_226.jpg",
       "pngUrl": "/devices/gkd-mini-plus-classic.png",
       "webpUrl": "/devices/gkd-mini-plus-classic.webp",
       "alt": "gkd mini plus classic",
@@ -99557,7 +99602,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_225.jpg",
+      "originalUrl": "resources/cellImage_0_227.jpg",
       "pngUrl": "/devices/gkd-mini-plus.png",
       "webpUrl": "/devices/gkd-mini-plus.webp",
       "alt": "gkd mini plus",
@@ -100013,7 +100058,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_227.jpg",
+      "originalUrl": "resources/cellImage_0_229.jpg",
       "pngUrl": "/devices/ayaneo-2.png",
       "webpUrl": "/devices/ayaneo-2.webp",
       "alt": "ayaneo 2",
@@ -100531,7 +100576,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_228.jpg",
+      "originalUrl": "resources/cellImage_0_230.jpg",
       "pngUrl": "/devices/rg35xx.png",
       "webpUrl": "/devices/rg35xx.webp",
       "alt": "rg35xx",
@@ -101025,7 +101070,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_228.jpg",
+      "originalUrl": "resources/cellImage_0_230.jpg",
       "pngUrl": "/devices/gpi-case-2w.png",
       "webpUrl": "/devices/gpi-case-2w.webp",
       "alt": "gpi case 2w",
@@ -101438,7 +101483,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_229.jpg",
+      "originalUrl": "resources/cellImage_0_231.jpg",
       "pngUrl": "/devices/pocketstar.png",
       "webpUrl": "/devices/pocketstar.webp",
       "alt": "pocketstar",
@@ -101850,7 +101895,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_230.jpg",
+      "originalUrl": "resources/cellImage_0_232.jpg",
       "pngUrl": "/devices/rg505.png",
       "webpUrl": "/devices/rg505.webp",
       "alt": "rg505",
@@ -102313,7 +102358,7 @@
       "Plastic,Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_231.jpg",
+      "originalUrl": "resources/cellImage_0_233.jpg",
       "pngUrl": "/devices/retroid-pocket-3-plus.png",
       "webpUrl": "/devices/retroid-pocket-3-plus.webp",
       "alt": "retroid pocket 3 plus",
@@ -102788,7 +102833,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_232.jpg",
+      "originalUrl": "resources/cellImage_0_234.jpg",
       "pngUrl": "/devices/one-xplayer-mini-pro.png",
       "webpUrl": "/devices/one-xplayer-mini-pro.webp",
       "alt": "one xplayer mini pro",
@@ -103267,7 +103312,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_233.jpg",
+      "originalUrl": "resources/cellImage_0_235.jpg",
       "pngUrl": "/devices/rg353m.png",
       "webpUrl": "/devices/rg353m.webp",
       "alt": "rg353m",
@@ -103701,7 +103746,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_234.jpg",
+      "originalUrl": "resources/cellImage_0_236.jpg",
       "pngUrl": "/devices/logitech-g-cloud.png",
       "webpUrl": "/devices/logitech-g-cloud.webp",
       "alt": "logitech g cloud",
@@ -104154,7 +104199,7 @@
       "Metal (Magnesium Aluminum Alloy)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_235.jpg",
+      "originalUrl": "resources/cellImage_0_237.jpg",
       "pngUrl": "/devices/gpd-win-max-2.png",
       "webpUrl": "/devices/gpd-win-max-2.webp",
       "alt": "gpd win max 2",
@@ -104654,7 +104699,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_235.jpg",
+      "originalUrl": "resources/cellImage_0_237.jpg",
       "pngUrl": "/devices/odroid-go-ultra.png",
       "webpUrl": "/devices/odroid-go-ultra.webp",
       "alt": "odroid go ultra",
@@ -105107,7 +105152,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_236.jpg",
+      "originalUrl": "resources/cellImage_0_238.jpg",
       "pngUrl": "/devices/aokzoe-a1.png",
       "webpUrl": "/devices/aokzoe-a1.webp",
       "alt": "aokzoe a1",
@@ -105571,7 +105616,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_237.jpg",
+      "originalUrl": "resources/cellImage_0_239.jpg",
       "pngUrl": "/devices/ayaneo-air-pro.png",
       "webpUrl": "/devices/ayaneo-air-pro.webp",
       "alt": "ayaneo air pro",
@@ -106048,7 +106093,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_238.jpg",
+      "originalUrl": "resources/cellImage_0_240.jpg",
       "pngUrl": "/devices/rg353v.png",
       "webpUrl": "/devices/rg353v.webp",
       "alt": "rg353v",
@@ -106491,7 +106536,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_239.jpg",
+      "originalUrl": "resources/cellImage_0_241.jpg",
       "pngUrl": "/devices/rg353vs.png",
       "webpUrl": "/devices/rg353vs.webp",
       "alt": "rg353vs",
@@ -106938,7 +106983,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_240.jpg",
+      "originalUrl": "resources/cellImage_0_242.jpg",
       "pngUrl": "/devices/piboy-xrs.png",
       "webpUrl": "/devices/piboy-xrs.webp",
       "alt": "piboy xrs",
@@ -107377,7 +107422,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_241.jpg",
+      "originalUrl": "resources/cellImage_0_243.jpg",
       "pngUrl": "/devices/ayaneo-air.png",
       "webpUrl": "/devices/ayaneo-air.webp",
       "alt": "ayaneo air",
@@ -107842,7 +107887,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_241.jpg",
+      "originalUrl": "resources/cellImage_0_243.jpg",
       "pngUrl": "/devices/retroid-pocket-3.png",
       "webpUrl": "/devices/retroid-pocket-3.webp",
       "alt": "retroid pocket 3",
@@ -108312,7 +108357,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_242.jpg",
+      "originalUrl": "resources/cellImage_0_244.jpg",
       "pngUrl": "/devices/trimui-smart.png",
       "webpUrl": "/devices/trimui-smart.webp",
       "alt": "trimui smart",
@@ -108753,7 +108798,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_243.jpg",
+      "originalUrl": "resources/cellImage_0_245.jpg",
       "pngUrl": "/devices/gpd-xp-plus.png",
       "webpUrl": "/devices/gpd-xp-plus.webp",
       "alt": "gpd xp plus",
@@ -109191,7 +109236,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_244.jpg",
+      "originalUrl": "resources/cellImage_0_246.jpg",
       "pngUrl": "/devices/win600.png",
       "webpUrl": "/devices/win600.webp",
       "alt": "win600",
@@ -109661,7 +109706,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_245.jpg",
+      "originalUrl": "resources/cellImage_0_247.jpg",
       "pngUrl": "/devices/odin-lite.png",
       "webpUrl": "/devices/odin-lite.webp",
       "alt": "odin lite",
@@ -110161,7 +110206,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_246.jpg",
+      "originalUrl": "resources/cellImage_0_248.jpg",
       "pngUrl": "/devices/rg353p.png",
       "webpUrl": "/devices/rg353p.webp",
       "alt": "rg353p",
@@ -110632,7 +110677,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_247.jpg",
+      "originalUrl": "resources/cellImage_0_249.jpg",
       "pngUrl": "/devices/powkiddy-rgb20s.png",
       "webpUrl": "/devices/powkiddy-rgb20s.webp",
       "alt": "powkiddy rgb20s",
@@ -111092,7 +111137,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_248.jpg",
+      "originalUrl": "resources/cellImage_0_250.jpg",
       "pngUrl": "/devices/rg503.png",
       "webpUrl": "/devices/rg503.webp",
       "alt": "rg503",
@@ -111561,7 +111606,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_249.jpg",
+      "originalUrl": "resources/cellImage_0_251.jpg",
       "pngUrl": "/devices/ayaneo-next.png",
       "webpUrl": "/devices/ayaneo-next.webp",
       "alt": "ayaneo next",
@@ -112031,7 +112076,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_250.jpg",
+      "originalUrl": "resources/cellImage_0_252.jpg",
       "pngUrl": "/devices/pip.png",
       "webpUrl": "/devices/pip.webp",
       "alt": "pip",
@@ -112485,7 +112530,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_251.jpg",
+      "originalUrl": "resources/cellImage_0_253.jpg",
       "pngUrl": "/devices/powkiddy-rgb10s.png",
       "webpUrl": "/devices/powkiddy-rgb10s.webp",
       "alt": "powkiddy rgb10s",
@@ -112946,7 +112991,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_252.jpg",
+      "originalUrl": "resources/cellImage_0_254.jpg",
       "pngUrl": "/devices/steam-deck.png",
       "webpUrl": "/devices/steam-deck.webp",
       "alt": "steam deck",
@@ -113865,7 +113910,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_253.jpg",
+      "originalUrl": "resources/cellImage_0_255.jpg",
       "pngUrl": "/devices/powkiddy-x39.png",
       "webpUrl": "/devices/powkiddy-x39.webp",
       "alt": "powkiddy x39",
@@ -114302,7 +114347,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_254.jpg",
+      "originalUrl": "resources/cellImage_0_256.jpg",
       "pngUrl": "/devices/thumby.png",
       "webpUrl": "/devices/thumby.webp",
       "alt": "thumby",
@@ -114738,7 +114783,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_255.jpg",
+      "originalUrl": "resources/cellImage_0_257.jpg",
       "pngUrl": "/devices/odin.png",
       "webpUrl": "/devices/odin.webp",
       "alt": "odin",
@@ -115371,7 +115416,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_256.jpg",
+      "originalUrl": "resources/cellImage_0_258.jpg",
       "pngUrl": "/devices/one-xplayer-mini.png",
       "webpUrl": "/devices/one-xplayer-mini.webp",
       "alt": "one xplayer mini",
@@ -115895,7 +115940,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_256.jpg",
+      "originalUrl": "resources/cellImage_0_258.jpg",
       "pngUrl": "/devices/digi-dock-2.png",
       "webpUrl": "/devices/digi-dock-2.webp",
       "alt": "digi dock 2",
@@ -116349,7 +116394,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_257.jpg",
+      "originalUrl": "resources/cellImage_0_259.jpg",
       "pngUrl": "/devices/retro-dreamer(game-4-all-cm4).png",
       "webpUrl": "/devices/retro-dreamer(game-4-all-cm4).webp",
       "alt": "retro dreamer(game 4 all cm4)",
@@ -116784,7 +116829,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_258.jpg",
+      "originalUrl": "resources/cellImage_0_260.jpg",
       "pngUrl": "/devices/gpi-case-2.png",
       "webpUrl": "/devices/gpi-case-2.webp",
       "alt": "gpi case 2",
@@ -117214,7 +117259,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_259.jpg",
+      "originalUrl": "resources/cellImage_0_261.jpg",
       "pngUrl": "/devices/retroid-pocket-2-plus-(rp2-pcb-upgrade).png",
       "webpUrl": "/devices/retroid-pocket-2-plus-(rp2-pcb-upgrade).webp",
       "alt": "retroid pocket 2+(rp2 pcb upgrade)",
@@ -117812,7 +117857,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_260.jpg",
+      "originalUrl": "resources/cellImage_0_262.jpg",
       "pngUrl": "/devices/powkiddy-q36-mini.png",
       "webpUrl": "/devices/powkiddy-q36-mini.webp",
       "alt": "powkiddy q36 mini",
@@ -118245,7 +118290,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_261.jpg",
+      "originalUrl": "resources/cellImage_0_263.jpg",
       "pngUrl": "/devices/analogue-pocket.png",
       "webpUrl": "/devices/analogue-pocket.webp",
       "alt": "analogue pocket",
@@ -118710,7 +118755,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_262.jpg",
+      "originalUrl": "resources/cellImage_0_264.jpg",
       "pngUrl": "/devices/rg552.png",
       "webpUrl": "/devices/rg552.webp",
       "alt": "rg552",
@@ -119211,7 +119256,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_263.jpg",
+      "originalUrl": "resources/cellImage_0_265.jpg",
       "pngUrl": "/devices/miyoo-mini.png",
       "webpUrl": "/devices/miyoo-mini.webp",
       "alt": "miyoo mini",
@@ -119726,7 +119771,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_264.jpg",
+      "originalUrl": "resources/cellImage_0_266.jpg",
       "pngUrl": "/devices/powkiddy-a20.png",
       "webpUrl": "/devices/powkiddy-a20.webp",
       "alt": "powkiddy a20",
@@ -120180,7 +120225,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_265.jpg",
+      "originalUrl": "resources/cellImage_0_267.jpg",
       "pngUrl": "/devices/powkiddy-a30.png",
       "webpUrl": "/devices/powkiddy-a30.webp",
       "alt": "powkiddy a30",
@@ -120624,7 +120669,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_266.jpg",
+      "originalUrl": "resources/cellImage_0_268.jpg",
       "pngUrl": "/devices/one-xplayer-amd.png",
       "webpUrl": "/devices/one-xplayer-amd.webp",
       "alt": "one xplayer amd",
@@ -121125,7 +121170,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_267.jpg",
+      "originalUrl": "resources/cellImage_0_269.jpg",
       "pngUrl": "/devices/ayaneo-pro(retro-power).png",
       "webpUrl": "/devices/ayaneo-pro(retro-power).webp",
       "alt": "ayaneo pro(retro power)",
@@ -121576,7 +121621,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_268.jpg",
+      "originalUrl": "resources/cellImage_0_270.jpg",
       "pngUrl": "/devices/gpd-xp.png",
       "webpUrl": "/devices/gpd-xp.webp",
       "alt": "gpd xp",
@@ -122080,7 +122125,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_268.jpg",
+      "originalUrl": "resources/cellImage_0_270.jpg",
       "pngUrl": "/devices/powkiddy-rgb10-max-2.png",
       "webpUrl": "/devices/powkiddy-rgb10-max-2.webp",
       "alt": "powkiddy rgb10 max 2",
@@ -122541,7 +122586,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_269.jpg",
+      "originalUrl": "resources/cellImage_0_271.jpg",
       "pngUrl": "/devices/one-xplayer-1s.png",
       "webpUrl": "/devices/one-xplayer-1s.webp",
       "alt": "one xplayer 1s",
@@ -123002,7 +123047,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_270.jpg",
+      "originalUrl": "resources/cellImage_0_272.jpg",
       "pngUrl": "/devices/gpm280-cm4.png",
       "webpUrl": "/devices/gpm280-cm4.webp",
       "alt": "gpm280 cm4",
@@ -123427,7 +123472,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_271.jpg",
+      "originalUrl": "resources/cellImage_0_273.jpg",
       "pngUrl": "/devices/powkiddy-x18s.png",
       "webpUrl": "/devices/powkiddy-x18s.webp",
       "alt": "powkiddy x18s",
@@ -123954,7 +123999,7 @@
       "Metal (Magnesium Aluminum Alloy)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_272.jpg",
+      "originalUrl": "resources/cellImage_0_274.jpg",
       "pngUrl": "/devices/gpd-win-max-2021.png",
       "webpUrl": "/devices/gpd-win-max-2021.webp",
       "alt": "gpd win max 2021",
@@ -124459,7 +124504,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_273.jpg",
+      "originalUrl": "resources/cellImage_0_275.jpg",
       "pngUrl": "/devices/rg351mp.png",
       "webpUrl": "/devices/rg351mp.webp",
       "alt": "rg351mp",
@@ -124922,7 +124967,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_274.jpg",
+      "originalUrl": "resources/cellImage_0_276.jpg",
       "pngUrl": "/devices/a380-gamemax.png",
       "webpUrl": "/devices/a380-gamemax.webp",
       "alt": "a380 / gamemax",
@@ -125388,7 +125433,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_275.jpg",
+      "originalUrl": "resources/cellImage_0_277.jpg",
       "pngUrl": "/devices/devterm.png",
       "webpUrl": "/devices/devterm.webp",
       "alt": "devterm",
@@ -125810,7 +125855,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_276.jpg",
+      "originalUrl": "resources/cellImage_0_278.jpg",
       "pngUrl": "/devices/rg300x.png",
       "webpUrl": "/devices/rg300x.webp",
       "alt": "rg300x",
@@ -126255,7 +126300,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_277.jpg",
+      "originalUrl": "resources/cellImage_0_279.jpg",
       "pngUrl": "/devices/microbyte.png",
       "webpUrl": "/devices/microbyte.webp",
       "alt": "microbyte",
@@ -126677,7 +126722,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_278.jpg",
+      "originalUrl": "resources/cellImage_0_280.jpg",
       "pngUrl": "/devices/powkiddy-q20-mini.png",
       "webpUrl": "/devices/powkiddy-q20-mini.webp",
       "alt": "powkiddy q20 mini",
@@ -127139,7 +127184,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_279.jpg",
+      "originalUrl": "resources/cellImage_0_281.jpg",
       "pngUrl": "/devices/powkiddy-x17.png",
       "webpUrl": "/devices/powkiddy-x17.webp",
       "alt": "powkiddy x17",
@@ -127596,7 +127641,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_280.jpg",
+      "originalUrl": "resources/cellImage_0_282.jpg",
       "pngUrl": "/devices/one-xplayer.png",
       "webpUrl": "/devices/one-xplayer.webp",
       "alt": "one xplayer",
@@ -128151,7 +128196,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_281.jpg",
+      "originalUrl": "resources/cellImage_0_283.jpg",
       "pngUrl": "/devices/ayaneo.png",
       "webpUrl": "/devices/ayaneo.webp",
       "alt": "ayaneo",
@@ -128878,7 +128923,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_282.jpg",
+      "originalUrl": "resources/cellImage_0_284.jpg",
       "pngUrl": "/devices/gameboy-esp32.png",
       "webpUrl": "/devices/gameboy-esp32.webp",
       "alt": "gameboy esp32",
@@ -129299,7 +129344,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_283.jpg",
+      "originalUrl": "resources/cellImage_0_285.jpg",
       "pngUrl": "/devices/gameforce.png",
       "webpUrl": "/devices/gameforce.webp",
       "alt": "gameforce",
@@ -129746,7 +129791,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_284.jpg",
+      "originalUrl": "resources/cellImage_0_286.jpg",
       "pngUrl": "/devices/gpd-win-3.png",
       "webpUrl": "/devices/gpd-win-3.webp",
       "alt": "gpd win 3",
@@ -130358,7 +130403,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_285.jpg",
+      "originalUrl": "resources/cellImage_0_287.jpg",
       "pngUrl": "/devices/lcl-cm4-boy.png",
       "webpUrl": "/devices/lcl-cm4-boy.webp",
       "alt": "lcl cm4 boy",
@@ -130828,7 +130873,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_286.jpg",
+      "originalUrl": "resources/cellImage_0_288.jpg",
       "pngUrl": "/devices/powkiddy-rgb10-max.png",
       "webpUrl": "/devices/powkiddy-rgb10-max.webp",
       "alt": "powkiddy rgb10 max",
@@ -131339,7 +131384,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_287.jpg",
+      "originalUrl": "resources/cellImage_0_289.jpg",
       "pngUrl": "/devices/trdr-pocket.png",
       "webpUrl": "/devices/trdr-pocket.webp",
       "alt": "trdr pocket",
@@ -131798,7 +131843,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_288.jpg",
+      "originalUrl": "resources/cellImage_0_290.jpg",
       "pngUrl": "/devices/rg351v.png",
       "webpUrl": "/devices/rg351v.webp",
       "alt": "rg351v",
@@ -132265,7 +132310,7 @@
       "PlasticorMetal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_289.jpg",
+      "originalUrl": "resources/cellImage_0_291.jpg",
       "pngUrl": "/devices/gkd-mini.png",
       "webpUrl": "/devices/gkd-mini.webp",
       "alt": "gkd mini",
@@ -132704,7 +132749,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_290.jpg",
+      "originalUrl": "resources/cellImage_0_292.jpg",
       "pngUrl": "/devices/retro-pixel-dmg.png",
       "webpUrl": "/devices/retro-pixel-dmg.webp",
       "alt": "retro pixel dmg",
@@ -133125,7 +133170,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_291.jpg",
+      "originalUrl": "resources/cellImage_0_293.jpg",
       "pngUrl": "/devices/funkey-s.png",
       "webpUrl": "/devices/funkey-s.webp",
       "alt": "funkey s",
@@ -133590,7 +133635,7 @@
       "PlasticorMetal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_292.jpg",
+      "originalUrl": "resources/cellImage_0_294.jpg",
       "pngUrl": "/devices/odroid-go-super.png",
       "webpUrl": "/devices/odroid-go-super.webp",
       "alt": "odroid go super",
@@ -134131,7 +134176,7 @@
       "Metal (Aluminum)(Plastic side panels)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_293.jpg",
+      "originalUrl": "resources/cellImage_0_295.jpg",
       "pngUrl": "/devices/rg351m.png",
       "webpUrl": "/devices/rg351m.webp",
       "alt": "rg351m",
@@ -134586,7 +134631,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_294.jpg",
+      "originalUrl": "resources/cellImage_0_296.jpg",
       "pngUrl": "/devices/dragonbox-pyra.png",
       "webpUrl": "/devices/dragonbox-pyra.webp",
       "alt": "dragonbox pyra",
@@ -135017,7 +135062,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_295.jpg",
+      "originalUrl": "resources/cellImage_0_297.jpg",
       "pngUrl": "/devices/gamebox-mini.png",
       "webpUrl": "/devices/gamebox-mini.webp",
       "alt": "gamebox mini",
@@ -135460,7 +135505,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_296.jpg",
+      "originalUrl": "resources/cellImage_0_298.jpg",
       "pngUrl": "/devices/game-case-gba-cm3.png",
       "webpUrl": "/devices/game-case-gba-cm3.webp",
       "alt": "game case gba cm3",
@@ -135881,7 +135926,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_297.jpg",
+      "originalUrl": "resources/cellImage_0_299.jpg",
       "pngUrl": "/devices/onegx1-pro.png",
       "webpUrl": "/devices/onegx1-pro.webp",
       "alt": "onegx1 pro",
@@ -136363,7 +136408,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_298.jpg",
+      "originalUrl": "resources/cellImage_0_300.jpg",
       "pngUrl": "/devices/gpm280-cm3.png",
       "webpUrl": "/devices/gpm280-cm3.webp",
       "alt": "gpm280 cm3",
@@ -136801,7 +136846,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_299.jpg",
+      "originalUrl": "resources/cellImage_0_301.jpg",
       "pngUrl": "/devices/pocket-go-s30.png",
       "webpUrl": "/devices/pocket-go-s30.webp",
       "alt": "pocket go s30",
@@ -137252,7 +137297,7 @@
       "Plastic & Aluminum combo"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_300.jpg",
+      "originalUrl": "resources/cellImage_0_302.jpg",
       "pngUrl": "/devices/trimui-model-s-powkiddy-a66.png",
       "webpUrl": "/devices/trimui-model-s-powkiddy-a66.webp",
       "alt": "trimui model s / powkiddy a66",
@@ -137698,7 +137743,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_301.jpg",
+      "originalUrl": "resources/cellImage_0_303.jpg",
       "pngUrl": "/devices/rg280v.png",
       "webpUrl": "/devices/rg280v.webp",
       "alt": "rg280v",
@@ -138154,7 +138199,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_302.jpg",
+      "originalUrl": "resources/cellImage_0_304.jpg",
       "pngUrl": "/devices/powkiddy-rgb20.png",
       "webpUrl": "/devices/powkiddy-rgb20.webp",
       "alt": "powkiddy rgb20",
@@ -138629,7 +138674,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_303.jpg",
+      "originalUrl": "resources/cellImage_0_305.jpg",
       "pngUrl": "/devices/powkiddy-x20.png",
       "webpUrl": "/devices/powkiddy-x20.webp",
       "alt": "powkiddy x20",
@@ -139073,7 +139118,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_304.jpg",
+      "originalUrl": "resources/cellImage_0_306.jpg",
       "pngUrl": "/devices/q500-ps5000-lintian-lt-8203.png",
       "webpUrl": "/devices/q500-ps5000-lintian-lt-8203.webp",
       "alt": "q500 / ps5000 / lintian lt-8203",
@@ -139545,7 +139590,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_305.jpg",
+      "originalUrl": "resources/cellImage_0_307.jpg",
       "pngUrl": "/devices/rg351p.png",
       "webpUrl": "/devices/rg351p.webp",
       "alt": "rg351p",
@@ -140008,7 +140053,7 @@
       "Metal (Magnesium Aluminum Alloy)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_306.jpg",
+      "originalUrl": "resources/cellImage_0_308.jpg",
       "pngUrl": "/devices/gpd-win-max.png",
       "webpUrl": "/devices/gpd-win-max.webp",
       "alt": "gpd win max",
@@ -140466,7 +140511,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_306.jpg",
+      "originalUrl": "resources/cellImage_0_308.jpg",
       "pngUrl": "/devices/coolbaby-rs-63-rs3128.png",
       "webpUrl": "/devices/coolbaby-rs-63-rs3128.webp",
       "alt": "coolbaby rs-63 / rs3128",
@@ -140912,7 +140957,7 @@
       "PlasticorMetal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_307.jpg",
+      "originalUrl": "resources/cellImage_0_309.jpg",
       "pngUrl": "/devices/z-pocket-game-pro.png",
       "webpUrl": "/devices/z-pocket-game-pro.webp",
       "alt": "z-pocket game pro",
@@ -141364,7 +141409,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_308.jpg",
+      "originalUrl": "resources/cellImage_0_310.jpg",
       "pngUrl": "/devices/super-pocketgo-cm3.png",
       "webpUrl": "/devices/super-pocketgo-cm3.webp",
       "alt": "super pocketgo cm3",
@@ -141801,7 +141846,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_309.jpg",
+      "originalUrl": "resources/cellImage_0_311.jpg",
       "pngUrl": "/devices/piboy-dmg.png",
       "webpUrl": "/devices/piboy-dmg.webp",
       "alt": "piboy dmg",
@@ -142240,7 +142285,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_310.jpg",
+      "originalUrl": "resources/cellImage_0_312.jpg",
       "pngUrl": "/devices/retro-gp430.png",
       "webpUrl": "/devices/retro-gp430.webp",
       "alt": "retro gp430",
@@ -142682,7 +142727,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_311.jpg",
+      "originalUrl": "resources/cellImage_0_313.jpg",
       "pngUrl": "/devices/onegx1.png",
       "webpUrl": "/devices/onegx1.webp",
       "alt": "onegx1",
@@ -143130,7 +143175,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_312.jpg",
+      "originalUrl": "resources/cellImage_0_314.jpg",
       "pngUrl": "/devices/retroid-pocket-2.png",
       "webpUrl": "/devices/retroid-pocket-2.webp",
       "alt": "retroid pocket 2",
@@ -143636,7 +143681,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_313.jpg",
+      "originalUrl": "resources/cellImage_0_315.jpg",
       "pngUrl": "/devices/rgfc520.png",
       "webpUrl": "/devices/rgfc520.webp",
       "alt": "rgfc520",
@@ -144059,7 +144104,7 @@
       "PlasticorMetal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_314.jpg",
+      "originalUrl": "resources/cellImage_0_316.jpg",
       "pngUrl": "/devices/powkiddy-rgb10.png",
       "webpUrl": "/devices/powkiddy-rgb10.webp",
       "alt": "powkiddy rgb10",
@@ -144578,7 +144623,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_315.jpg",
+      "originalUrl": "resources/cellImage_0_317.jpg",
       "pngUrl": "/devices/rg350p.png",
       "webpUrl": "/devices/rg350p.webp",
       "alt": "rg350p",
@@ -145019,7 +145064,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_316.jpg",
+      "originalUrl": "resources/cellImage_0_318.jpg",
       "pngUrl": "/devices/powkiddy-j6.png",
       "webpUrl": "/devices/powkiddy-j6.webp",
       "alt": "powkiddy j6",
@@ -145434,7 +145479,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_317.jpg",
+      "originalUrl": "resources/cellImage_0_319.jpg",
       "pngUrl": "/devices/rg280m.png",
       "webpUrl": "/devices/rg280m.webp",
       "alt": "rg280m",
@@ -145879,7 +145924,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_318.jpg",
+      "originalUrl": "resources/cellImage_0_320.jpg",
       "pngUrl": "/devices/powkiddy-v90.png",
       "webpUrl": "/devices/powkiddy-v90.webp",
       "alt": "powkiddy v90",
@@ -146321,7 +146366,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_319.jpg",
+      "originalUrl": "resources/cellImage_0_321.jpg",
       "pngUrl": "/devices/q900-ps7000.png",
       "webpUrl": "/devices/q900-ps7000.webp",
       "alt": "q900 / ps7000",
@@ -146759,7 +146804,7 @@
       "PlasticorMetal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_320.jpg",
+      "originalUrl": "resources/cellImage_0_322.jpg",
       "pngUrl": "/devices/rk2020.png",
       "webpUrl": "/devices/rk2020.webp",
       "alt": "rk2020",
@@ -147198,7 +147243,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_321.jpg",
+      "originalUrl": "resources/cellImage_0_323.jpg",
       "pngUrl": "/devices/q400.png",
       "webpUrl": "/devices/q400.webp",
       "alt": "q400",
@@ -147638,7 +147683,7 @@
       "PlasticorMetal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_322.jpg",
+      "originalUrl": "resources/cellImage_0_324.jpg",
       "pngUrl": "/devices/odroid-go-advance-black-edition.png",
       "webpUrl": "/devices/odroid-go-advance-black-edition.webp",
       "alt": "odroid go advance - black edition",
@@ -148096,7 +148141,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_323.jpg",
+      "originalUrl": "resources/cellImage_0_325.jpg",
       "pngUrl": "/devices/arduboy-fx.png",
       "webpUrl": "/devices/arduboy-fx.webp",
       "alt": "arduboy fx",
@@ -148531,7 +148576,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_324.jpg",
+      "originalUrl": "resources/cellImage_0_326.jpg",
       "pngUrl": "/devices/powkiddy-x2.png",
       "webpUrl": "/devices/powkiddy-x2.webp",
       "alt": "powkiddy x2",
@@ -148986,7 +149031,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_325.jpg",
+      "originalUrl": "resources/cellImage_0_327.jpg",
       "pngUrl": "/devices/rg350m.png",
       "webpUrl": "/devices/rg350m.webp",
       "alt": "rg350m",
@@ -149430,7 +149475,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_326.jpg",
+      "originalUrl": "resources/cellImage_0_328.jpg",
       "pngUrl": "/devices/retroid-pocket.png",
       "webpUrl": "/devices/retroid-pocket.webp",
       "alt": "retroid pocket",
@@ -149875,7 +149920,7 @@
       "PlasticorMetal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_327.jpg",
+      "originalUrl": "resources/cellImage_0_329.jpg",
       "pngUrl": "/devices/odroid-go-advance.png",
       "webpUrl": "/devices/odroid-go-advance.webp",
       "alt": "odroid go advance",
@@ -150334,7 +150379,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_328.jpg",
+      "originalUrl": "resources/cellImage_0_330.jpg",
       "pngUrl": "/devices/cartboy.png",
       "webpUrl": "/devices/cartboy.webp",
       "alt": "cartboy",
@@ -150749,7 +150794,7 @@
       "PlasticorMetal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_329.jpg",
+      "originalUrl": "resources/cellImage_0_331.jpg",
       "pngUrl": "/devices/gkd-350h.png",
       "webpUrl": "/devices/gkd-350h.webp",
       "alt": "gkd-350h",
@@ -151196,7 +151241,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_330.jpg",
+      "originalUrl": "resources/cellImage_0_332.jpg",
       "pngUrl": "/devices/lyra.png",
       "webpUrl": "/devices/lyra.webp",
       "alt": "lyra",
@@ -151635,7 +151680,7 @@
       "PlasticorMetal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_331.jpg",
+      "originalUrl": "resources/cellImage_0_333.jpg",
       "pngUrl": "/devices/new-pocketgo-playgo-miyoo-max.png",
       "webpUrl": "/devices/new-pocketgo-playgo-miyoo-max.webp",
       "alt": "new pocketgo / playgo / miyoo max",
@@ -152079,7 +152124,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_332.jpg",
+      "originalUrl": "resources/cellImage_0_334.jpg",
       "pngUrl": "/devices/powkiddy-q90.png",
       "webpUrl": "/devices/powkiddy-q90.webp",
       "alt": "powkiddy q90",
@@ -152514,7 +152559,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_333.jpg",
+      "originalUrl": "resources/cellImage_0_335.jpg",
       "pngUrl": "/devices/retrostone-2.png",
       "webpUrl": "/devices/retrostone-2.webp",
       "alt": "retrostone 2",
@@ -152947,7 +152992,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_334.jpg",
+      "originalUrl": "resources/cellImage_0_336.jpg",
       "pngUrl": "/devices/17pocket-system.png",
       "webpUrl": "/devices/17pocket-system.webp",
       "alt": "17pocket system",
@@ -153370,7 +153415,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_335.jpg",
+      "originalUrl": "resources/cellImage_0_337.jpg",
       "pngUrl": "/devices/digi-dock.png",
       "webpUrl": "/devices/digi-dock.webp",
       "alt": "digi dock",
@@ -153800,7 +153845,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_336.jpg",
+      "originalUrl": "resources/cellImage_0_338.jpg",
       "pngUrl": "/devices/powkiddy-x15.png",
       "webpUrl": "/devices/powkiddy-x15.webp",
       "alt": "powkiddy x15",
@@ -154235,7 +154280,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_337.jpg",
+      "originalUrl": "resources/cellImage_0_339.jpg",
       "pngUrl": "/devices/powkiddy-x19.png",
       "webpUrl": "/devices/powkiddy-x19.webp",
       "alt": "powkiddy x19",
@@ -154664,7 +154709,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_338.jpg",
+      "originalUrl": "resources/cellImage_0_340.jpg",
       "pngUrl": "/devices/z-pocket-game.png",
       "webpUrl": "/devices/z-pocket-game.webp",
       "alt": "z-pocket game",
@@ -155126,7 +155171,7 @@
       "PlasticorMetal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_339.jpg",
+      "originalUrl": "resources/cellImage_0_341.jpg",
       "pngUrl": "/devices/rg350.png",
       "webpUrl": "/devices/rg350.webp",
       "alt": "rg350",
@@ -155578,7 +155623,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_340.jpg",
+      "originalUrl": "resources/cellImage_0_342.jpg",
       "pngUrl": "/devices/gamepi20.png",
       "webpUrl": "/devices/gamepi20.webp",
       "alt": "gamepi20",
@@ -156023,7 +156068,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_341.jpg",
+      "originalUrl": "resources/cellImage_0_343.jpg",
       "pngUrl": "/devices/gamepi43.png",
       "webpUrl": "/devices/gamepi43.webp",
       "alt": "gamepi43",
@@ -156470,7 +156515,7 @@
       "Metal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_342.jpg",
+      "originalUrl": "resources/cellImage_0_344.jpg",
       "pngUrl": "/devices/retro-carnival-cm3.png",
       "webpUrl": "/devices/retro-carnival-cm3.webp",
       "alt": "retro carnival cm3",
@@ -156898,7 +156943,7 @@
       "Plastic & Aluminum combo"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_343.jpg",
+      "originalUrl": "resources/cellImage_0_345.jpg",
       "pngUrl": "/devices/gpd-win-2(2019-model).png",
       "webpUrl": "/devices/gpd-win-2(2019-model).webp",
       "alt": "gpd win 2(2019 model)",
@@ -157341,7 +157386,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_344.jpg",
+      "originalUrl": "resources/cellImage_0_346.jpg",
       "pngUrl": "/devices/retro-cm3.png",
       "webpUrl": "/devices/retro-cm3.webp",
       "alt": "retro cm3",
@@ -157777,7 +157822,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_345.jpg",
+      "originalUrl": "resources/cellImage_0_347.jpg",
       "pngUrl": "/devices/32blit.png",
       "webpUrl": "/devices/32blit.webp",
       "alt": "32blit",
@@ -158207,7 +158252,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_346.jpg",
+      "originalUrl": "resources/cellImage_0_348.jpg",
       "pngUrl": "/devices/gpi-case.png",
       "webpUrl": "/devices/gpi-case.webp",
       "alt": "gpi case",
@@ -158659,7 +158704,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_347.jpg",
+      "originalUrl": "resources/cellImage_0_349.jpg",
       "pngUrl": "/devices/ldk-landscape.png",
       "webpUrl": "/devices/ldk-landscape.webp",
       "alt": "ldk landscape",
@@ -159096,7 +159141,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_348.jpg",
+      "originalUrl": "resources/cellImage_0_350.jpg",
       "pngUrl": "/devices/pocketgo.png",
       "webpUrl": "/devices/pocketgo.webp",
       "alt": "pocketgo",
@@ -159532,7 +159577,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_349.jpg",
+      "originalUrl": "resources/cellImage_0_351.jpg",
       "pngUrl": "/devices/retrogame-rs-97(anniversary-edition-ips-screen-model).png",
       "webpUrl": "/devices/retrogame-rs-97(anniversary-edition-ips-screen-model).webp",
       "alt": "retrogame rs-97(anniversary edition / ips screen model)",
@@ -159976,7 +160021,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_350.jpg",
+      "originalUrl": "resources/cellImage_0_352.jpg",
       "pngUrl": "/devices/rg300.png",
       "webpUrl": "/devices/rg300.webp",
       "alt": "rg300",
@@ -160416,7 +160461,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_351.jpg",
+      "originalUrl": "resources/cellImage_0_353.jpg",
       "pngUrl": "/devices/moqi-i7s.png",
       "webpUrl": "/devices/moqi-i7s.webp",
       "alt": "moqi i7s",
@@ -160869,7 +160914,7 @@
       "Bare PCB"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_352.jpg",
+      "originalUrl": "resources/cellImage_0_354.jpg",
       "pngUrl": "/devices/tiny-gamepi15.png",
       "webpUrl": "/devices/tiny-gamepi15.webp",
       "alt": "tiny gamepi15",
@@ -161309,7 +161354,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_353.jpg",
+      "originalUrl": "resources/cellImage_0_355.jpg",
       "pngUrl": "/devices/bittboy-v3.png",
       "webpUrl": "/devices/bittboy-v3.webp",
       "alt": "bittboy v3",
@@ -161750,7 +161795,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_354.jpg",
+      "originalUrl": "resources/cellImage_0_356.jpg",
       "pngUrl": "/devices/ldk-game.png",
       "webpUrl": "/devices/ldk-game.webp",
       "alt": "ldk game",
@@ -162191,7 +162236,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_355.jpg",
+      "originalUrl": "resources/cellImage_0_357.jpg",
       "pngUrl": "/devices/1up-pi-boy-xl.png",
       "webpUrl": "/devices/1up-pi-boy-xl.webp",
       "alt": "1up pi-boy xl",
@@ -162648,7 +162693,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_356.jpg",
+      "originalUrl": "resources/cellImage_0_358.jpg",
       "pngUrl": "/devices/powkiddy-x18.png",
       "webpUrl": "/devices/powkiddy-x18.webp",
       "alt": "powkiddy x18",
@@ -163086,7 +163131,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_358.jpg",
+      "originalUrl": "resources/cellImage_0_360.jpg",
       "pngUrl": "/devices/digi-retroboy.png",
       "webpUrl": "/devices/digi-retroboy.webp",
       "alt": "digi retroboy",
@@ -163523,7 +163568,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_359.jpg",
+      "originalUrl": "resources/cellImage_0_361.jpg",
       "pngUrl": "/devices/game-hat.png",
       "webpUrl": "/devices/game-hat.webp",
       "alt": "game hat",
@@ -163949,7 +163994,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_360.jpg",
+      "originalUrl": "resources/cellImage_0_362.jpg",
       "pngUrl": "/devices/gameshell.png",
       "webpUrl": "/devices/gameshell.webp",
       "alt": "gameshell",
@@ -164380,7 +164425,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_361.jpg",
+      "originalUrl": "resources/cellImage_0_363.jpg",
       "pngUrl": "/devices/gpd-xd-plus-.png",
       "webpUrl": "/devices/gpd-xd-plus-.webp",
       "alt": "gpd xd+",
@@ -164820,7 +164865,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_362.jpg",
+      "originalUrl": "resources/cellImage_0_364.jpg",
       "pngUrl": "/devices/mgsp.png",
       "webpUrl": "/devices/mgsp.webp",
       "alt": "mgsp",
@@ -165233,7 +165278,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_363.jpg",
+      "originalUrl": "resources/cellImage_0_365.jpg",
       "pngUrl": "/devices/odroid-go.png",
       "webpUrl": "/devices/odroid-go.webp",
       "alt": "odroid go",
@@ -165673,7 +165718,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_364.jpg",
+      "originalUrl": "resources/cellImage_0_366.jpg",
       "pngUrl": "/devices/powkiddy-x16.png",
       "webpUrl": "/devices/powkiddy-x16.webp",
       "alt": "powkiddy x16",
@@ -166107,7 +166152,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_365.jpg",
+      "originalUrl": "resources/cellImage_0_367.jpg",
       "pngUrl": "/devices/retrogame-rs-97-plus.png",
       "webpUrl": "/devices/retrogame-rs-97-plus.webp",
       "alt": "retrogame rs-97 plus",
@@ -166541,7 +166586,7 @@
       "PlasticorMetal (Aluminum)"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_366.jpg",
+      "originalUrl": "resources/cellImage_0_368.jpg",
       "pngUrl": "/devices/retrostone-1.png",
       "webpUrl": "/devices/retrostone-1.webp",
       "alt": "retrostone 1",
@@ -166975,7 +167020,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_367.jpg",
+      "originalUrl": "resources/cellImage_0_369.jpg",
       "pngUrl": "/devices/1up-pi-boy-micro.png",
       "webpUrl": "/devices/1up-pi-boy-micro.webp",
       "alt": "1up pi-boy micro",
@@ -167412,7 +167457,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_368.jpg",
+      "originalUrl": "resources/cellImage_0_370.jpg",
       "pngUrl": "/devices/1up-pix-portable.png",
       "webpUrl": "/devices/1up-pix-portable.webp",
       "alt": "1up pix portable",
@@ -167827,7 +167872,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_369.jpg",
+      "originalUrl": "resources/cellImage_0_371.jpg",
       "pngUrl": "/devices/pap-gameta-ii.png",
       "webpUrl": "/devices/pap-gameta-ii.webp",
       "alt": "pap gameta ii",
@@ -168246,7 +168291,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_370.jpg",
+      "originalUrl": "resources/cellImage_0_372.jpg",
       "pngUrl": "/devices/freeplay-cm3-zero.png",
       "webpUrl": "/devices/freeplay-cm3-zero.webp",
       "alt": "freeplay cm3 / zero",
@@ -168673,7 +168718,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_371.jpg",
+      "originalUrl": "resources/cellImage_0_373.jpg",
       "pngUrl": "/devices/gopher-2.png",
       "webpUrl": "/devices/gopher-2.webp",
       "alt": "gopher 2",
@@ -169107,7 +169152,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_372.jpg",
+      "originalUrl": "resources/cellImage_0_374.jpg",
       "pngUrl": "/devices/lcl-pi-gameboy.png",
       "webpUrl": "/devices/lcl-pi-gameboy.webp",
       "alt": "lcl pi gameboy",
@@ -169536,7 +169581,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_373.jpg",
+      "originalUrl": "resources/cellImage_0_375.jpg",
       "pngUrl": "/devices/moqi-i7.png",
       "webpUrl": "/devices/moqi-i7.webp",
       "alt": "moqi i7",
@@ -169967,7 +170012,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_374.jpg",
+      "originalUrl": "resources/cellImage_0_376.jpg",
       "pngUrl": "/devices/retrogame-rs-97.png",
       "webpUrl": "/devices/retrogame-rs-97.webp",
       "alt": "retrogame rs-97",
@@ -170392,7 +170437,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_375.jpg",
+      "originalUrl": "resources/cellImage_0_377.jpg",
       "pngUrl": "/devices/retromini-rs-90.png",
       "webpUrl": "/devices/retromini-rs-90.webp",
       "alt": "retromini rs-90",
@@ -170809,7 +170854,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_376.jpg",
+      "originalUrl": "resources/cellImage_0_378.jpg",
       "pngUrl": "/devices/gpd-win.png",
       "webpUrl": "/devices/gpd-win.webp",
       "alt": "gpd win",
@@ -171235,7 +171280,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_377.jpg",
+      "originalUrl": "resources/cellImage_0_379.jpg",
       "pngUrl": "/devices/pap-kiii-plus.png",
       "webpUrl": "/devices/pap-kiii-plus.webp",
       "alt": "pap kiii plus",
@@ -171655,7 +171700,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_378.jpg",
+      "originalUrl": "resources/cellImage_0_380.jpg",
       "pngUrl": "/devices/gpd-xd.png",
       "webpUrl": "/devices/gpd-xd.webp",
       "alt": "gpd xd",
@@ -172087,7 +172132,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_379.jpg",
+      "originalUrl": "resources/cellImage_0_381.jpg",
       "pngUrl": "/devices/gpd-g5a.png",
       "webpUrl": "/devices/gpd-g5a.webp",
       "alt": "gpd g5a",
@@ -172513,7 +172558,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_380.jpg",
+      "originalUrl": "resources/cellImage_0_382.jpg",
       "pngUrl": "/devices/much-w1-78p01.png",
       "webpUrl": "/devices/much-w1-78p01.webp",
       "alt": "much w1 / 78p01",
@@ -172935,7 +172980,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_381.jpg",
+      "originalUrl": "resources/cellImage_0_383.jpg",
       "pngUrl": "/devices/gpd-q9.png",
       "webpUrl": "/devices/gpd-q9.webp",
       "alt": "gpd q9",
@@ -173355,7 +173400,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_382.jpg",
+      "originalUrl": "resources/cellImage_0_384.jpg",
       "pngUrl": "/devices/gpd-g58.png",
       "webpUrl": "/devices/gpd-g58.webp",
       "alt": "gpd g58",
@@ -173777,7 +173822,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_383.jpg",
+      "originalUrl": "resources/cellImage_0_385.jpg",
       "pngUrl": "/devices/joyou-a320-plus-.png",
       "webpUrl": "/devices/joyou-a320-plus-.webp",
       "alt": "joyou a320+",
@@ -174181,7 +174226,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_384.jpg",
+      "originalUrl": "resources/cellImage_0_386.jpg",
       "pngUrl": "/devices/jxd-s7800b.png",
       "webpUrl": "/devices/jxd-s7800b.webp",
       "alt": "jxd s7800b",
@@ -174598,7 +174643,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_385.jpg",
+      "originalUrl": "resources/cellImage_0_387.jpg",
       "pngUrl": "/devices/tlex-ulike.png",
       "webpUrl": "/devices/tlex-ulike.webp",
       "alt": "tlex ulike",
@@ -175009,7 +175054,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_386.jpg",
+      "originalUrl": "resources/cellImage_0_388.jpg",
       "pngUrl": "/devices/gcw-zero.png",
       "webpUrl": "/devices/gcw-zero.webp",
       "alt": "gcw zero",
@@ -175428,7 +175473,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_387.jpg",
+      "originalUrl": "resources/cellImage_0_389.jpg",
       "pngUrl": "/devices/iben-l1-x.png",
       "webpUrl": "/devices/iben-l1-x.webp",
       "alt": "iben l1 / x",
@@ -175848,7 +175893,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_388.jpg",
+      "originalUrl": "resources/cellImage_0_390.jpg",
       "pngUrl": "/devices/shield-portable.png",
       "webpUrl": "/devices/shield-portable.webp",
       "alt": "shield portable",
@@ -176273,7 +176318,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_389.jpg",
+      "originalUrl": "resources/cellImage_0_391.jpg",
       "pngUrl": "/devices/yinlips-ydpg19.png",
       "webpUrl": "/devices/yinlips-ydpg19.webp",
       "alt": "yinlips ydpg19",
@@ -176692,7 +176737,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_390.jpg",
+      "originalUrl": "resources/cellImage_0_392.jpg",
       "pngUrl": "/devices/yinlips-ydpg17.png",
       "webpUrl": "/devices/yinlips-ydpg17.webp",
       "alt": "yinlips ydpg17",
@@ -177101,7 +177146,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_391.jpg",
+      "originalUrl": "resources/cellImage_0_393.jpg",
       "pngUrl": "/devices/gamegadget.png",
       "webpUrl": "/devices/gamegadget.webp",
       "alt": "gamegadget",
@@ -177522,7 +177567,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_392.jpg",
+      "originalUrl": "resources/cellImage_0_394.jpg",
       "pngUrl": "/devices/k101-plus.png",
       "webpUrl": "/devices/k101-plus.webp",
       "alt": "k101 plus",
@@ -177949,7 +177994,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_393.jpg",
+      "originalUrl": "resources/cellImage_0_395.jpg",
       "pngUrl": "/devices/gemei-x760-plus-le.png",
       "webpUrl": "/devices/gemei-x760-plus-le.webp",
       "alt": "gemei x760+ le",
@@ -178354,7 +178399,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_394.jpg",
+      "originalUrl": "resources/cellImage_0_396.jpg",
       "pngUrl": "/devices/dingoo-a380.png",
       "webpUrl": "/devices/dingoo-a380.webp",
       "alt": "dingoo a380",
@@ -178770,7 +178815,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_395.jpg",
+      "originalUrl": "resources/cellImage_0_397.jpg",
       "pngUrl": "/devices/ritmix-rzx-50.png",
       "webpUrl": "/devices/ritmix-rzx-50.webp",
       "alt": "ritmix rzx-50",
@@ -179186,7 +179231,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_396.jpg",
+      "originalUrl": "resources/cellImage_0_398.jpg",
       "pngUrl": "/devices/dingoo-a330.png",
       "webpUrl": "/devices/dingoo-a330.webp",
       "alt": "dingoo a330",
@@ -179604,7 +179649,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_397.jpg",
+      "originalUrl": "resources/cellImage_0_399.jpg",
       "pngUrl": "/devices/gemei-a330.png",
       "webpUrl": "/devices/gemei-a330.webp",
       "alt": "gemei a330",
@@ -180021,7 +180066,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_398.jpg",
+      "originalUrl": "resources/cellImage_0_400.jpg",
       "pngUrl": "/devices/gp2x-caanoo.png",
       "webpUrl": "/devices/gp2x-caanoo.webp",
       "alt": "gp2x caanoo",
@@ -180439,7 +180484,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_399.jpg",
+      "originalUrl": "resources/cellImage_0_401.jpg",
       "pngUrl": "/devices/letcool-n350jp-defender-multimix-magic-mishark64.png",
       "webpUrl": "/devices/letcool-n350jp-defender-multimix-magic-mishark64.webp",
       "alt": "letcool n350jp /defender multimix magic /mishark64",
@@ -180863,7 +180908,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_400.jpg",
+      "originalUrl": "resources/cellImage_0_402.jpg",
       "pngUrl": "/devices/openpandora.png",
       "webpUrl": "/devices/openpandora.webp",
       "alt": "openpandora",
@@ -181281,7 +181326,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_401.jpg",
+      "originalUrl": "resources/cellImage_0_403.jpg",
       "pngUrl": "/devices/dingoo-a320.png",
       "webpUrl": "/devices/dingoo-a320.webp",
       "alt": "dingoo a320",
@@ -181702,7 +181747,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_402.jpg",
+      "originalUrl": "resources/cellImage_0_404.jpg",
       "pngUrl": "/devices/gemei-x760-plus-.png",
       "webpUrl": "/devices/gemei-x760-plus-.webp",
       "alt": "gemei x760+",
@@ -182120,7 +182165,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_403.jpg",
+      "originalUrl": "resources/cellImage_0_405.jpg",
       "pngUrl": "/devices/gp2x-wiz.png",
       "webpUrl": "/devices/gp2x-wiz.webp",
       "alt": "gp2x wiz",
@@ -182536,7 +182581,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_404.jpg",
+      "originalUrl": "resources/cellImage_0_406.jpg",
       "pngUrl": "/devices/gp2x-f-200.png",
       "webpUrl": "/devices/gp2x-f-200.webp",
       "alt": "gp2x f-200",
@@ -182952,7 +182997,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_405.jpg",
+      "originalUrl": "resources/cellImage_0_407.jpg",
       "pngUrl": "/devices/sega-gopher.png",
       "webpUrl": "/devices/sega-gopher.webp",
       "alt": "sega gopher",
@@ -183371,7 +183416,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_406.jpg",
+      "originalUrl": "resources/cellImage_0_408.jpg",
       "pngUrl": "/devices/gizmondo.png",
       "webpUrl": "/devices/gizmondo.webp",
       "alt": "gizmondo",
@@ -183787,7 +183832,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_407.jpg",
+      "originalUrl": "resources/cellImage_0_409.jpg",
       "pngUrl": "/devices/gp2x.png",
       "webpUrl": "/devices/gp2x.webp",
       "alt": "gp2x",
@@ -184203,7 +184248,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_408.jpg",
+      "originalUrl": "resources/cellImage_0_410.jpg",
       "pngUrl": "/devices/tapwave-zodiac.png",
       "webpUrl": "/devices/tapwave-zodiac.webp",
       "alt": "tapwave zodiac",
@@ -184621,7 +184666,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_409.jpg",
+      "originalUrl": "resources/cellImage_0_411.jpg",
       "pngUrl": "/devices/gp32.png",
       "webpUrl": "/devices/gp32.webp",
       "alt": "gp32",
@@ -185039,7 +185084,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_410.jpg",
+      "originalUrl": "resources/cellImage_0_412.jpg",
       "pngUrl": "/devices/gpd-q88-plus-.png",
       "webpUrl": "/devices/gpd-q88-plus-.webp",
       "alt": "gpd q88+",
@@ -185443,7 +185488,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_411.jpg",
+      "originalUrl": "resources/cellImage_0_413.jpg",
       "pngUrl": "/devices/pocket-sprite.png",
       "webpUrl": "/devices/pocket-sprite.webp",
       "alt": "pocket sprite",
@@ -185835,7 +185880,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_412.jpg",
+      "originalUrl": "resources/cellImage_0_414.jpg",
       "pngUrl": "/devices/coolbaby-rs-11.png",
       "webpUrl": "/devices/coolbaby-rs-11.webp",
       "alt": "coolbaby rs-11",
@@ -186214,7 +186259,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_413.jpg",
+      "originalUrl": "resources/cellImage_0_415.jpg",
       "pngUrl": "/devices/jxd-300.png",
       "webpUrl": "/devices/jxd-300.webp",
       "alt": "jxd 300",
@@ -186928,7 +186973,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_417.jpg",
+      "originalUrl": "resources/cellImage_0_419.jpg",
       "pngUrl": "/devices/joyou-g500.png",
       "webpUrl": "/devices/joyou-g500.webp",
       "alt": "joyou g500",
@@ -187287,7 +187332,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_418.jpg",
+      "originalUrl": "resources/cellImage_0_420.jpg",
       "pngUrl": "/devices/gpd-g7.png",
       "webpUrl": "/devices/gpd-g7.webp",
       "alt": "gpd g7",
@@ -187656,7 +187701,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_419.jpg",
+      "originalUrl": "resources/cellImage_0_421.jpg",
       "pngUrl": "/devices/gpd-g7a.png",
       "webpUrl": "/devices/gpd-g7a.webp",
       "alt": "gpd g7a",
@@ -188008,7 +188053,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_419.jpg",
+      "originalUrl": "resources/cellImage_0_421.jpg",
       "pngUrl": "/devices/gpd-g5.png",
       "webpUrl": "/devices/gpd-g5.webp",
       "alt": "gpd g5",
@@ -188366,7 +188411,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_419.jpg",
+      "originalUrl": "resources/cellImage_0_421.jpg",
       "pngUrl": "/devices/gpd-q89.png",
       "webpUrl": "/devices/gpd-q89.webp",
       "alt": "gpd q89",
@@ -189076,7 +189121,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_420.jpg",
+      "originalUrl": "resources/cellImage_0_422.jpg",
       "pngUrl": "/devices/gpd-7018.png",
       "webpUrl": "/devices/gpd-7018.webp",
       "alt": "gpd 7018",
@@ -189458,7 +189503,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_421.jpg",
+      "originalUrl": "resources/cellImage_0_423.jpg",
       "pngUrl": "/devices/tinypi-pro.png",
       "webpUrl": "/devices/tinypi-pro.webp",
       "alt": "tinypi pro",
@@ -189848,7 +189893,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_422.jpg",
+      "originalUrl": "resources/cellImage_0_424.jpg",
       "pngUrl": "/devices/jxd-200.png",
       "webpUrl": "/devices/jxd-200.webp",
       "alt": "jxd 200",
@@ -190208,7 +190253,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_423.jpg",
+      "originalUrl": "resources/cellImage_0_425.jpg",
       "pngUrl": "/devices/jxd-3000.png",
       "webpUrl": "/devices/jxd-3000.webp",
       "alt": "jxd 3000",
@@ -190574,7 +190619,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_424.jpg",
+      "originalUrl": "resources/cellImage_0_426.jpg",
       "pngUrl": "/devices/jxd-s5110b.png",
       "webpUrl": "/devices/jxd-s5110b.webp",
       "alt": "jxd s5110b",
@@ -190948,7 +190993,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_425.jpg",
+      "originalUrl": "resources/cellImage_0_427.jpg",
       "pngUrl": "/devices/jxd-s7300c.png",
       "webpUrl": "/devices/jxd-s7300c.webp",
       "alt": "jxd s7300c",
@@ -191333,7 +191378,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_426.jpg",
+      "originalUrl": "resources/cellImage_0_428.jpg",
       "pngUrl": "/devices/jxd-s192k-double-quote-singularity-double-quote-.png",
       "webpUrl": "/devices/jxd-s192k-double-quote-singularity-double-quote-.webp",
       "alt": "jxd s192k \"singularity\"",
@@ -191745,7 +191790,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_427.jpg",
+      "originalUrl": "resources/cellImage_0_429.jpg",
       "pngUrl": "/devices/jxd-s192-double-quote-singularity-double-quote-.png",
       "webpUrl": "/devices/jxd-s192-double-quote-singularity-double-quote-.webp",
       "alt": "jxd s192 \"singularity\"",
@@ -192116,7 +192161,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_428.jpg",
+      "originalUrl": "resources/cellImage_0_430.jpg",
       "pngUrl": "/devices/jxd-s5100.png",
       "webpUrl": "/devices/jxd-s5100.webp",
       "alt": "jxd s5100",
@@ -192490,7 +192535,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_429.jpg",
+      "originalUrl": "resources/cellImage_0_431.jpg",
       "pngUrl": "/devices/jxd-s5600a.png",
       "webpUrl": "/devices/jxd-s5600a.webp",
       "alt": "jxd s5600a",
@@ -192862,7 +192907,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_430.jpg",
+      "originalUrl": "resources/cellImage_0_432.jpg",
       "pngUrl": "/devices/jxd-s5800.png",
       "webpUrl": "/devices/jxd-s5800.webp",
       "alt": "jxd s5800",
@@ -193256,7 +193301,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_431.jpg",
+      "originalUrl": "resources/cellImage_0_433.jpg",
       "pngUrl": "/devices/jxd-s601.png",
       "webpUrl": "/devices/jxd-s601.webp",
       "alt": "jxd s601",
@@ -193636,7 +193681,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_432.jpg",
+      "originalUrl": "resources/cellImage_0_434.jpg",
       "pngUrl": "/devices/jxd-s602.png",
       "webpUrl": "/devices/jxd-s602.webp",
       "alt": "jxd s602",
@@ -194002,7 +194047,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_433.jpg",
+      "originalUrl": "resources/cellImage_0_435.jpg",
       "pngUrl": "/devices/jxd-s7100.png",
       "webpUrl": "/devices/jxd-s7100.webp",
       "alt": "jxd s7100",
@@ -194364,7 +194409,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_434.jpg",
+      "originalUrl": "resources/cellImage_0_436.jpg",
       "pngUrl": "/devices/jxd-v5200.png",
       "webpUrl": "/devices/jxd-v5200.webp",
       "alt": "jxd v5200",
@@ -194740,7 +194785,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_435.jpg",
+      "originalUrl": "resources/cellImage_0_437.jpg",
       "pngUrl": "/devices/jxd-s5110.png",
       "webpUrl": "/devices/jxd-s5110.webp",
       "alt": "jxd s5110",
@@ -195128,7 +195173,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_436.jpg",
+      "originalUrl": "resources/cellImage_0_438.jpg",
       "pngUrl": "/devices/jxd-s603.png",
       "webpUrl": "/devices/jxd-s603.webp",
       "alt": "jxd s603",
@@ -195485,7 +195530,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_437.jpg",
+      "originalUrl": "resources/cellImage_0_439.jpg",
       "pngUrl": "/devices/jxd-300b.png",
       "webpUrl": "/devices/jxd-300b.webp",
       "alt": "jxd 300b",
@@ -195842,7 +195887,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_438.jpg",
+      "originalUrl": "resources/cellImage_0_440.jpg",
       "pngUrl": "/devices/jxd-s5300.png",
       "webpUrl": "/devices/jxd-s5300.webp",
       "alt": "jxd s5300",
@@ -196208,7 +196253,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_439.jpg",
+      "originalUrl": "resources/cellImage_0_441.jpg",
       "pngUrl": "/devices/jxd-s602b.png",
       "webpUrl": "/devices/jxd-s602b.webp",
       "alt": "jxd s602b",
@@ -196581,7 +196626,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_440.jpg",
+      "originalUrl": "resources/cellImage_0_442.jpg",
       "pngUrl": "/devices/jxd-s7800a.png",
       "webpUrl": "/devices/jxd-s7800a.webp",
       "alt": "jxd s7800a",
@@ -196951,7 +196996,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_449.jpg",
+      "originalUrl": "resources/cellImage_0_451.jpg",
       "pngUrl": "/devices/lotiyo-l-1000.png",
       "webpUrl": "/devices/lotiyo-l-1000.webp",
       "alt": "lotiyo l-1000",
@@ -198059,7 +198104,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_456.jpg",
+      "originalUrl": "resources/cellImage_0_458.jpg",
       "pngUrl": "/devices/coolbaby-rs18.png",
       "webpUrl": "/devices/coolbaby-rs18.webp",
       "alt": "coolbaby rs18",
@@ -199549,7 +199594,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_459.jpg",
+      "originalUrl": "resources/cellImage_0_461.jpg",
       "pngUrl": "/devices/odroid-s.png",
       "webpUrl": "/devices/odroid-s.webp",
       "alt": "odroid s",
@@ -201015,7 +201060,7 @@
       "Aluminium"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_462.jpg",
+      "originalUrl": "resources/cellImage_0_464.jpg",
       "pngUrl": "/devices/picosystem.png",
       "webpUrl": "/devices/picosystem.webp",
       "alt": "picosystem",
@@ -201780,7 +201825,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_463.jpg",
+      "originalUrl": "resources/cellImage_0_465.jpg",
       "pngUrl": "/devices/pocket-battlefield-2.png",
       "webpUrl": "/devices/pocket-battlefield-2.webp",
       "alt": "pocket battlefield 2",
@@ -202137,7 +202182,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_466.jpg",
+      "originalUrl": "resources/cellImage_0_468.jpg",
       "pngUrl": "/devices/retro-arcade-for-education.png",
       "webpUrl": "/devices/retro-arcade-for-education.webp",
       "alt": "retro arcade for education",
@@ -202494,7 +202539,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_467.jpg",
+      "originalUrl": "resources/cellImage_0_469.jpg",
       "pngUrl": "/devices/pocket-arcade.png",
       "webpUrl": "/devices/pocket-arcade.webp",
       "alt": "pocket arcade",
@@ -203214,7 +203259,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_469.jpg",
+      "originalUrl": "resources/cellImage_0_471.jpg",
       "pngUrl": "/devices/powkiddy-v2.png",
       "webpUrl": "/devices/powkiddy-v2.webp",
       "alt": "powkiddy v2",
@@ -203581,7 +203626,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_471.jpg",
+      "originalUrl": "resources/cellImage_0_473.jpg",
       "pngUrl": "/devices/d008.png",
       "webpUrl": "/devices/d008.webp",
       "alt": "d008",
@@ -203933,7 +203978,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_472.jpg",
+      "originalUrl": "resources/cellImage_0_474.jpg",
       "pngUrl": "/devices/d-28s.png",
       "webpUrl": "/devices/d-28s.webp",
       "alt": "d-28s",
@@ -204661,7 +204706,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_473.jpg",
+      "originalUrl": "resources/cellImage_0_475.jpg",
       "pngUrl": "/devices/nitro-blaze-8.png",
       "webpUrl": "/devices/nitro-blaze-8.webp",
       "alt": "nitro blaze 8",
@@ -205426,7 +205471,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_474.jpg",
+      "originalUrl": "resources/cellImage_0_476.jpg",
       "pngUrl": "/devices/sunday-dragon-3d-one.png",
       "webpUrl": "/devices/sunday-dragon-3d-one.webp",
       "alt": "sunday dragon 3d one",
@@ -206525,7 +206570,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_482.jpg",
+      "originalUrl": "resources/cellImage_0_484.jpg",
       "pngUrl": "/devices/jxd-683.png",
       "webpUrl": "/devices/jxd-683.webp",
       "alt": "jxd 683",
@@ -206891,7 +206936,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_483.jpg",
+      "originalUrl": "resources/cellImage_0_485.jpg",
       "pngUrl": "/devices/jxd-100.png",
       "webpUrl": "/devices/jxd-100.webp",
       "alt": "jxd 100",
@@ -207253,7 +207298,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_484.jpg",
+      "originalUrl": "resources/cellImage_0_486.jpg",
       "pngUrl": "/devices/jxd-a1000.png",
       "webpUrl": "/devices/jxd-a1000.webp",
       "alt": "jxd a1000",
@@ -207610,7 +207655,7 @@
       ""
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_485.jpg",
+      "originalUrl": "resources/cellImage_0_487.jpg",
       "pngUrl": "/devices/jxd-f3000.png",
       "webpUrl": "/devices/jxd-f3000.webp",
       "alt": "jxd f3000",
@@ -207987,7 +208032,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_486.jpg",
+      "originalUrl": "resources/cellImage_0_488.jpg",
       "pngUrl": "/devices/jxd-s7300b.png",
       "webpUrl": "/devices/jxd-s7300b.webp",
       "alt": "jxd s7300b",
@@ -208394,7 +208439,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_487.jpg",
+      "originalUrl": "resources/cellImage_0_489.jpg",
       "pngUrl": "/devices/jxd-s7300a.png",
       "webpUrl": "/devices/jxd-s7300a.webp",
       "alt": "jxd s7300a",
@@ -208773,7 +208818,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_487.jpg",
+      "originalUrl": "resources/cellImage_0_489.jpg",
       "pngUrl": "/devices/jxd-s5600b.png",
       "webpUrl": "/devices/jxd-s5600b.webp",
       "alt": "jxd s5600b",
