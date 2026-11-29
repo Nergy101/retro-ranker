@@ -31,7 +31,7 @@ export const handler = {
     (ctx.state as CustomFreshState).seo = {
       title: "Retro Gaming Handheld Device Catalog | Retro Ranker",
       description:
-        "Browse our comprehensive catalog of 400+ retro gaming handhelds with detailed specifications, reviews, and comparisons. Filter by price, brand, release year, and features to find your perfect portable emulation device.",
+        "Browse our comprehensive catalog of 550+ retro gaming handhelds with detailed specifications, reviews, and comparisons. Filter by price, brand, release year, and features to find your perfect portable emulation device.",
       keywords:
         "retro gaming handhelds catalog, emulation devices database, retro console comparison, handheld gaming systems, retro gaming devices catalog, Anbernic devices, Miyoo handhelds, Steam Deck, retro gaming specs, portable emulation systems, handheld device reviews, retro gaming database",
       url: `https://retroranker.site${ctx.url.pathname}`,

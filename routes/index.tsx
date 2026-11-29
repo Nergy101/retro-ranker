@@ -27,7 +27,7 @@ export const handler = {
     ctx.state.seo = {
       title: "Retro Gaming Handheld Database & Reviews | Retro Ranker",
       description:
-        "Discover the ultimate retro gaming handheld database. Compare specs, read reviews, and find your perfect portable emulation device. Browse 400+ devices from Anbernic, Miyoo, Steam Deck, and more.",
+        "Discover the ultimate retro gaming handheld database. Compare specs, read reviews, and find your perfect portable emulation device. Browse 550+ devices from Anbernic, Miyoo, Steam Deck, and more.",
       keywords:
         "retro gaming handhelds, emulation devices, portable gaming, retro console comparison, handheld reviews, Anbernic, Miyoo, Steam Deck, retro gaming database, handheld specs, emulation performance, retro gaming community",
       url: `https://retroranker.site${ctx.url.pathname}`,
