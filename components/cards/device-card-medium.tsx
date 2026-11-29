@@ -6,6 +6,7 @@ import {
   getDeviceImageUrl,
 } from "../../data/frontend/helpers/device.helpers.ts";
 import { RatingInfo } from "../../islands/devices/rating-info.tsx";
+import { ProgressiveImage } from "../../islands/ProgressiveImage.tsx";
 import { CurrencyIcon } from "../shared/currency-icon.tsx";
 
 interface DeviceCardMediumProps {
@@ -154,14 +155,14 @@ export function DeviceCardMedium(
         </hgroup>
       </header>
       <div class="device-card-info">
-        <img
-          ref={imageRef}
+        <ProgressiveImage
+          imgRef={imageRef}
           loading="lazy"
           src={getDeviceImageUrl(device)}
           width={100}
           height={100}
           alt={device.image?.alt ?? "A device image"}
-          class="device-card-image"
+          className="device-card-image"
           style={{
             viewTransitionName: transitionName,
             objectFit: "contain",

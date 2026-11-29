@@ -32,7 +32,17 @@ export default function AppWrapper(props: AppWrapperProps) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="color-scheme" content="dark light" />
-        <meta name="theme-color" id="theme-color" content="#ff9500"></meta>
+        <meta name="theme-color" id="theme-color" content="#ff9500" />
+        <meta
+          name="theme-color"
+          media="(prefers-color-scheme: dark)"
+          content="#13171f"
+        />
+        <meta
+          name="theme-color"
+          media="(prefers-color-scheme: light)"
+          content="#ff9500"
+        />
         {seo.title && <title>{seo.title}</title>}
         {seo.description && (
           <meta name="description" content={seo.description} />
@@ -65,9 +75,10 @@ export default function AppWrapper(props: AppWrapperProps) {
           // deno-lint-ignore react-no-danger
           dangerouslySetInnerHTML={{
             __html:
-              "(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}else{var prefersDark=globalThis.matchMedia&&globalThis.matchMedia('(prefers-color-scheme: dark)').matches;var defaultTheme=prefersDark?'dark':'light';localStorage.setItem('theme',defaultTheme);document.documentElement.setAttribute('data-theme',defaultTheme);}}catch(e){}})();",
+              "(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){var prefersDark=globalThis.matchMedia&&globalThis.matchMedia('(prefers-color-scheme: dark)').matches;t=prefersDark?'dark':'light';localStorage.setItem('theme',t);}document.documentElement.setAttribute('data-theme',t);var m=document.getElementById('theme-color');if(m){m.setAttribute('content',t==='dark'?'#13171f':'#ff9500');}}catch(e){}})();",
           }}
         />
+        <link rel="stylesheet" href="/pico.pumpkin.min.css" />
         <link rel="stylesheet" href="/styles.css" />
         <script defer src="/scripts/konami.js" />
         <script
@@ -76,7 +87,6 @@ export default function AppWrapper(props: AppWrapperProps) {
           data-website-id="34d0e3cb-e9cf-4554-8b1c-27541fb877c0"
           data-domains="retroranker.site"
         />
-        <script src="https://cdn.jsdelivr.net/npm/@cap.js/widget"></script>
         <link
           rel="icon"
           type="image/png"
@@ -89,7 +99,6 @@ export default function AppWrapper(props: AppWrapperProps) {
           sizes="16x16"
           href="/favicon-16x16.png"
         />
-        <link rel="stylesheet" href="/pico.pumpkin.min.css" />
       </head>
       <body>
         <TopNavbar

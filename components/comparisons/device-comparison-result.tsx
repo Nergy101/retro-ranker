@@ -24,6 +24,7 @@ import {
   DeviceHelpers,
   getDeviceImageUrl,
 } from "../../data/frontend/helpers/device.helpers.ts";
+import { ProgressiveImage } from "../../islands/ProgressiveImage.tsx";
 
 interface DeviceComparisonResultProps {
   device: Device;
@@ -161,7 +162,7 @@ export function DeviceComparisonResult(
               justifyContent: "center",
             }}
           >
-            <img
+            <ProgressiveImage
               loading="lazy"
               src={getDeviceImageUrl(device)}
               width={200}

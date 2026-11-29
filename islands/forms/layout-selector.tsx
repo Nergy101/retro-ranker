@@ -38,6 +38,7 @@ export function LayoutSelector(
 
   return (
     <div
+      class="layout-selector-bar"
       style={{
         display: "flex",
         gap: "1rem",
@@ -46,6 +47,7 @@ export function LayoutSelector(
       }}
     >
       <div
+        class="layout-selector-segmented"
         style={{
           flex: 1,
           display: "flex",
@@ -64,7 +66,7 @@ export function LayoutSelector(
             marginBottom: 0,
             background: "transparent",
             cursor: "pointer",
-            width: "5rem",
+            flex: 1,
             color: activeLayout === "grid9"
               ? "var(--pico-primary)"
               : "var(--pico-text)",
@@ -90,7 +92,7 @@ export function LayoutSelector(
             marginBottom: 0,
             background: "transparent",
             cursor: "pointer",
-            width: "5rem",
+            flex: 1,
             color: activeLayout === "grid4"
               ? "var(--pico-primary)"
               : "var(--pico-text)",
@@ -116,7 +118,7 @@ export function LayoutSelector(
             marginBottom: 0,
             background: "transparent",
             cursor: "pointer",
-            width: "5rem",
+            flex: 1,
             color: activeLayout === "list"
               ? "var(--pico-primary)"
               : "var(--pico-text)",
@@ -138,6 +140,7 @@ export function LayoutSelector(
       </div>
 
       <div
+        class="layout-selector-pagesize"
         style={{
           display: "flex",
           flexDirection: "row",

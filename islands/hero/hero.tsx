@@ -115,7 +115,15 @@ const iconTooltips = new Map([
   [PiEggCrack, "Konami Code"],
 ]);
 
-export function Hero() {
+interface HeroProps {
+  deviceCount?: number;
+}
+
+export function Hero({ deviceCount }: HeroProps) {
+  const countLabel = deviceCount && deviceCount > 0
+    ? `${Math.floor(deviceCount / 10) * 10}+`
+    : "400+";
+
   const getRandomIcons = () => {
     const shuffled = iconComponents
       .slice()
@@ -178,8 +186,8 @@ export function Hero() {
             textShadow: "0 0 1rem #23272a",
           }}
         >
-          Discover, rank, and discuss 400+ devices. Your next favorite is only a
-          click away!
+          Discover, rank, and discuss {countLabel}{" "}
+          devices. Your next favorite is only a click away!
         </p>
         <a
           href="/auth/sign-in"

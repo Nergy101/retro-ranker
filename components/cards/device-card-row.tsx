@@ -4,6 +4,7 @@ import { DeviceService as _DeviceService } from "../../data/frontend/services/de
 import { RatingInfo } from "../../islands/devices/rating-info.tsx";
 import { CurrencyIcon } from "../shared/currency-icon.tsx";
 import { DeviceCardActions } from "../../islands/devices/device-card-actions.tsx";
+import { ProgressiveImage } from "../../islands/ProgressiveImage.tsx";
 import {
   DeviceHelpers,
   getDeviceImageUrl,
@@ -114,13 +115,13 @@ export function DeviceCardRow(
     <div class="device-card-row">
       {/* Image Section */}
       <div class="device-card-row-section device-card-row-image">
-        <img
+        <ProgressiveImage
           loading="lazy"
           src={getDeviceImageUrl(device)}
           width={100}
           height={100}
           alt={device.image?.alt ?? "A device image"}
-          class="device-card-image"
+          className="device-card-image"
           style={{
             viewTransitionName: `device-image-${device.name.sanitized}`,
             objectFit: "contain",

@@ -36,6 +36,7 @@ import {
   DeviceHelpers,
   getDeviceImageUrl,
 } from "../../data/frontend/helpers/device.helpers.ts";
+import { ProgressiveImage } from "../../islands/ProgressiveImage.tsx";
 
 export const handler = {
   async GET(ctx: Context<CustomFreshState>) {
@@ -439,7 +440,7 @@ export default function DeviceDetail(ctx: Context<CustomFreshState>) {
               justifyContent: "center",
             }}
           >
-            <img
+            <ProgressiveImage
               loading="lazy"
               src={getDeviceImageUrl(device)}
               width={200}

@@ -867,7 +867,13 @@ body.paused-animation::before {
 
 .hero-section {
   position: relative;
-  background: linear-gradient(
+  background:
+    radial-gradient(
+    ellipse at 75% 15%,
+    rgba(255, 255, 255, 0.16),
+    transparent 55%
+  ),
+    linear-gradient(
     135deg,
     var(--pico-primary-background) 0%,
     #23272a 100%
@@ -908,6 +914,31 @@ body.paused-animation::before {
 
 .hero-section:hover::before {
   opacity: 1;
+}
+
+/* Light theme: keep the hero warm orange instead of a muddy brown fade */
+[data-theme="light"] .hero-section {
+  background:
+    radial-gradient(
+    ellipse at 75% 15%,
+    rgba(255, 255, 255, 0.35),
+    transparent 55%
+  ),
+    linear-gradient(
+    135deg,
+    #ffb340 0%,
+    var(--pico-primary-background) 55%,
+    #e07f00 100%
+  );
+}
+
+[data-theme="light"] .hero-section::before {
+  background: linear-gradient(
+    135deg,
+    #e07f00 0%,
+    #ffb340 60%,
+    var(--pico-primary-background) 100%
+  );
 }
 
 .hero-section > * {
@@ -996,16 +1027,8 @@ body.paused-animation::before {
   }
 
   @media (max-width: 768px) {
-    max-width: 35%;
-    max-height: 90%;
-    right: -5em;
-  }
-
-  @media (max-width: 425px) {
-    max-width: 40%;
-    max-height: 30%;
-    bottom: -4em;
-    right: 0;
+    /* Keep the mascot inside the hero instead of overlapping the next section */
+    display: none;
   }
 }
 
@@ -3013,6 +3036,7 @@ body.paused-animation::before {
     align-items: center;
     color: var(--pico-contrast);
     text-align: center;
+    white-space: nowrap;
   }
 }
 
@@ -5015,6 +5039,26 @@ textarea:focus:valid {
 .devices-catalog-main {
   grid-area: main;
 }
+
+/* Filter bar (layout selector + page size) on mobile: stack full-width */
+@media (width < 768px) {
+  .layout-selector-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .layout-selector-bar > div {
+    width: 100%;
+  }
+
+  .layout-selector-pagesize label {
+    flex: 1;
+  }
+
+  .layout-selector-pagesize select {
+    flex: 1;
+  }
+}
 /* Device card reusable styles */
 .device-card {
   display: flex;
@@ -5102,6 +5146,19 @@ textarea:focus:valid {
   width: 200px;
   height: 200px;
   object-fit: contain;
+}
+
+/* Devices without a photo fall back to the placeholder SVG — make it look intentional */
+img[src$="/images/placeholder-100x100.svg"] {
+  padding: 18%;
+  opacity: 0.55;
+  background:
+    radial-gradient(
+    circle at 50% 40%,
+    var(--pico-primary-background) 0%,
+    transparent 70%
+  );
+  border-radius: var(--radius-md);
 }
 
 .device-card-stats {
@@ -5353,6 +5410,7 @@ textarea:focus:valid {
   flex-direction: column;
   align-items: center;
   color: var(--pico-contrast);
+  white-space: nowrap;
 }
 
 .desktop-nav .dropdown summary:hover .nav-item-label {

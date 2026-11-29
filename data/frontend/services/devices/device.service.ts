@@ -42,6 +42,21 @@ export class DeviceService {
         rawDevice.deviceMainImage,
       );
     }
+    // If there is no PocketBase image but a local webpUrl, verify the file
+    // actually exists in /static — otherwise fall back to the placeholder
+    // instead of rendering a broken image.
+    if (
+      deviceData.image && !deviceData.image.pocketbaseUrl &&
+      deviceData.image.webpUrl?.startsWith("/")
+    ) {
+      try {
+        if (!Deno.statSync(`static${deviceData.image.webpUrl}`).isFile) {
+          deviceData.image.webpUrl = null;
+        }
+      } catch {
+        deviceData.image.webpUrl = null;
+      }
+    }
     // Copy archived property from entity level to device data
     deviceData.archived = rawDevice.archived ?? false;
     return deviceData;

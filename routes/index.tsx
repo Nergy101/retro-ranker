@@ -111,7 +111,7 @@ export default function Home(
 
   return (
     <div class="home-page">
-      <Hero />
+      <Hero deviceCount={devices.length} />
       <div
         style={{
           display: "flex",

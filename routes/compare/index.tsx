@@ -1,4 +1,4 @@
-import { PiChartLine, PiInfo } from "@preact-icons/pi";
+import { PiChartLine, PiGitDiff, PiInfo } from "@preact-icons/pi";
 import { Device } from "../../data/frontend/contracts/device.model.ts";
 import { Ranking } from "../../data/frontend/models/ranking.model.ts";
 import { DeviceService } from "../../data/frontend/services/devices/device.service.ts";
@@ -125,6 +125,49 @@ export default function Compare(ctx: Context<State>) {
           similarDevices={similarDevices}
         />
       </div>
+
+      {devicesToCompare.length < 2 && (
+        <section class="home-section">
+          <article class="home-section-content">
+            <h2 class="home-section-title">
+              <PiGitDiff /> Popular Comparisons
+            </h2>
+            <p style={{ textAlign: "center" }}>
+              Not sure where to start? Try one of these head-to-head matchups:
+            </p>
+            <div class="index-buttons">
+              {[
+                ["retroid-pocket-flip-2", "ayaneo-3", "Flip 2 vs AYANEO 3"],
+                [
+                  "onexplayer-g1",
+                  "legion-go-gen-2",
+                  "OneXPlayer G1 vs Legion Go 2",
+                ],
+                [
+                  "zotac-zone-2",
+                  "abxylute-one-pro",
+                  "Zotac Zone 2 vs Abxylute One Pro",
+                ],
+              ].map(([a, b, label]) => (
+                <a
+                  href={`/compare?devices=${a},${b}`}
+                  role="button"
+                  class="button outline"
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    gap: "0.5rem",
+                    color: "var(--pico-contrast)",
+                  }}
+                >
+                  <PiGitDiff /> {label}
+                </a>
+              ))}
+            </div>
+          </article>
+        </section>
+      )}
 
       {devicesToCompare.length === 2 && (
         <div class="comparison-text-container">
