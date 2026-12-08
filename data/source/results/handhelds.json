@@ -1,461 +1,7 @@
 [
   {
-    "id": "rg-dds",
-    "index": 1,
-    "name": {
-      "raw": "RG DDS",
-      "sanitized": "rg-dds",
-      "normalized": "RG DDS"
-    },
-    "brand": {
-      "raw": "Anbernic",
-      "sanitized": "Anbernic",
-      "normalized": "Anbernic"
-    },
-    "os": {
-      "raw": "Android 16",
-      "icons": [
-        "ph-android-logo"
-      ],
-      "list": [
-        "Android 16"
-      ],
-      "customFirmwares": []
-    },
-    "tags": [
-      {
-        "name": "Android",
-        "slug": "android",
-        "type": "os"
-      },
-      {
-        "name": "Anbernic",
-        "slug": "Anbernic",
-        "type": "brand"
-      },
-      {
-        "name": "$$",
-        "slug": "mid",
-        "type": "price"
-      },
-      {
-        "name": "Clamshell",
-        "slug": "clamshell",
-        "type": "formFactor"
-      },
-      {
-        "name": "IPS",
-        "slug": "ips",
-        "type": "screenType"
-      },
-      {
-        "name": "Upcoming",
-        "slug": "upcoming",
-        "type": "releaseDate"
-      },
-      {
-        "name": "Handheld",
-        "slug": "handheld",
-        "type": "deviceType"
-      }
-    ],
-    "totalRating": 5.15,
-    "lowBatteryIndicator": null,
-    "hackingGuides": [],
-    "systemOnChip": "Qualcomm Snapdragon G2 Gen 2",
-    "architecture": {
-      "type": "ARM"
-    },
-    "ram": {
-      "raw": "8 GB / 12 GB(LPDDR4X?)",
-      "sizes": [
-        8
-      ],
-      "unit": "GB",
-      "type": "LPDDR4X"
-    },
-    "rumble": false,
-    "sensors": {
-      "raw": "✅",
-      "hasMicrophone": false,
-      "hasAccelerometer": false,
-      "hasGyroscope": false,
-      "hasCompass": false,
-      "hasMagnetometer": false,
-      "hasBarometer": false,
-      "hasProximitySensor": false,
-      "hasAmbientLightSensor": false,
-      "hasFingerprintSensor": false,
-      "hasCamera": false,
-      "hasGravitySensor": false,
-      "hasPressureSensor": false,
-      "hasTemperatureSensor": false,
-      "hasHumiditySensor": false,
-      "hasHeartRateSensor": false,
-      "hasAntenna": false,
-      "screenClosure": false
-    },
-    "volumeControl": {
-      "type": "unknown"
-    },
-    "brightnessControl": {
-      "type": "dedicated-button"
-    },
-    "powerControl": {
-      "type": "unknown"
-    },
-    "battery": {
-      "raw": "Tempered Glass(OCA Laminated)",
-      "capacity": null,
-      "unit": null,
-      "type": "Lithium-ion",
-      "removable": false,
-      "charging": "USB-C"
-    },
-    "chargePort": {
-      "raw": "Home, Launcher, Menu, AI, Power, Volume +-",
-      "type": null,
-      "numberOfPorts": null
-    },
-    "storage": "usb-cbottom facing",
-    "dimensions": {
-      "length": null,
-      "width": null,
-      "height": null
-    },
-    "weight": 166,
-    "shellMaterial": {
-      "raw": "434 grams",
-      "isPlastic": false,
-      "isMetal": false,
-      "isAluminum": false,
-      "isMagnesiumAlloy": false,
-      "isOther": true
-    },
-    "colors": [
-      "Plastic"
-    ],
-    "image": {
-      "originalUrl": "resources/cellImage_0_18.jpg",
-      "pngUrl": "/devices/rg-dds.png",
-      "webpUrl": "/devices/rg-dds.webp",
-      "alt": "rg dds",
-      "pocketbaseUrl": null
-    },
-    "released": {
-      "raw": "Upcoming(On sale now, ships December 10th)",
-      "mentionedDate": null
-    },
-    "formFactor": "clamshell(dual screen)",
-    "systemRatings": [
-      {
-        "system": "PlayStation 2",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "PlayStation 1",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "PlayStation Portable",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "Wii",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "GameCube",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "3DS",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "DS",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "N64",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "SNES",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "NES",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "Game Boy Advance",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "Game Boy",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "Saturn",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "Dreamcast",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "Genesis",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
-        "system": "Wii U",
-        "ratingMark": "B",
-        "ratingNumber": 4
-      },
-      {
-        "system": "Switch",
-        "ratingMark": "D",
-        "ratingNumber": 2
-      },
-      {
-        "system": "PlayStation 3",
-        "ratingMark": "D",
-        "ratingNumber": 2
-      }
-    ],
-    "deviceType": "handheld",
-    "connectivity": {
-      "hasWifi": false,
-      "hasBluetooth": false,
-      "hasNfc": false,
-      "hasUsb": false,
-      "hasUsbC": true
-    },
-    "cpus": [
-      {
-        "raw": "Qualcomm Kryo1x Gold Plus / 4x Gold / 3x Silver",
-        "names": [
-          "Qualcomm Kryo1x Gold Plus / 4x Gold / 3x Silver"
-        ],
-        "cores": 8,
-        "threads": 8,
-        "clockSpeed": {
-          "min": 1.9,
-          "max": 1.9,
-          "unit": "GHZ"
-        }
-      }
-    ],
-    "gpus": [
-      {
-        "name": "Qualcomm Adreno A22",
-        "cores": 1,
-        "clockSpeed": null
-      }
-    ],
-    "performance": {
-      "rating": 12,
-      "normalizedRating": 8,
-      "tier": "🔥🔥",
-      "maxEmulation": "Most Switch playable, some PS3 playable",
-      "emulationLimit": ""
-    },
-    "screen": {
-      "size": 4.7,
-      "type": {
-        "raw": "IPS Touchscreen",
-        "isTouchscreen": true,
-        "isPenCapable": false,
-        "type": "IPS"
-      },
-      "resolution": [
-        {
-          "raw": "60 hz(x2)",
-          "width": 60,
-          "height": 2
-        }
-      ],
-      "ppi": [
-        null
-      ],
-      "aspectRatio": "primary: 297.75 ppisecondary: 300 ppi",
-      "lens": "primary: 5:3secondary: 4:3"
-    },
-    "cooling": {
-      "raw": "6000 mAh",
-      "hasHeatsink": false,
-      "hasFan": false,
-      "hasHeatPipe": false,
-      "hasVentilationCutouts": false
-    },
-    "controls": {
-      "dPad": {
-        "raw": "HeatsinkFanVentilation cutouts",
-        "type": "d-pad"
-      },
-      "analogs": {
-        "raw": "CrossLower placement",
-        "dual": false,
-        "single": false,
-        "L3": false,
-        "R3": false,
-        "isHallSensor": false,
-        "isThumbstick": false,
-        "isSlidepad": false
-      },
-      "numberOfFaceButtons": 3,
-      "shoulderButtons": {
-        "raw": "4 Buttons",
-        "L": false,
-        "L1": false,
-        "L2": false,
-        "L3": false,
-        "R": false,
-        "R1": false,
-        "R2": false,
-        "R3": false,
-        "M1": false,
-        "M2": false,
-        "LC": false,
-        "RC": false,
-        "ZL": false,
-        "ZRVertical": false,
-        "ZRHorizontal": false
-      },
-      "extraButtons": {
-        "raw": "L1, R1, L2, R2Horizontal",
-        "power": false,
-        "reset": false,
-        "home": false,
-        "volumeUp": false,
-        "volumeDown": false,
-        "function": false,
-        "turbo": false,
-        "touchpad": false,
-        "fingerprint": false,
-        "mute": false,
-        "screenshot": false,
-        "programmableButtons": false
-      }
-    },
-    "outputs": {
-      "videoOutput": {
-        "raw": "WiFi 6, Bluetooth 5.4",
-        "hasUsbC": false,
-        "hasMicroHdmi": false,
-        "hasMiniHdmi": false,
-        "hasHdmi": false,
-        "hasDvi": false,
-        "hasVga": false,
-        "hasDisplayPort": false,
-        "OcuLink": false,
-        "AV": false
-      },
-      "audioOutput": {
-        "raw": "USB-C video outBottom facing",
-        "has35mmJack": false,
-        "hasHeadphoneJack": false,
-        "hasUsbC": true
-      },
-      "speaker": {
-        "type": "unknown"
-      }
-    },
-    "reviews": {
-      "count": null,
-      "average": null,
-      "videoReviews": [
-        {
-          "url": "https://www.youtube.com/watch?v=J-RIMA10yU4",
-          "name": "1"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=34kUZ4i1oZo",
-          "name": "2"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=YfnYDISeZIE",
-          "name": "1"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=wpayow6_6Rg",
-          "name": "2"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=EL7xy9Q99iw",
-          "name": "3"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=x5smMrFoaMc",
-          "name": "4"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=Ipq1EeDKpK4",
-          "name": "Retro Handhelds"
-        }
-      ],
-      "writtenReviews": []
-    },
-    "pricing": {
-      "raw": "$300 (8GB+128GB)$365 (12GB+256GB)+ shipping",
-      "average": 278,
-      "range": {
-        "min": 300,
-        "max": 256
-      },
-      "currency": "USD",
-      "category": "mid",
-      "discontinued": null
-    },
-    "pros": [
-      "-"
-    ],
-    "cons": [],
-    "vendorLinks": [
-      {
-        "url": "https://anbernic.com/products/rg-dds",
-        "name": "Anbernic"
-      },
-      {
-        "url": "https://www.aliexpress.us/item/3256809091307627.html",
-        "name": "1"
-      },
-      {
-        "url": "https://www.aliexpress.us/item/3256813223511681.html",
-        "name": "2"
-      },
-      {
-        "url": "https://www.aliexpress.us/item/3256807726406188.html",
-        "name": "3"
-      },
-      {
-        "url": "https://www.aliexpress.us/item/3256813216173767.html",
-        "name": "4"
-      }
-    ],
-    "notes": [
-      ""
-    ]
-  },
-  {
     "id": "rg-47g1",
-    "index": 2,
+    "index": 1,
     "name": {
       "raw": "RG 47G1",
       "sanitized": "rg-47g1",
@@ -583,7 +129,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_19.jpg",
+      "originalUrl": "resources/cellImage_0_18.jpg",
       "pngUrl": "/devices/rg-47g1.png",
       "webpUrl": "/devices/rg-47g1.webp",
       "alt": "rg 47g1",
@@ -828,7 +374,11 @@
       "videoReviews": [
         {
           "url": "https://youtu.be/SaDxlvqTYo8?is=v2alAAi9CaQhkLpT",
-          "name": "Anbernic"
+          "name": "1"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=RtlBWa03efU",
+          "name": "2"
         }
       ],
       "writtenReviews": []
@@ -853,7 +403,7 @@
   },
   {
     "id": "mangmi-air-x-pro",
-    "index": 3,
+    "index": 2,
     "name": {
       "raw": "Mangmi Air X Pro",
       "sanitized": "mangmi-air-x-pro",
@@ -983,7 +533,7 @@
       "Plastic"
     ],
     "image": {
-      "originalUrl": "resources/cellImage_0_20.jpg",
+      "originalUrl": "resources/cellImage_0_19.jpg",
       "pngUrl": "/devices/mangmi-air-x-pro.png",
       "webpUrl": "/devices/mangmi-air-x-pro.webp",
       "alt": "mangmi air x pro",
@@ -1248,7 +798,7 @@
   },
   {
     "id": "gpd-win-mini-ultra",
-    "index": 4,
+    "index": 3,
     "name": {
       "raw": "GPD Win Mini Ultra",
       "sanitized": "gpd-win-mini-ultra",
@@ -1586,6 +1136,14 @@
         {
           "url": "https://www.youtube.com/watch?v=wg8oDfRGb5c",
           "name": "The Phawx"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=b3RjY9agrrU",
+          "name": "ETA Prime"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=qjH8hU_tYWM",
+          "name": "DroiX"
         }
       ],
       "writtenReviews": []
@@ -1610,7 +1168,7 @@
   },
   {
     "id": "lenovo-legion-go-beam",
-    "index": 5,
+    "index": 4,
     "name": {
       "raw": "Lenovo Legion Go Beam",
       "sanitized": "lenovo-legion-go-beam",
@@ -1944,7 +1502,12 @@
     "reviews": {
       "count": null,
       "average": null,
-      "videoReviews": [],
+      "videoReviews": [
+        {
+          "url": "https://www.youtube.com/watch?v=tNpTFMpUjaQ",
+          "name": "Retro Handhelds"
+        }
+      ],
       "writtenReviews": []
     },
     "pricing": {
@@ -1961,6 +1524,464 @@
     "pros": [],
     "cons": [],
     "vendorLinks": [],
+    "notes": [
+      ""
+    ]
+  },
+  {
+    "id": "rg-dds",
+    "index": 5,
+    "name": {
+      "raw": "RG DDS",
+      "sanitized": "rg-dds",
+      "normalized": "RG DDS"
+    },
+    "brand": {
+      "raw": "Anbernic",
+      "sanitized": "Anbernic",
+      "normalized": "Anbernic"
+    },
+    "os": {
+      "raw": "Android 16",
+      "icons": [
+        "ph-android-logo"
+      ],
+      "list": [
+        "Android 16"
+      ],
+      "customFirmwares": []
+    },
+    "tags": [
+      {
+        "name": "Android",
+        "slug": "android",
+        "type": "os"
+      },
+      {
+        "name": "Anbernic",
+        "slug": "Anbernic",
+        "type": "brand"
+      },
+      {
+        "name": "$$",
+        "slug": "mid",
+        "type": "price"
+      },
+      {
+        "name": "Clamshell",
+        "slug": "clamshell",
+        "type": "formFactor"
+      },
+      {
+        "name": "IPS",
+        "slug": "ips",
+        "type": "screenType"
+      },
+      {
+        "name": "2026",
+        "slug": "year-2026",
+        "type": "releaseDate"
+      },
+      {
+        "name": "Handheld",
+        "slug": "handheld",
+        "type": "deviceType"
+      }
+    ],
+    "totalRating": 5.15,
+    "lowBatteryIndicator": null,
+    "hackingGuides": [],
+    "systemOnChip": "Qualcomm Snapdragon G2 Gen 2",
+    "architecture": {
+      "type": "ARM"
+    },
+    "ram": {
+      "raw": "8 GB / 12 GB(LPDDR4X?)",
+      "sizes": [
+        8
+      ],
+      "unit": "GB",
+      "type": "LPDDR4X"
+    },
+    "rumble": false,
+    "sensors": {
+      "raw": "✅",
+      "hasMicrophone": false,
+      "hasAccelerometer": false,
+      "hasGyroscope": false,
+      "hasCompass": false,
+      "hasMagnetometer": false,
+      "hasBarometer": false,
+      "hasProximitySensor": false,
+      "hasAmbientLightSensor": false,
+      "hasFingerprintSensor": false,
+      "hasCamera": false,
+      "hasGravitySensor": false,
+      "hasPressureSensor": false,
+      "hasTemperatureSensor": false,
+      "hasHumiditySensor": false,
+      "hasHeartRateSensor": false,
+      "hasAntenna": false,
+      "screenClosure": false
+    },
+    "volumeControl": {
+      "type": "unknown"
+    },
+    "brightnessControl": {
+      "type": "dedicated-button"
+    },
+    "powerControl": {
+      "type": "unknown"
+    },
+    "battery": {
+      "raw": "Tempered Glass(OCA Laminated)",
+      "capacity": null,
+      "unit": null,
+      "type": "Lithium-ion",
+      "removable": false,
+      "charging": "USB-C"
+    },
+    "chargePort": {
+      "raw": "Home, Launcher, Menu, AI, Power, Volume +-",
+      "type": null,
+      "numberOfPorts": null
+    },
+    "storage": "usb-cbottom facing",
+    "dimensions": {
+      "length": null,
+      "width": null,
+      "height": null
+    },
+    "weight": 166,
+    "shellMaterial": {
+      "raw": "434 grams",
+      "isPlastic": false,
+      "isMetal": false,
+      "isAluminum": false,
+      "isMagnesiumAlloy": false,
+      "isOther": true
+    },
+    "colors": [
+      "Plastic"
+    ],
+    "image": {
+      "originalUrl": "resources/cellImage_0_20.jpg",
+      "pngUrl": "/devices/rg-dds.png",
+      "webpUrl": "/devices/rg-dds.webp",
+      "alt": "rg dds",
+      "pocketbaseUrl": null
+    },
+    "released": {
+      "raw": "2026 / 12",
+      "mentionedDate": "2026-12-01T00:00:00.000Z"
+    },
+    "formFactor": "clamshell(dual screen)",
+    "systemRatings": [
+      {
+        "system": "PlayStation 2",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "PlayStation 1",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "PlayStation Portable",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "Wii",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "GameCube",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "3DS",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "DS",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "N64",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "SNES",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "NES",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "Game Boy Advance",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "Game Boy",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "Saturn",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "Dreamcast",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "Genesis",
+        "ratingMark": "A",
+        "ratingNumber": 5
+      },
+      {
+        "system": "Wii U",
+        "ratingMark": "B",
+        "ratingNumber": 4
+      },
+      {
+        "system": "Switch",
+        "ratingMark": "D",
+        "ratingNumber": 2
+      },
+      {
+        "system": "PlayStation 3",
+        "ratingMark": "D",
+        "ratingNumber": 2
+      }
+    ],
+    "deviceType": "handheld",
+    "connectivity": {
+      "hasWifi": false,
+      "hasBluetooth": false,
+      "hasNfc": false,
+      "hasUsb": false,
+      "hasUsbC": true
+    },
+    "cpus": [
+      {
+        "raw": "Qualcomm Kryo1x Gold Plus / 4x Gold / 3x Silver",
+        "names": [
+          "Qualcomm Kryo1x Gold Plus / 4x Gold / 3x Silver"
+        ],
+        "cores": 8,
+        "threads": 8,
+        "clockSpeed": {
+          "min": 1.9,
+          "max": 1.9,
+          "unit": "GHZ"
+        }
+      }
+    ],
+    "gpus": [
+      {
+        "name": "Qualcomm Adreno A22",
+        "cores": 1,
+        "clockSpeed": null
+      }
+    ],
+    "performance": {
+      "rating": 12,
+      "normalizedRating": 8,
+      "tier": "🔥🔥",
+      "maxEmulation": "Most Switch playable, some PS3 playable",
+      "emulationLimit": ""
+    },
+    "screen": {
+      "size": 4.7,
+      "type": {
+        "raw": "IPS Touchscreen",
+        "isTouchscreen": true,
+        "isPenCapable": false,
+        "type": "IPS"
+      },
+      "resolution": [
+        {
+          "raw": "60 hz(x2)",
+          "width": 60,
+          "height": 2
+        }
+      ],
+      "ppi": [
+        null
+      ],
+      "aspectRatio": "primary: 297.75 ppisecondary: 300 ppi",
+      "lens": "primary: 5:3secondary: 4:3"
+    },
+    "cooling": {
+      "raw": "6000 mAh",
+      "hasHeatsink": false,
+      "hasFan": false,
+      "hasHeatPipe": false,
+      "hasVentilationCutouts": false
+    },
+    "controls": {
+      "dPad": {
+        "raw": "HeatsinkFanVentilation cutouts",
+        "type": "d-pad"
+      },
+      "analogs": {
+        "raw": "CrossLower placement",
+        "dual": false,
+        "single": false,
+        "L3": false,
+        "R3": false,
+        "isHallSensor": false,
+        "isThumbstick": false,
+        "isSlidepad": false
+      },
+      "numberOfFaceButtons": 3,
+      "shoulderButtons": {
+        "raw": "4 Buttons",
+        "L": false,
+        "L1": false,
+        "L2": false,
+        "L3": false,
+        "R": false,
+        "R1": false,
+        "R2": false,
+        "R3": false,
+        "M1": false,
+        "M2": false,
+        "LC": false,
+        "RC": false,
+        "ZL": false,
+        "ZRVertical": false,
+        "ZRHorizontal": false
+      },
+      "extraButtons": {
+        "raw": "L1, R1, L2, R2Horizontal",
+        "power": false,
+        "reset": false,
+        "home": false,
+        "volumeUp": false,
+        "volumeDown": false,
+        "function": false,
+        "turbo": false,
+        "touchpad": false,
+        "fingerprint": false,
+        "mute": false,
+        "screenshot": false,
+        "programmableButtons": false
+      }
+    },
+    "outputs": {
+      "videoOutput": {
+        "raw": "WiFi 6, Bluetooth 5.4",
+        "hasUsbC": false,
+        "hasMicroHdmi": false,
+        "hasMiniHdmi": false,
+        "hasHdmi": false,
+        "hasDvi": false,
+        "hasVga": false,
+        "hasDisplayPort": false,
+        "OcuLink": false,
+        "AV": false
+      },
+      "audioOutput": {
+        "raw": "USB-C video outBottom facing",
+        "has35mmJack": false,
+        "hasHeadphoneJack": false,
+        "hasUsbC": true
+      },
+      "speaker": {
+        "type": "unknown"
+      }
+    },
+    "reviews": {
+      "count": null,
+      "average": null,
+      "videoReviews": [
+        {
+          "url": "https://www.youtube.com/watch?v=J-RIMA10yU4",
+          "name": "1"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=34kUZ4i1oZo",
+          "name": "2"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=YfnYDISeZIE",
+          "name": "1"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=wpayow6_6Rg",
+          "name": "2"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=EL7xy9Q99iw",
+          "name": "3"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=x5smMrFoaMc",
+          "name": "4"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=sQQ214_xz2M",
+          "name": "5"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ipq1EeDKpK4",
+          "name": "Retro Handhelds"
+        }
+      ],
+      "writtenReviews": []
+    },
+    "pricing": {
+      "raw": "$300 (8GB+128GB)$365 (12GB+256GB)+ shipping",
+      "average": 278,
+      "range": {
+        "min": 300,
+        "max": 256
+      },
+      "currency": "USD",
+      "category": "mid",
+      "discontinued": null
+    },
+    "pros": [
+      "-"
+    ],
+    "cons": [],
+    "vendorLinks": [
+      {
+        "url": "https://anbernic.com/products/rg-dds",
+        "name": "Anbernic"
+      },
+      {
+        "url": "https://www.aliexpress.us/item/3256809091307627.html",
+        "name": "1"
+      },
+      {
+        "url": "https://www.aliexpress.us/item/3256813223511681.html",
+        "name": "2"
+      },
+      {
+        "url": "https://www.aliexpress.us/item/3256807726406188.html",
+        "name": "3"
+      },
+      {
+        "url": "https://www.aliexpress.us/item/3256813216173767.html",
+        "name": "4"
+      }
+    ],
     "notes": [
       ""
     ]
@@ -2812,6 +2833,10 @@
         {
           "url": "https://www.youtube.com/watch?v=rnmXBJ3KFP0",
           "name": "Retro Game Corps"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=hPqDrxx6sgU",
+          "name": "Retro Handhelds"
         }
       ],
       "writtenReviews": []
@@ -4126,6 +4151,10 @@
         {
           "url": "https://www.youtube.com/watch?v=b8g643KlBhQ",
           "name": "4"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=N6Blf6W0xAw",
+          "name": "5"
         },
         {
           "url": "https://www.youtube.com/watch?v=WRn5lZtQ280",

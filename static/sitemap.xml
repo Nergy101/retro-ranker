@@ -32,10 +32,6 @@
         </url>
         
         <url>
-            <loc>https://retroranker.site/devices/rg-dds</loc>
-        </url>
-        
-        <url>
             <loc>https://retroranker.site/devices/rg-47g1</loc>
         </url>
         
@@ -49,6 +45,10 @@
         
         <url>
             <loc>https://retroranker.site/devices/lenovo-legion-go-beam</loc>
+        </url>
+        
+        <url>
+            <loc>https://retroranker.site/devices/rg-dds</loc>
         </url>
         
         <url>
