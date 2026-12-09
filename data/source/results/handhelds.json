@@ -2819,6 +2819,14 @@
       "average": null,
       "videoReviews": [
         {
+          "url": "https://www.youtube.com/watch?v=zjKFaEF6pDY",
+          "name": "Retro Game Corps"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=hPqDrxx6sgU",
+          "name": "Retro Handhelds"
+        },
+        {
           "url": "https://www.youtube.com/watch?v=pEeqgBc8LUw",
           "name": "1"
         },
@@ -2829,14 +2837,6 @@
         {
           "url": "https://www.youtube.com/watch?v=tDtGGd2LcSc",
           "name": "3"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=rnmXBJ3KFP0",
-          "name": "Retro Game Corps"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=hPqDrxx6sgU",
-          "name": "Retro Handhelds"
         }
       ],
       "writtenReviews": []
