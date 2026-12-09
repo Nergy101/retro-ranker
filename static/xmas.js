@@ -15,9 +15,9 @@
 
   // Festive window: 10 December up to and including 10 January, every year.
   function inSeason() {
-    let now = new Date();
-    let month = now.getMonth(); // 0 = January, 11 = December
-    let day = now.getDate();
+    const now = new Date();
+    const month = now.getMonth(); // 0 = January, 11 = December
+    const day = now.getDate();
     if (month === 11) return day >= 10;
     if (month === 0) return day <= 10;
     return false;
@@ -37,7 +37,7 @@
   }
 
   function apply() {
-    let off = !inSeason() || isHidden();
+    const off = !inSeason() || isHidden();
     root.classList.toggle("xmas", !off);
     if (btn) {
       btn.textContent = off ? "Show x-mas styling" : "Hide x-mas styling";
@@ -51,7 +51,10 @@
   }
 
   function makeFlakes() {
-    let count = Math.min(120, Math.max(40, Math.round(window.innerWidth / 12)));
+    const count = Math.min(
+      120,
+      Math.max(40, Math.round(window.innerWidth / 12)),
+    );
     flakes = [];
     for (let i = 0; i < count; i++) {
       flakes.push({
@@ -77,7 +80,7 @@
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     ctx.fillStyle = "#ffffff";
     for (let i = 0; i < flakes.length; i++) {
-      let f = flakes[i];
+      const f = flakes[i];
       f.y += f.speed;
       f.drift += 0.01;
       f.x += Math.sin(f.drift) * 0.4;
@@ -110,18 +113,18 @@
   }
 
   function makeDecor() {
-    let decor = document.createElement("div");
+    const decor = document.createElement("div");
     decor.className = "xmas-decor";
-    let tree = document.createElement("div");
+    const tree = document.createElement("div");
     tree.className = "xmas-tree";
     ["l3", "l2", "l1", "trunk", "star"].forEach(function (cls) {
-      let layer = document.createElement("i");
+      const layer = document.createElement("i");
       layer.className = cls;
       tree.appendChild(layer);
     });
-    let bulbColors = ["#ff5252", "#ffd740", "#69f0ae", "#40c4ff"];
+    const bulbColors = ["#ff5252", "#ffd740", "#69f0ae", "#40c4ff"];
     for (let i = 0; i < 8; i++) {
-      let bulb = document.createElement("i");
+      const bulb = document.createElement("i");
       bulb.className = "bulb";
       bulb.style.left = 18 + Math.random() * 64 + "%";
       bulb.style.bottom = 16 + Math.random() * 82 + "%";
@@ -131,7 +134,7 @@
     }
     decor.appendChild(tree);
     ["g1", "g2"].forEach(function (cls) {
-      let gift = document.createElement("div");
+      const gift = document.createElement("div");
       gift.className = "xmas-gift " + cls;
       decor.appendChild(gift);
     });
@@ -154,7 +157,7 @@
     btn.type = "button";
     btn.className = "xmas-toggle";
     btn.addEventListener("click", function () {
-      let off = !isHidden();
+      const off = !isHidden();
       try {
         localStorage.setItem(KEY, off ? "1" : "0");
       } catch { /* private mode: session-only toggle */ }
