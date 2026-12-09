@@ -32,8 +32,8 @@
   }
 
   function prefersReduced() {
-    return typeof window.matchMedia === "function" &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    return typeof matchMedia === "function" &&
+      matchMedia("(prefers-reduced-motion: reduce)").matches;
   }
 
   function apply() {
@@ -53,7 +53,7 @@
   function makeFlakes() {
     const count = Math.min(
       120,
-      Math.max(40, Math.round(window.innerWidth / 12)),
+      Math.max(40, Math.round(innerWidth / 12)),
     );
     flakes = [];
     for (let i = 0; i < count; i++) {
@@ -70,8 +70,8 @@
 
   function resize() {
     if (!canvas) return;
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
+    canvas.width = innerWidth;
+    canvas.height = innerHeight;
     makeFlakes();
   }
 
@@ -149,7 +149,7 @@
     document.body.appendChild(canvas);
     ctx = canvas.getContext("2d");
     resize();
-    window.addEventListener("resize", resize);
+    addEventListener("resize", resize);
 
     document.body.appendChild(makeDecor());
 
