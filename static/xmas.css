@@ -1,0 +1,199 @@
+/* Festive holiday layer. Every rule is gated on html.xmas so the floating
+   switch can turn the whole theme off at once without touching app styles. */
+
+/* Faint festive glow along the top edge of the page */
+html.xmas::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 140px;
+  z-index: 2147483000;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 82, 82, 0.08), rgba(105, 240, 174, 0.05) 55%, transparent);
+}
+
+/* Slow snowfall on a click-through canvas above the page */
+html.xmas .xmas-snow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2147483000;
+  pointer-events: none;
+}
+html:not(.xmas) .xmas-snow {
+  display: none;
+}
+
+/* Christmas lights along the navigation border */
+
+html.xmas .desktop-nav::after,
+html.xmas .mobile-topbar::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -5px;
+  height: 9px;
+  pointer-events: none;
+  z-index: 60;
+  background-image:
+    radial-gradient(circle at 4px 4.5px, #ff5252 2.4px, rgba(255, 82, 82, 0) 3px),
+    radial-gradient(circle at 13px 4.5px, #ffd740 2.4px, rgba(255, 215, 64, 0) 3px),
+    radial-gradient(circle at 22px 4.5px, #69f0ae 2.4px, rgba(105, 240, 174, 0) 3px),
+    radial-gradient(circle at 31px 4.5px, #40c4ff 2.4px, rgba(64, 196, 255, 0) 3px);
+  background-size: 36px 9px;
+  background-repeat: repeat-x;
+  animation: xmas-twinkle 1.4s ease-in-out infinite alternate;
+}
+
+@keyframes xmas-twinkle {
+  from { opacity: 0.45; filter: saturate(0.8) brightness(0.9); }
+  to { opacity: 1; filter: saturate(1.25) brightness(1.15); }
+}
+
+/* Festive corner: CSS christmas tree with twinkling bulbs, star and gifts.
+   The .xmas-decor element itself is injected by xmas.js. */
+html.xmas .xmas-decor {
+  position: fixed;
+  left: 10px;
+  bottom: 0;
+  width: 175px;
+  height: 152px;
+  z-index: 2147483000;
+  pointer-events: none;
+}
+html:not(.xmas) .xmas-decor {
+  display: none;
+}
+html.xmas .xmas-tree {
+  position: absolute;
+  left: 6px;
+  bottom: 0;
+  width: 88px;
+  height: 132px;
+}
+html.xmas .xmas-tree i {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+html.xmas .xmas-tree .l1 {
+  bottom: 82px;
+  width: 46px;
+  height: 42px;
+  background: linear-gradient(180deg, #66bb6a, #2e7d32);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+html.xmas .xmas-tree .l2 {
+  bottom: 56px;
+  width: 62px;
+  height: 46px;
+  background: linear-gradient(180deg, #4caf50, #2e7d32);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+html.xmas .xmas-tree .l3 {
+  bottom: 28px;
+  width: 80px;
+  height: 50px;
+  background: linear-gradient(180deg, #43a047, #1b5e20);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+html.xmas .xmas-tree .trunk {
+  bottom: 0;
+  width: 16px;
+  height: 30px;
+  background: #6d4c41;
+  border-radius: 2px;
+}
+html.xmas .xmas-tree .star {
+  bottom: 122px;
+  width: 20px;
+  height: 20px;
+  background: #ffd740;
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  animation: xmas-twinkle 1.1s ease-in-out infinite alternate;
+}
+html.xmas .xmas-tree .bulb {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  box-shadow: 0 0 5px 1px rgba(255, 255, 255, 0.7);
+  animation: xmas-twinkle 1.3s ease-in-out infinite alternate;
+}
+html.xmas .xmas-gift {
+  position: absolute;
+  bottom: 0;
+  border-radius: 3px;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.15);
+}
+html.xmas .xmas-gift::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 7px;
+  transform: translateX(-50%);
+  background: var(--ribbon, #ffd740);
+}
+html.xmas .xmas-gift::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 6px;
+  transform: translateY(-50%);
+  background: var(--ribbon, #ffd740);
+}
+html.xmas .xmas-gift.g1 {
+  left: 102px;
+  width: 38px;
+  height: 30px;
+  background: #c62828;
+  --ribbon: #ffd740;
+}
+html.xmas .xmas-gift.g2 {
+  left: 142px;
+  width: 28px;
+  height: 22px;
+  background: #1565c0;
+  --ribbon: #ffffff;
+}
+@media (max-width: 700px) {
+  html.xmas .xmas-decor {
+    transform: scale(0.72);
+    transform-origin: bottom left;
+  }
+}
+
+/* Floating switch to hide/show the x-mas styling */
+.xmas-toggle {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 2147483647;
+  font: 600 12px/1.2 system-ui, -apple-system, sans-serif;
+  color: #fff;
+  background: linear-gradient(135deg, #b71c1c, #1b5e20);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 999px;
+  padding: 8px 14px;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+  opacity: 0.85;
+}
+.xmas-toggle:hover,
+.xmas-toggle:focus-visible {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.xmas .desktop-nav::after,
+html.xmas .mobile-topbar::after,
+  html.xmas .xmas-tree .star,
+  html.xmas .xmas-tree .bulb {
+    animation: none;
+  }
+}

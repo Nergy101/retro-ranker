@@ -80,6 +80,8 @@ export default function AppWrapper(props: AppWrapperProps) {
         />
         <link rel="stylesheet" href="/pico.pumpkin.min.css" />
         <link rel="stylesheet" href="/styles.css" />
+        <link rel="stylesheet" href="/xmas.css" />
+        <script defer src="/xmas.js" />
         <script defer src="/scripts/konami.js" />
         <script
           defer
