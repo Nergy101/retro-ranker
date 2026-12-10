@@ -7212,7 +7212,7 @@
         "AV": false
       },
       "audioOutput": {
-        "raw": "?",
+        "raw": "❌",
         "has35mmJack": false,
         "hasHeadphoneJack": false,
         "hasUsbC": false
@@ -8086,7 +8086,7 @@
         "AV": false
       },
       "audioOutput": {
-        "raw": "?",
+        "raw": "❌",
         "has35mmJack": false,
         "hasHeadphoneJack": false,
         "hasUsbC": false
@@ -8394,7 +8394,7 @@
       "hasBluetooth": false,
       "hasNfc": false,
       "hasUsb": false,
-      "hasUsbC": false
+      "hasUsbC": true
     },
     "cpus": [
       {
@@ -8515,10 +8515,10 @@
         "AV": false
       },
       "audioOutput": {
-        "raw": "?",
+        "raw": "USB-C video outTop facing",
         "has35mmJack": false,
         "hasHeadphoneJack": false,
-        "hasUsbC": false
+        "hasUsbC": true
       },
       "speaker": {
         "type": "unknown"
@@ -8944,7 +8944,7 @@
         "AV": false
       },
       "audioOutput": {
-        "raw": "❌",
+        "raw": "Mini HDMITop facing",
         "has35mmJack": false,
         "hasHeadphoneJack": false,
         "hasUsbC": false
@@ -11441,7 +11441,7 @@
       "hasBluetooth": false,
       "hasNfc": false,
       "hasUsb": false,
-      "hasUsbC": true
+      "hasUsbC": false
     },
     "cpus": [
       {
@@ -11562,10 +11562,10 @@
         "AV": false
       },
       "audioOutput": {
-        "raw": "USB-C video outBottom facing",
+        "raw": "❌",
         "has35mmJack": false,
         "hasHeadphoneJack": false,
-        "hasUsbC": true
+        "hasUsbC": false
       },
       "speaker": {
         "type": "unknown"
@@ -12853,7 +12853,7 @@
         "AV": false
       },
       "audioOutput": {
-        "raw": "?",
+        "raw": "❌",
         "has35mmJack": false,
         "hasHeadphoneJack": false,
         "hasUsbC": false
@@ -15041,7 +15041,7 @@
         "AV": false
       },
       "audioOutput": {
-        "raw": "?",
+        "raw": "❌",
         "has35mmJack": false,
         "hasHeadphoneJack": false,
         "hasUsbC": false
@@ -18603,7 +18603,11 @@
       }
     ],
     "notes": [
-      ""
+      "Gamecube",
+      "Wii",
+      "3DS",
+      "PS2 all fully playable",
+      "most Switch fully playable"
     ]
   },
   {
@@ -25249,7 +25253,12 @@
       }
     ],
     "notes": [
-      ""
+      "Gamecube",
+      "Wii",
+      "3DS",
+      "PS2",
+      "Wii U all fully playable",
+      "most Switch fully playable"
     ]
   },
   {
@@ -26186,7 +26195,12 @@
       }
     ],
     "notes": [
-      ""
+      "Gamecube",
+      "Wii",
+      "3DS",
+      "PS2",
+      "all fully playable",
+      "most Switch fully playable"
     ]
   },
   {
@@ -26615,7 +26629,12 @@
       }
     ],
     "notes": [
-      ""
+      "Gamecube",
+      "Wii",
+      "3DS",
+      "PS2 all fully playable",
+      "most Switch fully playable",
+      "some PS3 playable"
     ]
   },
   {
@@ -50517,10 +50536,10 @@
         "type": "deviceType"
       }
     ],
-    "totalRating": 2.8,
+    "totalRating": 2.5,
     "lowBatteryIndicator": null,
     "hackingGuides": [],
-    "systemOnChip": "RockChip RK3566",
+    "systemOnChip": "RockChip RK3326",
     "architecture": {
       "type": "ARM"
     },
@@ -50612,11 +50631,6 @@
         "ratingNumber": 5
       },
       {
-        "system": "DS",
-        "ratingMark": "A",
-        "ratingNumber": 5
-      },
-      {
         "system": "SNES",
         "ratingMark": "A",
         "ratingNumber": 5
@@ -50642,37 +50656,27 @@
         "ratingNumber": 5
       },
       {
+        "system": "DS",
+        "ratingMark": "B",
+        "ratingNumber": 4
+      },
+      {
         "system": "PlayStation Portable",
-        "ratingMark": "B",
-        "ratingNumber": 4
-      },
-      {
-        "system": "N64",
-        "ratingMark": "B",
-        "ratingNumber": 4
-      },
-      {
-        "system": "Dreamcast",
-        "ratingMark": "B",
-        "ratingNumber": 4
-      },
-      {
-        "system": "Saturn",
         "ratingMark": "C",
         "ratingNumber": 3
       },
       {
-        "system": "PlayStation 2",
-        "ratingMark": "D",
-        "ratingNumber": 2
+        "system": "N64",
+        "ratingMark": "C",
+        "ratingNumber": 3
       },
       {
-        "system": "Wii",
-        "ratingMark": "D",
-        "ratingNumber": 2
+        "system": "Dreamcast",
+        "ratingMark": "C",
+        "ratingNumber": 3
       },
       {
-        "system": "GameCube",
+        "system": "Saturn",
         "ratingMark": "D",
         "ratingNumber": 2
       },
@@ -50687,7 +50691,22 @@
         "ratingNumber": 1
       },
       {
+        "system": "PlayStation 2",
+        "ratingMark": "F",
+        "ratingNumber": 1
+      },
+      {
         "system": "Wii U",
+        "ratingMark": "F",
+        "ratingNumber": 1
+      },
+      {
+        "system": "Wii",
+        "ratingMark": "F",
+        "ratingNumber": 1
+      },
+      {
+        "system": "GameCube",
         "ratingMark": "F",
         "ratingNumber": 1
       },
@@ -50732,10 +50751,10 @@
       }
     ],
     "performance": {
-      "rating": 5,
-      "normalizedRating": 3.3,
-      "tier": "⭐️⭐️⭐️⭐️⭐️½",
-      "maxEmulation": "Most DS/N64/PSP/DC playable, some Saturn playable",
+      "rating": 4,
+      "normalizedRating": 2.7,
+      "tier": "⭐️⭐️⭐️⭐️½",
+      "maxEmulation": "SNES/PS1 all full speed, most DS playable, some N64/DC/PSP playable",
       "emulationLimit": ""
     },
     "screen": {
@@ -51069,17 +51088,17 @@
         "ratingNumber": 4
       },
       {
-        "system": "Dreamcast",
-        "ratingMark": "B",
-        "ratingNumber": 4
-      },
-      {
         "system": "PlayStation Portable",
         "ratingMark": "C",
         "ratingNumber": 3
       },
       {
         "system": "Saturn",
+        "ratingMark": "C",
+        "ratingNumber": 3
+      },
+      {
+        "system": "Dreamcast",
         "ratingMark": "C",
         "ratingNumber": 3
       },
